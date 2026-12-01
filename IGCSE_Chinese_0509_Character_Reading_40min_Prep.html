@@ -1,0 +1,2676 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IGCSE 中文 0509 · 40 分钟人物类现代文阅读专项冲刺</title>
+  <style>
+/* ==========================================================================
+   Cambridge IGCSE First Language Chinese (0509)
+   40-Minute Character Reading & Language Analysis Sprint Stylesheet
+   ========================================================================== */
+
+:root {
+  --bg-page: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F1F5F9;
+  --bg-sidebar: #FFFFFF;
+  --bg-code: #FEF2F2;
+  --text-main: #0F172A;
+  --text-muted: #475569;
+  --text-faint: #64748B;
+  --border: #E2E8F0;
+  --border-strong: #CBD5E1;
+
+  --accent: #B91C1C;
+  --accent-hover: #991B1B;
+  --accent-soft: #FEE2E2;
+
+  --p1-bg: #E0F2FE;
+  --p1-text: #075985;
+  --p1-border: #BAE6FD;
+  --p2-bg: #FEF3C7;
+  --p2-text: #92400E;
+  --p2-border: #FDE68A;
+
+  --deep-bg: #EFF6FF;
+  --deep-border: #2563EB;
+  --tip-bg: #FFFBEB;
+  --tip-border: #D97706;
+  --mistake-bg: #FFF1F2;
+  --mistake-border: #E11D48;
+  --example-bg: #F0FDF4;
+  --example-border: #16A34A;
+  --formula-bg: #F8FAFC;
+  --formula-border: #B91C1C;
+  --think-bg: #F5F3FF;
+  --think-border: #7C3AED;
+
+  --ok-bg: #DCFCE7;
+  --ok-text: #166534;
+  --ok-border: #86EFAC;
+  --err-bg: #FEE2E2;
+  --err-text: #991B1B;
+  --err-border: #FCA5A5;
+
+  --svg-bg: #FFFFFF;
+  --svg-grid: #E2E8F0;
+  --svg-ink: #0F172A;
+  --svg-muted: #64748B;
+  --svg-blue: #2563EB;
+  --svg-indigo: #4338CA;
+  --svg-teal: #0D9488;
+  --svg-amber: #D97706;
+  --svg-red: #DC2626;
+  --svg-green: #16A34A;
+  --svg-purple: #7C3AED;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.07);
+  --shadow-lg: 0 10px 26px rgba(15, 23, 42, 0.11);
+
+  --sidebar-w: 278px;
+  --topbar-h: 58px;
+  --radius-sm: 7px;
+  --radius-md: 11px;
+  --radius-lg: 16px;
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Songti SC", "Noto Serif SC", Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+[data-theme="dark"] {
+  --bg-page: #0B1120;
+  --bg-surface: #111827;
+  --bg-subtle: #1E293B;
+  --bg-sidebar: #0F172A;
+  --bg-code: #1E293B;
+  --text-main: #F1F5F9;
+  --text-muted: #CBD5E1;
+  --text-faint: #94A3B8;
+  --border: #1E293B;
+  --border-strong: #334155;
+
+  --accent: #38BDF8 !important;
+  --accent-hover: #7DD3FC;
+  --accent-soft: rgba(56, 189, 248, 0.18);
+
+  --p1-bg: rgba(56, 189, 248, 0.16);
+  --p1-text: #BAE6FD;
+  --p1-border: rgba(56, 189, 248, 0.36);
+  --p2-bg: rgba(245, 158, 11, 0.16);
+  --p2-text: #FDE68A;
+  --p2-border: rgba(245, 158, 11, 0.36);
+
+  --deep-bg: rgba(37, 99, 235, 0.14);
+  --deep-border: #60A5FA;
+  --tip-bg: rgba(217, 119, 6, 0.14);
+  --tip-border: #FBBF24;
+  --mistake-bg: rgba(225, 29, 72, 0.15);
+  --mistake-border: #FB7185;
+  --example-bg: rgba(22, 163, 74, 0.13);
+  --example-border: #4ADE80;
+  --formula-bg: #172033;
+  --formula-border: #38BDF8;
+  --think-bg: rgba(124, 58, 237, 0.14);
+  --think-border: #A78BFA;
+
+  --ok-bg: rgba(22, 163, 74, 0.22);
+  --ok-text: #BBF7D0;
+  --ok-border: #22C55E;
+  --err-bg: rgba(220, 38, 38, 0.22);
+  --err-text: #FECACA;
+  --err-border: #EF4444;
+
+  --svg-bg: #0F172A;
+  --svg-grid: #334155;
+  --svg-ink: #F1F5F9;
+  --svg-muted: #94A3B8;
+  --svg-blue: #60A5FA;
+  --svg-indigo: #818CF8;
+  --svg-teal: #2DD4BF;
+  --svg-amber: #FBBF24;
+  --svg-red: #F87171;
+  --svg-green: #34D399;
+  --svg-purple: #A78BFA;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme="dark"] .seg-btn.active,
+[data-theme="dark"] .tab-btn.active,
+[data-theme="dark"] .icon-btn.active,
+[data-theme="dark"] .brand-code,
+[data-theme="dark"] .pager-btn.primary { color: #0B1120; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--topbar-h) + 18px); }
+body { margin: 0; font-family: var(--font-sans); background: var(--bg-page); color: var(--text-main); line-height: 1.75; font-size: 15.5px; -webkit-font-smoothing: antialiased; }
+
+h1, h2, h3, h4 { margin: 0 0 0.55em 0; line-height: 1.32; font-weight: 700; color: var(--text-main); }
+p { margin: 0 0 0.9em 0; }
+ul, ol { margin: 0 0 1em 0; padding-left: 1.45em; }
+li { margin-bottom: 0.35em; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code { font-family: var(--font-mono); font-size: 0.9em; background: var(--bg-code); color: var(--accent); padding: 2px 6px; border-radius: 4px; }
+
+/* View Mode Filters */
+body.mode-method .topic-section:not(.sec-method) { display: none !important; }
+body.mode-effect .topic-section:not(.sec-effect) { display: none !important; }
+body.mode-mock .topic-section:not(.sec-mock) { display: none !important; }
+body.mode-cards .topic-section:not(.sec-cards) { display: none !important; }
+
+.badge-p1, .badge-p2 { display: inline-block; font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.badge-p1 { background: var(--p1-bg); color: var(--p1-text); border: 1px solid var(--p1-border); }
+.badge-p2 { background: var(--p2-bg); color: var(--p2-text); border: 1px solid var(--p2-border); }
+
+.formula-card { background: var(--formula-bg); border: 1.5px solid var(--border-strong); border-left: 5px solid var(--formula-border); border-radius: var(--radius-md); padding: 14px 18px; margin: 14px 0; font-size: 15px; }
+.formula-main { font-family: var(--font-serif); font-size: 16.5px; font-weight: 700; color: var(--accent); margin: 4px 0 6px 0; }
+
+.thinking-box { background: var(--think-bg); border: 1px solid var(--border); border-left: 5px solid var(--think-border); border-radius: var(--radius-md); padding: 14px 18px; margin: 14px 0; font-size: 14.6px; }
+.thinking-title { font-weight: 800; font-size: 14px; color: var(--think-border); margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }
+
+.vs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin: 14px 0; }
+.vs-card { border-radius: var(--radius-sm); padding: 13px 15px; border: 1.5px solid var(--border); font-size: 14px; line-height: 1.65; }
+.vs-wrong { background: var(--err-bg); border-color: var(--err-border); }
+.vs-wrong .vs-head { color: var(--err-text); font-weight: 800; margin-bottom: 5px; }
+.vs-right { background: var(--ok-bg); border-color: var(--ok-border); }
+.vs-right .vs-head { color: var(--ok-text); font-weight: 800; margin-bottom: 5px; }
+
+/* Reading Passage & Highlighting */
+.reading-passage { background: var(--bg-page); border: 1px solid var(--border-strong); border-left: 5px solid var(--accent); border-radius: var(--radius-md); padding: 18px 22px; margin: 16px 0; font-family: var(--font-serif); font-size: 15.5px; line-height: 1.88; }
+.reading-title { font-family: var(--font-sans); font-size: 17px; font-weight: 800; color: var(--text-main); margin-bottom: 6px; }
+.reading-meta { font-family: var(--font-sans); font-size: 12.5px; color: var(--text-faint); margin-bottom: 12px; }
+.para-tag { display: inline-block; font-family: var(--font-sans); font-size: 11.5px; font-weight: 800; background: var(--accent-soft); color: var(--accent); padding: 1px 7px; border-radius: 4px; margin-right: 6px; }
+mark.hl-quote { background: rgba(217, 119, 6, 0.20); color: inherit; padding: 1px 4px; border-radius: 3px; font-weight: 600; }
+mark.hl-effect { background: rgba(22, 163, 74, 0.18); color: inherit; padding: 1px 4px; border-radius: 3px; }
+mark.hl-err { background: rgba(220, 38, 38, 0.16); color: inherit; padding: 1px 4px; border-radius: 3px; text-decoration: wavy underline rgba(220, 38, 38, 0.6); }
+
+.timer-big { font-family: var(--font-mono); font-size: 20px; font-weight: 800; color: var(--accent); background: var(--bg-page); border: 1.5px solid var(--border-strong); padding: 4px 10px; border-radius: var(--radius-sm); }
+
+/* Topbar */
+.topbar {
+  position: sticky; top: 0; z-index: 100; height: var(--topbar-h);
+  background: var(--bg-surface); border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm); display: flex; align-items: center;
+  justify-content: space-between; gap: 8px; padding: 0 14px;
+}
+.topbar-left { display: flex; align-items: center; gap: 7px; min-width: 0; flex-shrink: 1; }
+.icon-btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 34px; padding: 0 9px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: var(--bg-surface); color: var(--text-main); font-size: 12.8px; font-weight: 600; cursor: pointer; white-space: nowrap; text-decoration: none; }
+.icon-btn:hover { background: var(--bg-subtle); border-color: var(--accent); text-decoration: none; }
+.icon-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+.menu-toggle { display: none; }
+.brand-pill { display: flex; align-items: center; gap: 7px; font-weight: 700; font-size: 13.8px; white-space: nowrap; flex-shrink: 1; min-width: 0; }
+.brand-code { background: var(--accent); color: #fff; padding: 2px 8px; border-radius: 5px; font-size: 12px; letter-spacing: 0.4px; white-space: nowrap; flex-shrink: 0; }
+.brand-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 170px; }
+.search-wrap { position: relative; flex: 1 1 130px; min-width: 115px; max-width: 210px; }
+.search-input { width: 100%; height: 34px; padding: 0 28px 0 30px; border: 1px solid var(--border-strong); border-radius: 999px; background: var(--bg-subtle); color: var(--text-main); font-size: 13px; outline: none; }
+.search-input:focus { border-color: var(--accent); background: var(--bg-surface); }
+.search-input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+.search-icon { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--text-faint); font-size: 12.5px; pointer-events: none; }
+.search-clear { position: absolute; right: 7px; top: 50%; transform: translateY(-50%); border: none; background: transparent; color: var(--text-faint); cursor: pointer; font-size: 14px; display: none; }
+.search-results-bar { display: none; background: var(--accent-soft); border-bottom: 1px solid var(--border); padding: 8px 20px; font-size: 13.5px; color: var(--text-main); align-items: center; justify-content: space-between; gap: 12px; }
+.search-results-bar.visible { display: flex; }
+.topbar-controls { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.seg-group { display: inline-flex; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); overflow: hidden; background: var(--bg-subtle); }
+.seg-btn { border: none; background: transparent; color: var(--text-muted); padding: 6px 7px; font-size: 11.8px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.seg-btn.active { background: var(--accent); color: #fff; }
+.progress-chip { display: flex; align-items: center; gap: 6px; padding: 4px 9px; border-radius: 999px; background: var(--bg-subtle); border: 1px solid var(--border); font-size: 12px; font-weight: 600; white-space: nowrap; }
+.progress-track { width: 46px; height: 7px; background: var(--border-strong); border-radius: 99px; overflow: hidden; }
+.progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), #D97706); transition: width 0.25s ease; }
+
+.app-layout { display: flex; min-height: calc(100vh - var(--topbar-h)); }
+.sidebar { width: var(--sidebar-w); flex-shrink: 0; background: var(--bg-sidebar); border-right: 1px solid var(--border); position: sticky; top: var(--topbar-h); height: calc(100vh - var(--topbar-h)); overflow-y: auto; padding: 14px 10px 44px 10px; }
+.sidebar::-webkit-scrollbar { width: 6px; }
+.sidebar::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 99px; }
+.nav-unit { margin-bottom: 8px; }
+.nav-unit-btn { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px; border: none; border-radius: var(--radius-sm); background: transparent; color: var(--text-main); font-size: 13px; font-weight: 700; text-align: left; cursor: pointer; }
+.nav-unit-btn:hover { background: var(--bg-subtle); }
+.nav-unit-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+.nav-unit-title { flex: 1; display: flex; align-items: center; gap: 7px; line-height: 1.3; }
+.nav-chevron { font-size: 11px; color: var(--text-faint); transition: transform 0.2s; }
+.nav-unit.collapsed .nav-chevron { transform: rotate(-90deg); }
+.nav-unit.collapsed .nav-links { display: none; }
+.nav-links { list-style: none; padding: 2px 0 4px 12px; margin: 0 0 0 14px; border-left: 2px solid var(--border); }
+.nav-link { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 5px 9px; margin: 2px 0; border-radius: var(--radius-sm); color: var(--text-muted); font-size: 12.6px; line-height: 1.35; text-decoration: none; }
+.nav-link:hover { background: var(--bg-subtle); color: var(--text-main); text-decoration: none; }
+.nav-link.active { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+.nav-done-mark { color: #10B981; font-weight: 800; font-size: 12px; opacity: 0; }
+.nav-link.mastered .nav-done-mark { opacity: 1; }
+.main-content { flex: 1; min-width: 0; padding: 24px 28px 80px 28px; }
+.content-inner { max-width: 960px; margin: 0 auto; }
+
+.hero-card { background: linear-gradient(135deg, #1E1B4B 0%, #991B1B 58%, #B45309 100%); color: #fff; border-radius: var(--radius-lg); padding: 26px 30px; margin-bottom: 24px; box-shadow: var(--shadow-lg); }
+.hero-card h1 { color: #fff; font-size: 24px; margin-bottom: 8px; letter-spacing: -0.3px; }
+.hero-sub { color: rgba(255,255,255,0.92); font-size: 14.5px; max-width: 850px; margin-bottom: 14px; }
+.hero-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.hero-pill { background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28); color: #fff; padding: 4px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 600; }
+.unit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 10px; }
+.unit-tile { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.24); border-radius: var(--radius-md); padding: 10px 12px; color: #fff; text-decoration: none; display: block; transition: transform 0.15s, background 0.15s; }
+.unit-tile:hover { transform: translateY(-2px); background: rgba(255,255,255,0.22); text-decoration: none; }
+.unit-tile-num { font-size: 11px; text-transform: uppercase; letter-spacing: 0.6px; opacity: 0.85; font-weight: 700; }
+.unit-tile-title { font-size: 13.4px; font-weight: 700; margin: 3px 0 0 0; }
+
+.topic-section { background: var(--bg-surface); border: 1px solid var(--border); border-top: 4px solid var(--accent); border-radius: var(--radius-md); padding: 22px 24px; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+.topic-section.search-dim { display: none; }
+.section-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; padding-bottom: 14px; margin-bottom: 18px; border-bottom: 2px solid var(--border); }
+.section-title-group h3 { font-size: 19px; margin-bottom: 4px; }
+.section-en-sub { font-size: 13.5px; color: var(--text-faint); font-weight: 600; }
+.tier-row { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 7px; }
+.master-btn { flex-shrink: 0; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border-strong); background: var(--bg-subtle); color: var(--text-muted); font-size: 12.5px; font-weight: 700; cursor: pointer; }
+.master-btn:hover { border-color: #10B981; color: #10B981; }
+.master-btn.is-mastered { background: var(--ok-bg); color: var(--ok-text); border-color: var(--ok-border); }
+.subtopic { margin-bottom: 20px; }
+.subtopic:last-of-type { margin-bottom: 12px; }
+.subtopic h4 { font-size: 16px; color: var(--accent); margin: 0 0 10px 0; padding-bottom: 4px; border-bottom: 1px dashed var(--border); display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+
+.worked-example { background: var(--example-bg); border: 1px solid var(--border); border-left: 4px solid var(--example-border); border-radius: var(--radius-md); padding: 14px 18px; margin: 14px 0; }
+.worked-title { font-weight: 800; font-size: 14px; color: var(--example-border); margin-bottom: 6px; }
+.callout { border-radius: var(--radius-sm); padding: 13px 16px; margin: 14px 0; border-left: 4px solid var(--border-strong); font-size: 14.5px; }
+.callout-title { font-weight: 800; font-size: 13.5px; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+.deep-dive { background: var(--deep-bg); border-left-color: var(--deep-border); }
+.deep-dive .callout-title { color: var(--deep-border); }
+.examiner-tip { background: var(--tip-bg); border-left-color: var(--tip-border); }
+.examiner-tip .callout-title { color: var(--tip-border); }
+.common-mistake { background: var(--mistake-bg); border-left-color: var(--mistake-border); }
+.common-mistake .callout-title { color: var(--mistake-border); }
+
+.exam-tip-bar { background: var(--tip-bg); border: 1px solid var(--border); border-left: 4px solid var(--tip-border); border-radius: var(--radius-sm); padding: 10px 14px; margin: 12px 0; font-size: 14px; }
+.table-wrap { width: 100%; overflow-x: auto; margin: 14px 0; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+table.chi-table, table.compare-table { width: 100%; border-collapse: collapse; font-size: 13.8px; text-align: left; }
+table.chi-table th, table.compare-table th { background: var(--bg-subtle); color: var(--text-main); font-weight: 700; padding: 9px 12px; border-bottom: 2px solid var(--border-strong); white-space: nowrap; }
+table.chi-table td, table.compare-table td { padding: 8px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+table.chi-table tr:last-child td, table.compare-table tr:last-child td { border-bottom: none; }
+table.chi-table tbody tr:hover, table.compare-table tbody tr:hover { background: var(--bg-subtle); }
+
+.svg-figure { background: var(--svg-bg); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 14px; margin: 16px 0; text-align: center; break-inside: avoid; }
+.svg-figure svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+.svg-caption { margin-top: 8px; font-size: 13px; color: var(--text-faint); font-weight: 600; }
+
+/* Interactive Labs */
+.lab-box { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: var(--radius-md); padding: 16px 18px; margin: 18px 0; break-inside: avoid; }
+.lab-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+.lab-title { font-size: 15.5px; font-weight: 800; color: var(--accent); display: flex; align-items: center; gap: 7px; }
+.lab-panel { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; }
+.lab-controls { display: flex; flex-wrap: wrap; gap: 10px 14px; margin-bottom: 12px; align-items: center; }
+.lab-controls label { font-size: 13px; font-weight: 700; color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px; }
+.lab-controls input[type="number"], .lab-controls input[type="text"], .lab-controls select { padding: 5px 8px; border-radius: 6px; border: 1px solid var(--border-strong); background: var(--bg-subtle); color: var(--text-main); font-size: 13.2px; font-weight: 700; }
+.lab-controls input[type="number"] { min-width: 96px; width: 104px; text-align: center; }
+.tab-btn { border: 1px solid var(--border-strong); background: var(--bg-surface); color: var(--text-muted); padding: 5px 10px; border-radius: 6px; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+.tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+.lab-readout { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13.6px; font-weight: 500; }
+.readout-pill { background: var(--bg-page); border: 1px solid var(--border-strong); padding: 10px 13px; border-radius: 6px; width: 100%; line-height: 1.68; }
+
+/* Practice & Concepts */
+.exam-q { background: var(--bg-page); border: 1px solid var(--border-strong); border-radius: var(--radius-md); padding: 16px 18px; margin-bottom: 14px; break-inside: avoid; }
+.exam-q-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; font-size: 12.5px; }
+.q-tag { font-weight: 800; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 5px; }
+.q-marks { font-weight: 700; color: var(--text-faint); }
+.q-stem { font-size: 14.8px; font-weight: 600; color: var(--text-main); margin-bottom: 10px; }
+.mcq-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; margin-bottom: 10px; }
+.mcq-opt { text-align: left; padding: 9px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-strong); background: var(--bg-surface); color: var(--text-main); font-size: 13.8px; cursor: pointer; display: flex; align-items: flex-start; gap: 8px; }
+.mcq-opt:hover { border-color: var(--accent); background: var(--bg-subtle); }
+.mcq-opt.correct { background: var(--ok-bg); border-color: var(--ok-border); color: var(--ok-text); font-weight: 700; }
+.mcq-opt.wrong { background: var(--err-bg); border-color: var(--err-border); color: var(--err-text); }
+.mcq-feedback { display: none; font-size: 13.5px; padding: 10px 12px; border-radius: var(--radius-sm); margin-top: 8px; }
+.mcq-feedback.visible { display: block; }
+.mcq-feedback.ok { background: var(--ok-bg); color: var(--ok-text); border: 1px solid var(--ok-border); }
+.mcq-feedback.err { background: var(--err-bg); color: var(--err-text); border: 1px solid var(--err-border); }
+details.ms-details { margin-top: 10px; background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 8px 12px; }
+details.ms-details summary { cursor: pointer; font-weight: 700; font-size: 13.5px; color: var(--accent); user-select: none; }
+.ms-body { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 13.8px; line-height: 1.68; }
+.ms-mark { display: inline-block; font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: var(--p1-text); background: var(--p1-bg); padding: 1px 5px; border-radius: 4px; margin-right: 4px; }
+
+.concept-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 12px 14px; margin-bottom: 18px; }
+.concept-filter-group { display: flex; flex-wrap: wrap; gap: 6px; }
+.concept-actions { display: flex; align-items: center; gap: 10px; }
+.concept-count-pill { font-size: 12.5px; font-weight: 700; color: var(--text-muted); }
+.concept-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 14px; }
+.concept-card { background: var(--bg-page); border: 1px solid var(--border-strong); border-radius: var(--radius-md); padding: 16px; display: flex; flex-direction: column; gap: 8px; break-inside: avoid; }
+.concept-card:hover { border-color: var(--accent); box-shadow: var(--shadow-sm); }
+.concept-card.concept-hidden { display: none !important; }
+.cq-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.cq-title { font-weight: 700; font-size: 14.8px; color: var(--text-main); line-height: 1.45; }
+.cq-sub { font-size: 13px; color: var(--text-muted); }
+.cq-answer { position: relative; margin-top: auto; background: var(--bg-surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: var(--radius-sm); padding: 11px 13px; font-size: 13.8px; line-height: 1.62; }
+.kw { color: var(--accent); background: var(--accent-soft); padding: 0 4px; border-radius: 3px; font-weight: 700; }
+.cq-mask-hint { display: none; }
+.concept-card.masked .cq-answer { cursor: pointer; }
+.concept-card.masked .cq-answer-inner { filter: blur(7px); opacity: 0.22; user-select: none; pointer-events: none; transition: filter 0.2s, opacity 0.2s; }
+.concept-card.masked .cq-mask-hint { display: flex; align-items: center; justify-content: center; position: absolute; inset: 0; font-size: 13.5px; font-weight: 700; color: var(--accent); background: rgba(255,255,255,0.25); border-radius: var(--radius-sm); }
+[data-theme="dark"] .concept-card.masked .cq-mask-hint { background: rgba(15,23,42,0.35); }
+
+.chapter-pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 28px; padding: 16px 20px; background: var(--bg-surface); border: 1px solid var(--border-strong); border-radius: var(--radius-md); }
+.pager-btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: var(--radius-sm); background: var(--bg-subtle); border: 1px solid var(--border-strong); color: var(--text-main); font-size: 13.5px; font-weight: 700; text-decoration: none; }
+.pager-btn:hover { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); text-decoration: none; }
+.pager-btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.pager-btn.primary:hover { background: var(--accent-hover); color: #fff; }
+
+.back-top-btn { position: fixed; right: 22px; bottom: 22px; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border-strong); background: var(--bg-surface); color: var(--text-main); box-shadow: var(--shadow-md); cursor: pointer; display: none; align-items: center; justify-content: center; font-size: 17px; font-weight: 800; z-index: 80; }
+.back-top-btn.visible { display: flex; }
+
+@media (max-width: 1220px) {
+  .brand-title, .btn-label { display: none; }
+}
+@media (max-width: 980px) {
+  .menu-toggle { display: inline-flex; }
+  .sidebar { position: fixed; left: 0; top: var(--topbar-h); z-index: 95; transform: translateX(-100%); transition: transform 0.22s ease; box-shadow: var(--shadow-lg); }
+  .sidebar.open { transform: translateX(0); }
+  .main-content { padding: 18px 14px 64px 14px; }
+  .topic-section { padding: 18px 16px; }
+  .progress-chip { display: none; }
+  .search-wrap { min-width: 110px; }
+}
+@media (max-width: 640px) {
+  .topbar { padding: 0 10px; gap: 6px; }
+  .search-wrap { max-width: none; }
+  .concept-grid, .vs-grid { grid-template-columns: 1fr; }
+}
+@media print {
+  .topbar, .sidebar, .search-results-bar, .back-top-btn, .master-btn, .lab-controls button, .concept-toolbar, .cq-mask-hint, .chapter-pager { display: none !important; }
+  body { background: #fff !important; color: #000 !important; font-size: 11pt; }
+  .main-content { padding: 0 !important; }
+  .content-inner { max-width: 100% !important; }
+  .topic-section, .exam-q, .callout, .worked-example, .svg-figure, .concept-card, .thinking-box, .reading-passage { box-shadow: none !important; break-inside: avoid; border-color: #CBD5E1 !important; }
+  details.ms-details, details.ms-details .ms-body, .mcq-feedback { display: block !important; }
+  .concept-card.masked .cq-answer-inner { filter: none !important; opacity: 1 !important; }
+}
+
+  </style>
+</head>
+<body data-chapter-code="CHI_CHAR40">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="展开目录">☰ 目录</button>
+      <a class="icon-btn" href="Chinese_0509_Modules/index.html" title="返回语文 0509 8 大专题目录"><span>🖋️</span><span class="btn-label">总目录</span></a>
+      <div class="brand-pill">
+        <span class="brand-code">0509 阅读 40min</span>
+        <span class="brand-title">人物类现代文理解与 9 分赏析</span>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input type="search" id="searchInput" class="search-input" placeholder="搜 动作描写、潜台词、9分赏析、性格词..." autocomplete="off" />
+      <button type="button" class="search-clear" id="searchClear" title="清空搜索">✕</button>
+    </div>
+
+    <div class="topbar-controls">
+      <div class="seg-group" role="group" aria-label="内容视图筛选">
+        <button type="button" class="seg-btn active" data-view-mode="all">All</button>
+        <button type="button" class="seg-btn" data-view-mode="method">方法手法</button>
+        <button type="button" class="seg-btn" data-view-mode="effect">赏析词库</button>
+        <button type="button" class="seg-btn" data-view-mode="mock">40分实战</button>
+        <button type="button" class="seg-btn" data-view-mode="cards">闪卡</button>
+      </div>
+
+      <div class="progress-chip" title="本专项 7 大冲刺板块掌握进度">
+        <span id="progressText">0/0</span>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+
+      <button type="button" class="icon-btn" id="toggleAllMs" title="展开或收起全部解析"><span>📝</span><span class="btn-label">展开解析</span></button>
+      <button type="button" class="icon-btn" id="themeToggle" title="切换亮色/暗色主题"><span id="themeIcon">🌙</span><span class="btn-label">主题</span></button>
+      <button type="button" class="icon-btn" id="printBtn" title="打印或导出 PDF"><span>🖨️</span><span class="btn-label">导出</span></button>
+    </div>
+  </header>
+
+  <div class="search-results-bar" id="searchBar">
+    <span id="searchSummary">找到 0 个匹配板块</span>
+    <button type="button" class="icon-btn" id="searchResetBtn">重置过滤</button>
+  </div>
+
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar" aria-label="人物阅读专项导航">
+      <div class="nav-unit">
+        <button class="nav-unit-btn" type="button">
+          <span class="nav-unit-title"><span class="nav-unit-dot" style="background: #B91C1C;"></span>明天 40 分钟人物阅读导航</span>
+          <span class="nav-chevron">▾</span>
+        </button>
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#sec-blueprint"><span>1. 40 分钟考场生死配时、R1–R4 题型拆解与“去照抄”转述法</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#sec-methods"><span>2. 人物刻画五大核心手法深掘：正面四维 + 侧面烘托与物象映射</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#sec-effect"><span>3. 压轴 9 分人物语言赏析满分四步法 + 立体性格情感升格词库</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#sec-handbook"><span>3.5 《文学术语手册》前 25 个术语全解 × 人物阅读提分对接库</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#sec-mock"><span>4. 40 分钟全真模拟实战（匠人篇 23 分全卷 + 亲情篇热身精批）</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#sec-mcq"><span>5. 考前 10 分钟排雷：12 道人物阅读高频失分诊断选择题</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#app-concepts"><span>6. 睡前 10 分钟快刷：25 张人物阅读手法、赏析词与术语闪卡库</span><span class="nav-done-mark">✓</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-unit">
+        <button class="nav-unit-btn" type="button">
+          <span class="nav-unit-title"><span class="nav-unit-dot" style="background: #D97706;"></span>关联语文资料</span>
+          <span class="nav-chevron">▾</span>
+        </button>
+        <ul class="nav-links">
+          <li><a class="nav-link" href="Chinese_0509_Modules/C01_Blueprint_and_Comprehension.html"><span>📘 C01 现代文理解转述专题</span></a></li>
+          <li><a class="nav-link" href="Chinese_0509_Modules/C02_Language_Analysis_Writers_Effect.html"><span>✨ C02 9 分语言赏析专题</span></a></li>
+          <li><a class="nav-link" href="Final_Exam_Sprint/F05_Chinese_0509_Final_Sprint.html"><span>🎯 语文期末总冲刺页 (F05)</span></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="content-inner">
+        <section class="hero-card" id="top">
+          <h1>IGCSE 中文 0509 · 明天 40 分钟「人物类现代文阅读」专项冲刺</h1>
+          <p class="hero-sub">
+            紧扣明天 <strong>40 分钟纯现代文阅读测验（人物类散文/小说）</strong> 并结合你桌面《文学术语手册》前 25 个核心术语（<code>01 意象</code>–<code>25 渲染烘托</code>）：严控 <code>6 + 14 + 16 + 4 min</code> 黄金配时，直击 <strong>R1–R4 人物性格概括、心理变化弧线、“用自己的话”去照抄转述</strong> 与 <strong>9 分人物语言赏析四步闭环</strong>，内置 4 台互动升格与术语检索工具、2 篇完整人物实战精读、12 道防坑选择与 25 张睡前快刷闪卡。
+          </p>
+          <div class="hero-badges">
+            <span class="hero-pill">⏱️ 40 分钟精准时间切片</span>
+            <a class="hero-pill" href="#sec-handbook" style="text-decoration: none;">📖 《文学术语手册》前 25 词 →</a>
+            <a class="hero-pill" href="#sec-mock" style="text-decoration: none;">📝 直达 40 分钟全真模拟实战 →</a>
+            <a class="hero-pill" href="#app-concepts" style="text-decoration: none; background: rgba(255,255,255,0.24);">🧠 25 张睡前快刷闪卡 →</a>
+          </div>
+          <div class="unit-grid">
+            <a class="unit-tile" href="#sec-blueprint">
+              <div class="unit-tile-num">模块 01</div>
+              <div class="unit-tile-title">1. 40 分钟考场生死配时、R1–R4 题型拆解与“去照抄”转述法</div>
+            </a>
+            <a class="unit-tile" href="#sec-methods">
+              <div class="unit-tile-num">模块 02</div>
+              <div class="unit-tile-title">2. 人物刻画五大核心手法深掘：正面四维 + 侧面烘托与物象映射</div>
+            </a>
+            <a class="unit-tile" href="#sec-effect">
+              <div class="unit-tile-num">模块 03</div>
+              <div class="unit-tile-title">3. 压轴 9 分人物语言赏析满分四步法 + 立体性格情感升格词库</div>
+            </a>
+            <a class="unit-tile" href="#sec-handbook">
+              <div class="unit-tile-num">模块 04</div>
+              <div class="unit-tile-title">3.5 《文学术语手册》前 25 个术语全解 × 人物阅读提分对接库</div>
+            </a>
+            <a class="unit-tile" href="#sec-mock">
+              <div class="unit-tile-num">模块 05</div>
+              <div class="unit-tile-title">4. 40 分钟全真模拟实战（匠人篇 23 分全卷 + 亲情篇热身精批）</div>
+            </a>
+            <a class="unit-tile" href="#sec-mcq">
+              <div class="unit-tile-num">模块 06</div>
+              <div class="unit-tile-title">5. 考前 10 分钟排雷：12 道人物阅读高频失分诊断选择题</div>
+            </a>
+            <a class="unit-tile" href="#app-concepts">
+              <div class="unit-tile-num">模块 07</div>
+              <div class="unit-tile-title">6. 睡前 10 分钟快刷：25 张人物阅读手法、赏析词与术语闪卡库</div>
+            </a>
+          </div>
+        </section>
+
+        <div id="emptySearchNotice" class="callout deep-dive" style="display: none;">
+          <div class="callout-title">🔍 未找到匹配内容</div>
+          <p style="margin-bottom: 0;">请尝试更换关键词，或点击右上角“重置过滤”恢复显示。</p>
+        </div>
+
+<article class="topic-section sec-method" id="sec-blueprint">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3>1. 40 分钟考场生死配时、R1–R4 题型拆解与“去照抄”转述法</h3>
+      <div class="section-en-sub">40-Minute Exam Pacing, R1–R4 Question Archetypes &amp; Anti-Copy Paraphrasing</div>
+      <div class="tier-row">
+        <span class="badge-p1">Paper 1 现代文人物专项</span>
+        <span class="badge-p2">R1 检索 · R2 推断 · R3 转述 · R4 语言赏析</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="sec-blueprint">○ 标记掌握</button>
+  </div>
+
+  <div class="subtopic">
+    <h4>1.1 40 分钟精准四段生死配时铁律</h4>
+    <p>
+      40 分钟专项测验最致命的死法不是“看不懂文章”，而是<strong>前 25 分钟在 1–2 分的小题上反复纠结，导致占分最重的 9 分压轴语言赏析只剩 5 分钟草草收场</strong>。考场请死守 <code>6 + 14 + 16 + 4 min</code> 四段配时：
+    </p>
+
+    <div class="formula-card">
+      <div class="formula-main">考场硬红线：20 分钟整必须合上前面所有理解题，准时切入 9 分语言赏析！</div>
+      <ul style="margin-bottom: 0;">
+        <li><strong>0–6 min｜带题扫读，圈画人物锚点</strong>：前 1 分钟先扫全部题干（标出各题对应的段落号与分值）；后 5 分钟带题通读全文，随手用铅笔标出<strong>动作神态、心理转折词、侧面环境/旁人、核心物象</strong>四类锚点，绝不逐字慢品耽误时间。</li>
+        <li><strong>6–20 min｜R1–R3 现代文理解、性格概括与心理变化（约 14 分）</strong>：严格按“<strong>1 分 ≈ 1 分钟</strong>”推进。先做段落锁定明确的 R1/R3 事实与转述题，再攻性格概括与心理弧线题；遇 2 分卡壳题先简写一稿并画星号，绝不恋战。</li>
+        <li><strong>20–36 min｜压轴 R4 · 9 分人物语言赏析（16 分钟绝不可压缩）</strong>：用 2 分钟从指定段落挑出<strong>4 处最有张力、短小精悍</strong>的词句（避免挑空泛平淡句）；剩下 14 分钟精写 4 组完整分析（每例约 3.5 分钟），严格走完<strong>“选词引句 → 释字面/手法 → 析语境画面 → 扣人物心理与主题”</strong>四步闭环。</li>
+        <li><strong>36–40 min｜终审排雷（最后 4 分钟稳捡 2–3 分）</strong>：逐题核查三件事——① 有无<strong>“一题双问”漏答半问</strong>；② 得分点数是否覆盖题干分值（如 3 分题尽量分点写出 3 个不重复要点）；③ 检查“用自己的话”题是否误抄原句，以及全卷<strong>简繁体书写一致</strong>、无低级错别字。</li>
+      </ul>
+    </div>
+
+    <figure class="svg-figure">
+      <svg viewBox="0 0 740 245" width="740" height="245" role="img" aria-label="40分钟考场四段配时时间轴与读文圈画四类记号导图">
+        <rect x="0" y="0" width="740" height="245" rx="10" fill="var(--svg-bg)" />
+
+        <text x="370" y="22" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--svg-ink)">40 分钟考场四段生死配时 &amp; 首遍读文圈画四类核心记号</text>
+
+        <!-- Phase 1: 0-6 min -->
+        <rect x="20" y="34" width="124" height="66" rx="8" fill="var(--deep-bg)" stroke="var(--svg-blue)" stroke-width="1.6" />
+        <text x="82" y="53" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-blue)">0–6 min</text>
+        <text x="82" y="71" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-ink)">带题扫读圈画</text>
+        <text x="82" y="88" text-anchor="middle" font-size="10" fill="var(--svg-muted)">定段落 · 标锚点</text>
+
+        <!-- Phase 2: 6-20 min -->
+        <rect x="152" y="34" width="204" height="66" rx="8" fill="var(--tip-bg)" stroke="var(--svg-amber)" stroke-width="1.6" />
+        <text x="254" y="53" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-amber)">6–20 min（14 分钟）</text>
+        <text x="254" y="71" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-ink)">R1–R3 理解与人物概括</text>
+        <text x="254" y="88" text-anchor="middle" font-size="10" fill="var(--svg-muted)">约 14 分 · 均速 1 分/分</text>
+
+        <!-- Phase 3: 20-36 min (CRITICAL) -->
+        <rect x="364" y="34" width="224" height="66" rx="8" fill="var(--mistake-bg)" stroke="var(--svg-red)" stroke-width="2.2" />
+        <text x="476" y="53" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-red)">20–36 min（绝不压缩！）</text>
+        <text x="476" y="71" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-ink)">压轴 R4 · 9 分语言赏析</text>
+        <text x="476" y="88" text-anchor="middle" font-size="10" fill="var(--svg-muted)">4 处精词 × 4 步闭环深挖</text>
+
+        <!-- Phase 4: 36-40 min -->
+        <rect x="596" y="34" width="124" height="66" rx="8" fill="var(--example-bg)" stroke="var(--svg-green)" stroke-width="1.6" />
+        <text x="658" y="53" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-green)">36–40 min</text>
+        <text x="658" y="71" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-ink)">终审复核</text>
+        <text x="658" y="88" text-anchor="middle" font-size="10" fill="var(--svg-muted)">漏问 · 点数 · 简繁</text>
+
+        <!-- Timeline axis -->
+        <line x1="20" y1="112" x2="720" y2="112" stroke="var(--svg-grid)" stroke-width="2.5" />
+        <circle cx="20" cy="112" r="4" fill="var(--svg-blue)" />
+        <circle cx="148" cy="112" r="4" fill="var(--svg-amber)" />
+        <circle cx="360" cy="112" r="4.5" fill="var(--svg-red)" />
+        <circle cx="592" cy="112" r="4" fill="var(--svg-green)" />
+        <circle cx="720" cy="112" r="4" fill="var(--svg-ink)" />
+
+        <text x="26" y="126" text-anchor="start" font-size="10" font-weight="700" fill="var(--svg-muted)">0 min</text>
+        <text x="148" y="126" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-muted)">6 min</text>
+        <text x="360" y="126" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-red)">20 min 强制切入线</text>
+        <text x="592" y="126" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-muted)">36 min</text>
+        <text x="714" y="126" text-anchor="end" font-size="10" font-weight="700" fill="var(--svg-muted)">40 min</text>
+
+        <!-- Bottom Section: 4 Annotation Categories -->
+        <text x="370" y="146" text-anchor="middle" font-size="12" font-weight="700" fill="var(--svg-ink)">0–6 分钟首遍精读：铅笔圈画四类人物锚点（边读边留痕）</text>
+
+        <rect x="20" y="156" width="166" height="76" rx="8" fill="var(--bg-subtle)" stroke="var(--svg-blue)" stroke-width="1.4" />
+        <text x="103" y="176" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-blue)">① 动作 / 神态</text>
+        <text x="103" y="196" text-anchor="middle" font-size="10.5" fill="var(--svg-ink)">圈精准动词 · 划眼神</text>
+        <text x="103" y="214" text-anchor="middle" font-size="10" fill="var(--svg-muted)">反推性格与隐忍情绪</text>
+
+        <rect x="198" y="156" width="166" height="76" rx="8" fill="var(--bg-subtle)" stroke="var(--svg-purple)" stroke-width="1.4" />
+        <text x="281" y="176" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-purple)">② 心理转折词</text>
+        <text x="281" y="196" text-anchor="middle" font-size="10.5" fill="var(--svg-ink)">标“却 / 忽然 / 顿住”</text>
+        <text x="281" y="214" text-anchor="middle" font-size="10" fill="var(--svg-muted)">锁定情感弧线拐点</text>
+
+        <rect x="376" y="156" width="166" height="76" rx="8" fill="var(--bg-subtle)" stroke="var(--svg-teal)" stroke-width="1.4" />
+        <text x="459" y="176" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-teal)">③ 侧面 / 旁人</text>
+        <text x="459" y="196" text-anchor="middle" font-size="10.5" fill="var(--svg-ink)">波浪线划环境与议论</text>
+        <text x="459" y="214" text-anchor="middle" font-size="10" fill="var(--svg-muted)">捕捉反差烘托效果</text>
+
+        <rect x="554" y="156" width="166" height="76" rx="8" fill="var(--bg-subtle)" stroke="var(--svg-amber)" stroke-width="1.4" />
+        <text x="637" y="176" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-amber)">④ 核心物象</text>
+        <text x="637" y="196" text-anchor="middle" font-size="10.5" fill="var(--svg-ink)">方框标反复出现旧物</text>
+        <text x="637" y="214" text-anchor="middle" font-size="10" fill="var(--svg-muted)">挖象征义与结构线索</text>
+      </svg>
+      <figcaption class="svg-caption">图 1：40 分钟四段考场节奏控制线与首遍阅读“四类人物锚点”圈画体系</figcaption>
+    </figure>
+  </div>
+
+  <div class="subtopic">
+    <h4>1.2 人物类阅读 6 大必考设问方式与秒杀答题结构表</h4>
+    <p>
+      0509 人物类现代文阅读万变不离其宗，95% 以上的考题都落在以下 6 种经典设问里。考场看清题干信号词，直接套入对应的<strong>满分结构</strong>，绝不漏点：
+    </p>
+
+    <div class="table-wrap">
+      <table class="chi-table">
+        <thead>
+          <tr>
+            <th style="width: 17%;">题型分类</th>
+            <th style="width: 18%;">高频题干信号词</th>
+            <th style="width: 11%;">考核目标</th>
+            <th style="width: 34%;">秒杀满分答题结构</th>
+            <th style="width: 20%;">头号丢分陷阱</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>① 直接事实检索与同义转述题</strong></td>
+            <td>“哪些原因”“有哪些表现”“请用自己的话概括”</td>
+            <td><span class="badge-p1">R1 / R3</span></td>
+            <td><strong>锁定位段 → 按分值分点列举 → 同义替换动词与形容词</strong>。1 分至少对应 1 个独立事实点，不合并、不遗漏。</td>
+            <td>直接整句照抄原文，或把并列的两个原因揉成含糊一句话。</td>
+          </tr>
+          <tr>
+            <td><strong>② 人物性格 / 品质概括题</strong></td>
+            <td>“是一个怎样的人”“体现了哪些品质 / 性格特点”</td>
+            <td><span class="badge-p1">R1 / R2</span></td>
+            <td><strong>双步走缺一不可：① 精准四字性格词（如“克己爱子”“坚守匠心”） + ② 文本具体事迹佐证</strong>。有双面反差时优先点出“外……内……”。</td>
+            <td>只贴空洞标签（“善良、勤劳”）不举事迹，或只复述情节不提炼性格词。</td>
+          </tr>
+          <tr>
+            <td><strong>③ 人物心理 / 情感变化弧线题</strong></td>
+            <td>“态度的变化过程”“心理经历了怎样的转变”</td>
+            <td><span class="badge-p2">R2 / R3</span></td>
+            <td><strong>三阶段写全 + 标明触发事件</strong>：起（初态情绪 + 缘由）→ 转（遭遇某关键事件/细节撞击后的动摇）→ 终（终态情感升华/释怀）。</td>
+            <td>只写开头和结尾，漏掉中间转折的“触发事件”，直接丢一半分数。</td>
+          </tr>
+          <tr>
+            <td><strong>④ 某句言外之意 / 潜台词题</strong></td>
+            <td>“这句话有什么深层含义”“为何这样说”“潜台词是什么”</td>
+            <td><span class="badge-p2">R2</span></td>
+            <td><strong>两层剥笋法：① 表层句意</strong>（字面上说了什么/做出什么推辞）<strong> + ② 深层心理/顾虑/真情</strong>（真正想掩饰的窘迫、委屈或深爱）。</td>
+            <td>按字面直译人物原话（把“我不饿”答成“他真的不饿”）。</td>
+          </tr>
+          <tr>
+            <td><strong>⑤ 环境 / 次要人物 / 物象作用题</strong></td>
+            <td>“写天气/街坊/旧物有何作用”“为何反复提到……”</td>
+            <td><span class="badge-p2">R2 / R4</span></td>
+            <td><strong>双维度全拿：① 内容层面</strong>（渲染氛围、侧面衬托或反衬主角精神品质、象征人物命运）<strong> + ② 结构层面</strong>（贯穿全文线索、推动情节、首尾呼应）。</td>
+            <td>只写“使文章更生动”这类万能废话，不结合主角性格与全文结构。</td>
+          </tr>
+          <tr>
+            <td><strong>⑥ 9 分人物语言赏析题</strong></td>
+            <td>“作者如何通过语言描写刻画人物形象 / 表达情感”</td>
+            <td><span class="badge-p2">R4</span></td>
+            <td><strong>4 处精词 × 四步闭环</strong>：选短小有力词句 → 释字面原义/修辞手法 → 绘语境画面与动态感 → 深扣人物心理、性格与主题主旨。</td>
+            <td>只抄长句子不拆词、只贴手法名词（“用了比喻很形象”）、停在复述句意。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>1.3 0509 头号扣分红线：「用自己的话（In your own words）」三步转述法</h4>
+    <p>
+      剑桥 0509 阅卷规则明确规定：凡题干出现<strong>“用自己的话概括/解释”</strong>，若考生整句照搬原文核心表述（哪怕意思完全对），考官会直接判 <code>0</code> 分或仅给最低档。记住下面这套考场可直接落笔的<strong>三步去照抄法</strong>：
+    </p>
+
+    <div class="thinking-box">
+      <div class="thinking-title">🧠 “去照抄”三步转述实战口诀：拆修饰 → 换上位 → 调语序</div>
+      <ol style="margin-bottom: 0;">
+        <li><strong>第一步：拆掉修饰语与修辞外壳</strong>——剥离比喻、夸张和繁复定语，只留“谁 + 处于什么状态 / 做了什么事”的骨架（例：“楼房像鸽子笼”剥壳后＝居住空间狭小局促）。</li>
+        <li><strong>第二步：把具体动词、形容词换成抽象上位词</strong>——原文越具体、越口语，你的转述就要越凝练、越书面（例：“眉头拧成疙瘩” → “神情焦灼担忧”；“把肉块往我碗底拨” → “不动声色地把好食留给晚辈”；“手猛地一僵” → “因震惊而瞬间失措”）。</li>
+        <li><strong>第三步：调整主语视角与句式语序</strong>——把原文的直述对话改成客观陈述，或把并列细碎动作合并成“因果 / 目的”句，使语言面貌彻底脱胎换骨，同时确保采分点一个不少。</li>
+      </ol>
+    </div>
+
+    <div class="vs-grid">
+      <div class="vs-card vs-wrong">
+        <div class="vs-head">✗ 整句照抄 / 换汤不换药（0–1 分）</div>
+        <p style="margin-bottom: 6px;"><strong>例 1 原文</strong>：父亲蹲在门槛上抽着旱烟说：“城里楼房像鸽子笼，连块能晒红薯干的空地都没有，我去了浑身不自在。”</p>
+        <p style="margin-bottom: 8px;"><strong>低分答法</strong>：因为城里楼房像鸽子笼，没有空地晒红薯干，父亲去了觉得<mark class="hl-err">浑身不自在</mark>。（核心词全盘照搬，未做抽象转述）</p>
+        <p style="margin-bottom: 6px;"><strong>例 2 原文</strong>：他擦镜片的手猛地一僵，镜片差点滑落，随后低着头默不作声地把工具一样样收进木匣。</p>
+        <p style="margin-bottom: 0;"><strong>低分答法</strong>：他擦镜片的手<mark class="hl-err">僵住了</mark>，差点把镜片<mark class="hl-err">掉下去</mark>，然后<mark class="hl-err">不说话</mark>地把工具收进盒子里。（只是把书面词换成口语直译，没写出情绪实质）</p>
+      </div>
+      <div class="vs-card vs-right">
+        <div class="vs-head">✓ 精准同义转述（满分拿全）</div>
+        <p style="margin-bottom: 6px;"><strong>例 1 满分答法（父亲为何拒进城）</strong>：</p>
+        <p style="margin-bottom: 8px;">① 嫌城市居所<mark class="hl-effect">狭小逼仄</mark>，缺少宽敞的户外劳作空间；② 习惯了乡间<mark class="hl-effect">自在熟悉的农家生活</mark>，难以适应拘束的城市节奏。</p>
+        <p style="margin-bottom: 6px;"><strong>例 2 满分答法（听闻拆迁时的反应）</strong>：</p>
+        <p style="margin-bottom: 0;">① 骤闻噩耗时内心<mark class="hl-effect">剧烈震动、惊愕失措</mark>；② 强抑不舍与悲凉，以<mark class="hl-effect">沉默克制</mark>的方式妥善收拾生计器具，流露出无奈与珍视。</p>
+      </div>
+    </div>
+
+    <div class="callout common-mistake">
+      <div class="callout-title">⚠️ 避坑提醒：什么词能保留，什么词必须换？</div>
+      <p style="margin-bottom: 0;">
+        <strong>可保留</strong>：专有名词、人名、地名、具体物品名称（如“怀表”“修表铺”“油纸伞”），强行替换反而易变味。<br />
+        <strong>必须换</strong>：支撑得分点的<strong>核心动词、形容词、成语、修辞喻体与人物原话</strong>，一律换成同义概括词或心理状态词！
+      </p>
+    </div>
+  </div>
+</article>
+
+<article class="topic-section sec-method" id="sec-methods">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3>2. 人物刻画五大核心手法深掘：正面四维 + 侧面烘托与物象映射</h3>
+      <div class="section-en-sub">Five Core Characterisation Techniques: Direct Four Dimensions + Indirect Foils &amp; Symbolic Motifs</div>
+      <div class="tier-row">
+        <span class="badge-p1">正面四维（动作 · 外貌 · 语言 · 心理）</span>
+        <span class="badge-p2">侧面烘托 + 物象象征</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="sec-methods">○ 标记掌握</button>
+  </div>
+
+  <div class="subtopic">
+    <h4>2.1 立体人物系统模型：正面四维 + 侧面三翼如何共同服务主旨</h4>
+    <p>
+      优秀的人物散文与小说从不直接大喊“他是一个伟大的好人”，而是通过<strong>正面四个维度</strong>与<strong>侧面三重烘托</strong>织成一张细节网。考场上你读到的每一处细节，最终都要沿着下图汇向中央的<strong>「人物性格内核、隐秘心理与主题深意」</strong>：
+    </p>
+
+    <figure class="svg-figure">
+      <svg viewBox="0 0 740 250" width="740" height="250" role="img" aria-label="正面四维描写与侧面烘托汇向立体人物形象与主题深意的结构图">
+        <defs>
+          <marker id="arrowAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--svg-red)" />
+          </marker>
+          <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--svg-blue)" />
+          </marker>
+          <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--svg-teal)" />
+          </marker>
+        </defs>
+
+        <rect x="0" y="0" width="740" height="250" rx="10" fill="var(--svg-bg)" />
+
+        <text x="370" y="21" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--svg-ink)">正面四维直接描写 + 侧面烘托与物象 → 汇向「立体人物与主题深意」</text>
+
+        <!-- Group Labels -->
+        <text x="128" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-blue)">正面四维刻画（Direct）</text>
+        <text x="612" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-teal)">侧面烘托与物象（Indirect）</text>
+
+        <!-- Left 4 Direct Boxes (x=20, w=216, center=128) -->
+        <rect x="20" y="45" width="216" height="42" rx="7" fill="var(--deep-bg)" stroke="var(--svg-blue)" stroke-width="1.5" />
+        <text x="128" y="62" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-blue)">① 动作微雕（精准动词链）</text>
+        <text x="128" y="78" text-anchor="middle" font-size="10" fill="var(--svg-ink)">微动作 → 隐忍 · 窘迫 · 深爱</text>
+
+        <rect x="20" y="95" width="216" height="42" rx="7" fill="var(--deep-bg)" stroke="var(--svg-blue)" stroke-width="1.5" />
+        <text x="128" y="112" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-blue)">② 外貌肖像（以貌见人）</text>
+        <text x="128" y="128" text-anchor="middle" font-size="10" fill="var(--svg-ink)">老茧眼神 → 沧桑 · 自尊 · 坚守</text>
+
+        <rect x="20" y="145" width="216" height="42" rx="7" fill="var(--deep-bg)" stroke="var(--svg-blue)" stroke-width="1.5" />
+        <text x="128" y="162" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-blue)">③ 语言描写与潜台词</text>
+        <text x="128" y="178" text-anchor="middle" font-size="10" fill="var(--svg-ink)">反话留白 → 顾虑 · 护短 · 克制</text>
+
+        <rect x="20" y="195" width="216" height="42" rx="7" fill="var(--deep-bg)" stroke="var(--svg-blue)" stroke-width="1.5" />
+        <text x="128" y="212" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-blue)">④ 心理冲突与情感弧线</text>
+        <text x="128" y="228" text-anchor="middle" font-size="10" fill="var(--svg-ink)">拐点翻转 → 愧疚 · 敬重 · 双面性</text>
+
+        <!-- Center Hub (x=276, w=188, center=370, y=72..204) -->
+        <rect x="276" y="72" width="188" height="132" rx="12" fill="var(--mistake-bg)" stroke="var(--svg-red)" stroke-width="2.2" />
+        <text x="370" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-red)">考场高分终极落脚点</text>
+        <text x="370" y="122" text-anchor="middle" font-size="14" font-weight="700" fill="var(--svg-ink)">立体人物形象</text>
+        <text x="370" y="143" text-anchor="middle" font-size="14" font-weight="700" fill="var(--svg-ink)">&amp; 主题深意</text>
+        <line x1="306" y1="156" x2="434" y2="156" stroke="var(--svg-red)" stroke-width="1" stroke-dasharray="3 3" />
+        <text x="370" y="174" text-anchor="middle" font-size="10.2" fill="var(--svg-ink)">外在细节 → 性格反差张力</text>
+        <text x="370" y="191" text-anchor="middle" font-size="10.2" fill="var(--svg-muted)">个体悲欢 → 时代人情温度</text>
+
+        <!-- Right 3 Indirect Boxes (x=504, w=216, center=612) -->
+        <rect x="504" y="48" width="216" height="54" rx="7" fill="var(--example-bg)" stroke="var(--svg-teal)" stroke-width="1.5" />
+        <text x="612" y="70" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-teal)">⑤ 环境氛围烘托</text>
+        <text x="612" y="88" text-anchor="middle" font-size="10" fill="var(--svg-ink)">寒风与暖灯 → 衬托坚韧温情</text>
+
+        <rect x="504" y="114" width="216" height="54" rx="7" fill="var(--example-bg)" stroke="var(--svg-teal)" stroke-width="1.5" />
+        <text x="612" y="136" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-teal)">⑥ 旁人反应与对比</text>
+        <text x="612" y="154" text-anchor="middle" font-size="10" fill="var(--svg-ink)">世俗浮躁 ↔ 主角定力风骨</text>
+
+        <rect x="504" y="180" width="216" height="54" rx="7" fill="var(--example-bg)" stroke="var(--svg-teal)" stroke-width="1.5" />
+        <text x="612" y="202" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-teal)">⑦ 核心物象象征</text>
+        <text x="612" y="220" text-anchor="middle" font-size="10" fill="var(--svg-ink)">旧器补丁 → 精神传承与线索</text>
+
+        <!-- Arrows: Left -> Center -->
+        <path d="M 236 66 C 254 66, 256 106, 273 108" fill="none" stroke="var(--svg-blue)" stroke-width="1.6" marker-end="url(#arrowBlue)" />
+        <path d="M 236 116 L 273 128" fill="none" stroke="var(--svg-blue)" stroke-width="1.6" marker-end="url(#arrowBlue)" />
+        <path d="M 236 166 L 273 152" fill="none" stroke="var(--svg-blue)" stroke-width="1.6" marker-end="url(#arrowBlue)" />
+        <path d="M 236 216 C 254 216, 256 174, 273 172" fill="none" stroke="var(--svg-blue)" stroke-width="1.6" marker-end="url(#arrowBlue)" />
+
+        <!-- Arrows: Right -> Center -->
+        <path d="M 504 75 C 486 75, 484 112, 467 114" fill="none" stroke="var(--svg-teal)" stroke-width="1.6" marker-end="url(#arrowTeal)" />
+        <path d="M 504 141 L 467 141" fill="none" stroke="var(--svg-teal)" stroke-width="1.6" marker-end="url(#arrowTeal)" />
+        <path d="M 504 207 C 486 207, 484 168, 467 166" fill="none" stroke="var(--svg-teal)" stroke-width="1.6" marker-end="url(#arrowTeal)" />
+      </svg>
+      <figcaption class="svg-caption">图 2：正面四维描写与侧面烘托、核心物象协同塑造立体人物的系统分析图</figcaption>
+    </figure>
+  </div>
+
+  <div class="subtopic">
+    <h4>2.2 五大人物描写手法“表层 → 深层”升格速查表</h4>
+
+    <div class="table-wrap">
+      <table class="chi-table">
+        <thead>
+          <tr>
+            <th style="width: 17%;">人物刻画手法</th>
+            <th style="width: 24%;">文本高频信号细节</th>
+            <th style="width: 20%;">浅层低分庸答（禁区）</th>
+            <th style="width: 39%;">0509 高分深挖方向（直指得分内核）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. 动作微雕</strong><br /><span class="badge-p1">精准动词链</span></td>
+            <td>摩挲、攥紧、顿住、拨、扒拉、蜷缩、推回、小心翼翼折好</td>
+            <td>“动作很细腻 / 他很紧张 / 表现了他很爱我”</td>
+            <td>拆解<strong>连续细微动作的力度与停顿</strong>：反推内心的隐忍克制、窘迫慌乱、克己成全、执拗不甘或深沉而不善言说的爱。</td>
+          </tr>
+          <tr>
+            <td><strong>2. 外貌肖像</strong><br /><span class="badge-p1">以貌见人</span></td>
+            <td>衣衫毛边、洗得发白的领口、粗糙裂口的老茧、浑浊转清亮的眼神</td>
+            <td>“说明他年纪很大 / 家里很穷 / 干了很多活”</td>
+            <td>绝不止步于“老/穷”！要上升到<strong>岁月沧桑与勤劳勋章、清贫却守体面的自尊、投入所爱时的职业尊严与赤诚光芒</strong>。</td>
+          </tr>
+          <tr>
+            <td><strong>3. 语言与潜台词</strong><br /><span class="badge-p1">反话 / 留白</span></td>
+            <td>“我不饿”“别管我”“这不算什么”、省略号停顿、答非所问或沉默</td>
+            <td>“他说自己不饿，说明他吃饱了 / 不在乎”</td>
+            <td>紧抓<strong>“言在此而意在彼”的潜台词（Subtext）</strong>：嘴硬推辞背后的护短与牺牲、轻描淡写背后的豁达扛事、沉默背后的委屈或深沉体谅。</td>
+          </tr>
+          <tr>
+            <td><strong>4. 心理与弧线</strong><br /><span class="badge-p2">冲突 / 双面性</span></td>
+            <td>嫌弃/误解 → 关键瞬间撞击 → 愧疚/敬重/释怀；外冷内热、倔强温柔</td>
+            <td>“后来我明白了他的好 / 他是个好人”</td>
+            <td>写全<strong>“初态 → 触发拐点 → 终态认知翻转”</strong>三段弧线，并点出人物的<strong>双面立体反差</strong>（如外表古板冷硬，内心炽热柔情）。</td>
+          </tr>
+          <tr>
+            <td><strong>5. 侧面与物象</strong><br /><span class="badge-p2">环境 / 对比 / 象征</span></td>
+            <td>寒风冷雨与屋里暖灯、旁人催促嫌弃、旧修表镜、补丁衣、裂纹茶缸</td>
+            <td>“天气很冷，衬托气氛 / 这件东西用了很久”</td>
+            <td><strong>内容 + 结构双落脚</strong>：以恶劣环境衬坚韧、以世俗浮躁反衬定力；借旧物映射人物精神风骨与坚守，同时充当贯穿线索或首尾呼应。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>2.3 五大手法考场实战拆解（怎么从字面挖到最高档）</h4>
+
+    <div class="worked-example">
+      <div class="worked-title">武器一：动作微雕（精准动词链）—— 从“小动作”反推“大情绪”</div>
+      <p style="margin-bottom: 8px;">
+        <strong>示例句</strong>：母亲悄悄把碗里仅有的两块瘦肉<mark class="hl-quote">拨</mark>进我碗底，自己低头飞快<mark class="hl-quote">扒拉</mark>着白饭；听见我说学费又要涨，她捏着筷子的手微微<mark class="hl-quote">顿住</mark>，随即在桌下悄悄<mark class="hl-quote">攥紧</mark>了洗得发白的围裙角，又反复<mark class="hl-quote">摩挲</mark>着那道磨平的边缝。
+      </p>
+      <ul style="margin-bottom: 0;">
+        <li><strong>“拨”与“扒拉”</strong>：对比一轻一急两个动作——“拨”是生怕被察觉的悄然偏爱，“扒拉”是敷衍自己、只求果腹的节俭，合起来立住母亲<strong>克己爱子、不动声色付出</strong>的形象。</li>
+        <li><strong>“顿住”</strong>：极短的动作停滞，恰如电影定格，泄露她骤闻学费上涨瞬间的<strong>内心震动与局促压力</strong>。</li>
+        <li><strong>“攥紧”与“摩挲”</strong>：藏在“桌下”的无意识微动作，既暴露出面对经济窘迫的<strong>焦虑无措</strong>，又借“摩挲”体现她强压慌乱、努力平复心情、<strong>绝不愿把重担流露给孩子看的隐忍与克制</strong>。</li>
+      </ul>
+    </div>
+
+    <div class="worked-example">
+      <div class="worked-title">武器二：外貌肖像（以貌见人）—— 跳过“又老又穷”，直击自尊与风骨</div>
+      <p style="margin-bottom: 8px;">
+        <strong>示例句</strong>：老人袖口早已<mark class="hl-quote">磨出细密的毛边</mark>，却洗得干干净净；一双布满<mark class="hl-quote">厚茧与裂口</mark>的手轻轻捧起旧怀表，原本有些<mark class="hl-quote">浑浊</mark>的眼睛凑近放大镜时，竟倏地<mark class="hl-quote">清亮</mark>起来。
+      </p>
+      <ul style="margin-bottom: 0;">
+        <li><strong>衣衫毛边 + 洗得干净</strong>：绝不只答“生活贫寒”，而要挖出<strong>“清贫中依然维持整洁体面的生活自尊”</strong>。</li>
+        <li><strong>厚茧与裂口</strong>：不是普通生理特征，而是数十年如一日俯身劳作刻下的<strong>岁月沧桑与工匠勋章</strong>。</li>
+        <li><strong>眼神由“浑浊”转“清亮”</strong>：极具张力的神态反差——平日里垂垂老矣，一触碰毕生挚爱的修表行当便瞬间焕发神采，凸显其<strong>对技艺的赤诚热爱与不可撼动的职业坚守</strong>。</li>
+      </ul>
+    </div>
+
+    <div class="worked-example">
+      <div class="worked-title">武器三：语言描写与潜台词（Subtext / 留白 / 反话）—— 听懂人物“没说出口的话”</div>
+      <p style="margin-bottom: 8px;">
+        人物类考题最爱在极短的对话里埋高分点。看到以下三类典型话语，必须立刻启动<strong>“字面 vs 潜台词”</strong>双层解码：
+      </p>
+      <ul style="margin-bottom: 0;">
+        <li><strong>善意反话（口是心非）</strong>：如“<mark class="hl-quote">我不饿，你们趁热吃</mark>”“<mark class="hl-quote">别管我，我这身子硬朗着呢</mark>”——表面拒绝关心，深层是<strong>宁可委屈自己也要成全家人</strong>的深爱，或<strong>不愿成为晚辈拖累的倔强自尊</strong>。</li>
+        <li><strong>轻描淡写（以轻言重）</strong>：如老人擦掉额头血痕却笑着说“<mark class="hl-quote">这不算什么，早习惯了</mark>”——用云淡风轻的口吻掩盖真实苦痛，反衬其历经磨难后<strong>举重若轻的坚韧与豁达</strong>。</li>
+        <li><strong>留白与沉默（此时无声胜有声）</strong>：如被误解时只低头整理工具、良久未发一言，或话到嘴边化作省略号——沉默不是理亏，而是<strong>不善言辞的憨厚隐忍、百感交集却无从辩白的酸楚与克制</strong>。</li>
+      </ul>
+    </div>
+
+    <div class="worked-example">
+      <div class="worked-title">武器四：心理冲突、情感弧线与双面立体性 —— 写出人物“活生生的张力”</div>
+      <p style="margin-bottom: 8px;">
+        IGCSE 0509 第一人称叙事散文极常考<strong>“叙述者（我）对主角态度的演变”</strong>与<strong>“主角性格的复杂双面性”</strong>：
+      </p>
+      <ul style="margin-bottom: 0;">
+        <li><strong>三段式情感弧线模板</strong>：<strong>起（误解 / 嫌弃 / 疏离）</strong>（如嫌弃祖父衣着寒酸、观念固执，在同学面前觉得丢脸） → <strong>转（关键瞬间撞击）</strong>（如深夜撞见祖父在冷风里为自己修补旧鞋，或在旧匣中发现多年珍藏的剪报） → <strong>终（愧疚自省 / 敬重 / 释怀）</strong>（彻底读懂长辈沉默的深情，内心涌起难以言表的惭愧与敬意）。</li>
+        <li><strong>双面立体人物加分公式</strong>：切忌把人物写扁！善用转折结构概括其性格张力——例如<strong>“外表古板严苛、不苟言笑，实则骨子里柔情护短、细腻体贴”</strong>，或<strong>“待己极尽节俭抠门，待客与守艺却极其慷慨执拗”</strong>。写出双面性，R2 人物概括立刻脱颖而出。</li>
+      </ul>
+    </div>
+
+    <div class="worked-example">
+      <div class="worked-title">武器五：侧面烘托与核心物象（环境 · 旁人 · 对比 · 道具象征）—— 借外物照见风骨</div>
+      <p style="margin-bottom: 8px;">
+        <strong>示例组合</strong>：腊月街头<mark class="hl-quote">寒风卷着碎雪</mark>，路人裹紧大衣匆匆奔避，隔壁店主多次催促“早点收摊吧，赚那几个硬币图啥”；唯独修表摊前那盏<mark class="hl-quote">昏黄小灯泡</mark>稳稳亮着，老人裹着<mark class="hl-quote">打了规整补丁的旧棉袄</mark>，仍俯身用那枚磨得发亮的<mark class="hl-quote">铜壳修表镜</mark>校对着齿轮。
+      </p>
+      <ul style="margin-bottom: 0;">
+        <li><strong>环境以寒衬暖</strong>：凛冽寒风与昏黄暖灯形成冷暖强对比，既渲染出谋生环境的清苦艰难，更烘托出老人内心<strong>坚守一方小摊的安宁、执着与人间烟火温情</strong>。</li>
+        <li><strong>旁人反应反衬</strong>：借路人的匆忙与隔壁店主的功利催促，从侧面反衬出主角<strong>不随世俗浮躁、不为微利动摇的定力与工匠操守</strong>。</li>
+        <li><strong>核心物象双重功用</strong>：“旧修表镜”与“规整补丁衣”在<strong>内容上</strong>象征着老人清贫守拙、一丝不苟的精神风骨与漫长手艺传承；在<strong>结构上</strong>往往作为贯穿全文的情感线索，并与结尾人物离去或传承形成首尾呼应，深化主旨。</li>
+      </ul>
+    </div>
+
+    <div class="callout deep-dive">
+      <div class="callout-title">🎯 落笔前 10 秒终极自检：三问锁死满分档</div>
+      <ol style="margin-bottom: 0;">
+        <li><strong>由外入内了吗？</strong>——我有没有把原文的“外在动作 / 衣貌 / 原话”真正翻译成“内在心理 / 性格品格”？</li>
+        <li><strong>标签配事迹了吗？</strong>——性格概括题里，每一个四字品质词后面是否都紧跟具体文本事迹？有没有尽量点出人物的双面立体反差？</li>
+        <li><strong>内容 + 结构兼顾了吗？</strong>——凡问环境、次要人物或核心物象的作用，是否既答了“烘托/衬托人物品质”，又检查了“线索 / 推动情节 / 首尾呼应”？</li>
+      </ol>
+    </div>
+  </div>
+</article>
+
+
+<article class="topic-section sec-effect" id="sec-effect">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3>3. 压轴 9 分人物语言赏析满分四步法 + 立体性格情感升格词库</h3>
+      <div class="section-en-sub">Paper 1 Writer's Effect (9 Marks · R4) &amp; Band 1 Character Lexis Bank</div>
+      <div class="tier-row">
+        <span class="badge-p1">压轴 9 分 · 约占全卷 40%</span>
+        <span class="badge-p2">考场配时：16 分钟核心攻坚</span>
+        <span class="badge-p1">精选 3 处 × 每处 3 分</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="sec-effect">○ 标记掌握</button>
+  </div>
+
+  <!-- 子节 3.1 -->
+  <div class="subtopic">
+    <h4>3.1 9 分赏析核心得分规则（0509 Examiner Report 铁律）与四步满分闭环</h4>
+    <p>
+      在明天 <strong>40 分钟人物类现代文阅读测验</strong> 中，压轴的 <strong>9 分语言赏析题（Writer's Effect / 赏析作者如何通过语言刻画人物）</strong> 通常占全卷约 <strong>40% 分值</strong>，是拉开 A* 与 B 档差距的绝对胜负手。剑桥考官报告（Examiner Report）反复强调两个高频死穴：
+    </p>
+
+    <div class="vs-grid">
+      <div class="vs-card vs-wrong">
+        <div class="vs-head">❌ 考场两大极端误区（必卡 3–5/9 分）</div>
+        <ul style="margin-bottom: 0;">
+          <li><strong>误区 A · 单点写太胖：</strong>只挑 1 句话写满 10 行，反复车轱辘转——考官给分有“覆盖广度”要求，单一例句再长也难以突破中档上限。</li>
+          <li><strong>误区 B · 撒网只贴标签：</strong>一口气抄 7–8 句话，每句只跟一句“生动形象地写出了他的爱”——全篇流于表面，最高只能拿 <strong>3–4/9 分</strong>。</li>
+        </ul>
+      </div>
+      <div class="vs-card vs-right">
+        <div class="vs-head">✅ 9 分黄金配比铁律（稳冲 8–9/9 分）</div>
+        <ul style="margin-bottom: 0;">
+          <li><strong>3 处 × 3 分结构：</strong>在指定段落中精选 <strong>3 处最具画面感与情感张力的人物描写词句</strong>（优先覆盖“动作微雕 / 肖像细节 / 语言潜台词 / 环境反衬”等不同角度）。</li>
+          <li><strong>每处写足 3–4 行：</strong>分段标号（①②③）作答，每处严格走完下方<strong>四步满分闭环</strong>，用时约 <strong>16 分钟</strong>（选句 2 min + 动笔 14 min）。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="formula-card">
+      <div><strong>🎯 9 分人物语言赏析 · 四步满分闭环公式（每处 3 分必踩满四环）</strong></div>
+      <div class="formula-main">① 精准引原词 + 辨手法 → ② 字面本义与画面还原 → ③ 语境深挖人物心理 / 性格 → ④ 情感张力与结构效果</div>
+      <ol style="margin-bottom: 0;">
+        <li><strong>① 精准引原词 + 辨手法（控字数，禁整句照抄）：</strong>只摘引最核心的 <strong>2–6 字关键词或短语</strong>（如“反复摩挲”“扣得一丝不苟”“矮了半截”），准确指明所用技法——精确动词、叠词、比喻、拟人、正反对比、短句停顿、神态留白、多感官描写或环境侧面烘托。</li>
+        <li><strong>② 字面本义与画面还原（绝不跳步！）：</strong>先回答“这个词在字面上原本描写怎样的<strong>质感、动态、声音、速度或光影</strong>？”把抽象文字还原成一个可看见、可听见的电影特写镜头，这是区分 5 分与 8 分的关键台阶。</li>
+        <li><strong>③ 语境深挖人物心理 / 性格（拒绝贴单薄好人卡）：</strong>结合上下文冲突，把刚才的镜头“翻译”成人物此刻<strong>克制、惶恐、倔强、自尊体面、酸楚愧疚或无声疼惜</strong>的复杂内心世界，写出人物的立体感与矛盾张力。</li>
+        <li><strong>④ 情感张力与结构效果（收束拔高）：</strong>点明该词句在全段/全文中的艺术作用——如烘托孤寂或温情氛围、与前文冷漠形成强烈反差、照应核心物象（如老灯、旧衣、工具），或以克制白描激发读者的代入共情。</li>
+      </ol>
+    </div>
+
+    <div class="thinking-box">
+      <div class="thinking-title">🧠 考场 30 秒选句雷达：哪 3 类人物描写最容易写出 9 分深度？</div>
+      <ul style="margin-bottom: 0;">
+        <li><strong>优先抓“反常/矛盾处”：</strong>如“袖口磨出毛边，却扣得一丝不苟”“笑着说出最心酸的话”——自带对比张力，第 ③ 步极易写出双面立体性格。</li>
+        <li><strong>优先抓“精细动词与感官词”：</strong>如“攥紧”“摩挲”“颤巍巍”“沙哑”“昏黄”——第 ② 步有丰富的字面动态与质感可拆，绝不会词穷。</li>
+        <li><strong>优先抓“沉默留白与侧面烘托”：</strong>如人物不说话只盯着窗外、或以寒风映衬暖灯——第 ④ 步天然可写“无声胜有声 / 以景衬人”的高阶赏析效果。</li>
+      </ul>
+    </div>
+
+    <div class="worked-example">
+      <div class="worked-title">📝 四步闭环单点示范（3/3 分标准写法 · 仅需 3–4 行）</div>
+      <p style="margin-bottom: 6px;">
+        <strong>原句节选：</strong>“母亲把那张折得四四方方的零钞，轻轻压在我枕头底下，转身时还不忘把被角掖得严严实实。”
+      </p>
+      <p style="margin-bottom: 0;">
+        <span class="kw">① 引词+手法</span> 作者连用“折得四四方方”“轻轻压”“掖得严严实实”等精准动作与叠词细节；
+        <span class="kw">② 字面画面</span> 勾勒出零钞平整方正的视觉形态，以及俯身放钱时放缓放轻、唯恐惊醒熟睡者的细腻动态镜头；
+        <span class="kw">③ 心理性格</span> 既折射母亲生活节俭、对每一分辛苦钱倍加珍视，又外化出她不愿正面施压、默默照顾子女自尊的细腻体贴与无声疼惜；
+        <span class="kw">④ 情感效果</span> 全程不著一字直抒母爱，却以克制日常的微动作让深沉牵挂直击人心，与后文“我”醒来后的愧疚形成强烈情感铺垫与共鸣。
+      </p>
+    </div>
+  </div>
+
+  <!-- 子节 3.2：SVG 图 3 -->
+  <div class="subtopic">
+    <h4>3.2 视觉对照：8–9/9 分四步满分闭环 vs 3–4/9 分致命空话黑名单</h4>
+    <figure class="svg-figure">
+      <svg viewBox="0 0 740 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="9分人物语言赏析四步满分闭环与四大致命空话黑名单对照图">
+        <defs>
+          <marker id="arrGreenStep" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-green)" />
+          </marker>
+        </defs>
+
+        <!-- 外框底板 -->
+        <rect x="2" y="2" width="736" height="246" rx="12" fill="var(--svg-bg)" stroke="var(--svg-grid)" stroke-width="1.5" />
+
+        <!-- 左侧：四步满分闭环 -->
+        <rect x="14" y="14" width="348" height="222" rx="10" fill="var(--svg-green)" fill-opacity="0.06" stroke="var(--svg-green)" stroke-width="1.5" />
+        <rect x="14" y="14" width="348" height="32" rx="10" fill="var(--svg-green)" fill-opacity="0.16" />
+        <text x="188" y="35" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-green)">四步满分闭环（稳拿 8–9/9 分）</text>
+
+        <!-- Step 1 -->
+        <rect x="28" y="54" width="320" height="34" rx="7" fill="var(--svg-bg)" stroke="var(--svg-blue)" stroke-width="1.4" />
+        <text x="188" y="75" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-ink)">① 精准引原词（2–6字）+ 辨析修辞与描写手法</text>
+        <line x1="188" y1="88" x2="188" y2="97" stroke="var(--svg-green)" stroke-width="1.8" marker-end="url(#arrGreenStep)" />
+
+        <!-- Step 2 -->
+        <rect x="28" y="99" width="320" height="34" rx="7" fill="var(--svg-bg)" stroke="var(--svg-teal)" stroke-width="1.4" />
+        <text x="188" y="120" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-ink)">② 拆字面本义：还原质感、动态、声音与画面</text>
+        <line x1="188" y1="133" x2="188" y2="142" stroke="var(--svg-green)" stroke-width="1.8" marker-end="url(#arrGreenStep)" />
+
+        <!-- Step 3 -->
+        <rect x="28" y="144" width="320" height="34" rx="7" fill="var(--svg-bg)" stroke="var(--svg-purple)" stroke-width="1.4" />
+        <text x="188" y="165" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-ink)">③ 联语境深挖：翻译人物隐秘心理与立体性格</text>
+        <line x1="188" y1="178" x2="188" y2="187" stroke="var(--svg-green)" stroke-width="1.8" marker-end="url(#arrGreenStep)" />
+
+        <!-- Step 4 -->
+        <rect x="28" y="189" width="320" height="34" rx="7" fill="var(--svg-bg)" stroke="var(--svg-amber)" stroke-width="1.4" />
+        <text x="188" y="210" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-ink)">④ 落结构效果：氛围反差、物象照应与读者共情</text>
+
+        <!-- 右侧：四大致命空话黑名单 -->
+        <rect x="378" y="14" width="348" height="222" rx="10" fill="var(--svg-red)" fill-opacity="0.06" stroke="var(--svg-red)" stroke-width="1.5" />
+        <rect x="378" y="14" width="348" height="32" rx="10" fill="var(--svg-red)" fill-opacity="0.16" />
+        <text x="552" y="35" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-red)">四大致命空话黑名单（卡死 3–4/9 分）</text>
+
+        <!-- Trap 1 -->
+        <rect x="392" y="54" width="320" height="34" rx="7" fill="var(--svg-bg)" stroke="var(--svg-red)" stroke-width="1.2" stroke-dasharray="4 2" />
+        <text x="552" y="75" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-red)">✕ 只写“生动形象”，未拆解词句具体画面</text>
+
+        <!-- Trap 2 -->
+        <rect x="392" y="99" width="320" height="34" rx="7" fill="var(--svg-bg)" stroke="var(--svg-red)" stroke-width="1.2" stroke-dasharray="4 2" />
+        <text x="552" y="120" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-red)">✕ 只翻译整句大意，脱离关键词空转不析词</text>
+
+        <!-- Trap 3 -->
+        <rect x="392" y="144" width="320" height="34" rx="7" fill="var(--svg-bg)" stroke="var(--svg-red)" stroke-width="1.2" stroke-dasharray="4 2" />
+        <text x="552" y="165" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-red)">✕ 乱贴修辞标签（把白描细节误判为比喻）</text>
+
+        <!-- Trap 4 -->
+        <rect x="392" y="189" width="320" height="34" rx="7" fill="var(--svg-bg)" stroke="var(--svg-red)" stroke-width="1.2" stroke-dasharray="4 2" />
+        <text x="552" y="210" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-red)">✕ 停在表层好品质，漏写人物深层心理矛盾</text>
+      </svg>
+      <figcaption class="svg-caption">图 3 · 0509 9 分人物语言赏析：左栏 3 处 × 四步闭环稳拿 Band 1；右栏四类套话直接封顶中低档</figcaption>
+    </figure>
+  </div>
+
+  <!-- 子节 3.3：五大常见禁句替代表 + 互动实验台 1 -->
+  <div class="subtopic">
+    <h4>3.3 「空洞套话 → 9 分精准分析」五大常见禁句替代表</h4>
+    <p>
+      改卷老师每天批改上百份试卷，看到下列 <strong>5 句万能废话</strong> 会直接判定为“未读懂语境、套用模板”。明天下笔前，只要脑中冒出左栏句子，立刻用右栏维度做精准替换：
+    </p>
+    <div class="table-wrap">
+      <table class="chi-table">
+        <thead>
+          <tr>
+            <th style="width: 19%;">低分禁句（考官零加分）</th>
+            <th style="width: 22%;">失分病根</th>
+            <th style="width: 28%;">9 分精准替换维度</th>
+            <th style="width: 31%;">考场升格示范句式</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><mark class="hl-err">“生动形象地写出了……”</mark></td>
+            <td>放之四海皆准的空壳形容，完全没有解释“具体生动在哪里”。</td>
+            <td>直接拆解词句的<strong>视觉动态、触觉质感、声音节奏或神态张力</strong>，说出具体画面感。</td>
+            <td><mark class="hl-effect">“‘颤巍巍’一词精准定格老人手指微抖、力不从心的迟缓动态，赋予画面强烈的沧桑实感。”</mark></td>
+          </tr>
+          <tr>
+            <td><mark class="hl-err">“表达了作者 / 人物的爱”</mark></td>
+            <td>情感过于笼统扁平，抹平了中国式亲情或人物情感的克制层次。</td>
+            <td>给“爱”加上<strong>表达方式 + 心理底色</strong>：如克制隐忍的牵挂、笨拙的疼惜、带愧疚的回望、无声的守护。</td>
+            <td><mark class="hl-effect">“将深沉笨拙的父爱藏进一句淡漠的嘱咐里，折射出长辈不善言辞却时刻牵挂的隐忍柔情。”</mark></td>
+          </tr>
+          <tr>
+            <td><mark class="hl-err">“突出了他的好品质”</mark></td>
+            <td>像写小学生总结，把立体有血肉的人压扁成“善良/勤劳/认真”标签。</td>
+            <td>写出人物性格的<strong>反差、底线与精神骨气</strong>：在什么困境下依然坚守什么原则。</td>
+            <td><mark class="hl-effect">“在生计窘迫的处境下仍不肯偷工减料，凸显其恪守职业底线、近乎执拗的匠心与尊严。”</mark></td>
+          </tr>
+          <tr>
+            <td><mark class="hl-err">“引起读者兴趣 / 吸引读者”</mark></td>
+            <td>纯属套话，未说明读者具体产生了什么情绪波动或阅读期待。</td>
+            <td>指明具体引发的<strong>心理效果</strong>：制造悬念好奇、拉近疏离感、带来骤然揪心的冲击，或触发自省共情。</td>
+            <td><mark class="hl-effect">“以反常的沉默制造情感悬念，令读者屏息体察人物压抑的悲恸，产生强烈的代入共情。”</mark></td>
+          </tr>
+          <tr>
+            <td><mark class="hl-err">“为下文做铺垫”</mark></td>
+            <td>泛泛而谈结构功能，没有点明“铺垫了具体哪一处转折或情绪爆发”。</td>
+            <td>必须<strong>绑定具体下文情节</strong>：说明它如何与后文形成反差、触发人物顿悟，或照应核心线索物象。</td>
+            <td><mark class="hl-effect">“前文刻意描摹他的冷淡敷衍，与后文深夜默默修伞的细节形成剧烈反转，使‘我’的幡然醒悟更具冲击力。”</mark></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout common-mistake">
+      <div class="callout-title">🚨 考前必记自检口诀：删掉它，句子还成立吗？</div>
+      <p style="margin-bottom: 0;">
+        写完每一处赏析后默问自己：<strong>“如果把我的分析原封不动贴到另一篇文章里，居然也说得通？”</strong>——如果说得通，就说明你写了空话！高分赏析必须长在<strong>这篇文章这个具体人物的骨肉上</strong>。立刻在下方实验台亲手对比 5 种高频描写的病答与满分升格版：
+      </p>
+    </div>
+
+    <!-- 第 1 台互动升格实验台占位符（严格优先放置 char_effect） -->
+    <div class="lab-box" data-lab-type="char_effect"></div>
+  </div>
+
+  <!-- 子节 3.4：6 大高频人物类型立体双面性格词库 + 互动实验台 2 -->
+  <div class="subtopic">
+    <h4>3.4 6 大高频人物类型「立体双面性格」精准表达库 + 辩证句式模板</h4>
+    <p>
+      无论是前面的 <strong>人物性格概括题（R1–R3）</strong>，还是压轴 <strong>9 分语言赏析的第 ③ 步</strong>，考官最赏识的永远是能看穿人物<strong>“外在表现与内在灵魂反差”</strong>的考生。背熟下表 6 大 0509 高频人物原型，用 <strong>“看似……实则……”</strong> 写出立体双面评语，直接拉满 Band 1 印象分：
+    </p>
+
+    <div class="table-wrap">
+      <table class="chi-table">
+        <thead>
+          <tr>
+            <th style="width: 15%;">高频人物类型</th>
+            <th style="width: 15%;">低分扁平词（慎用）</th>
+            <th style="width: 33%;">Band 1 立体双面性格词群</th>
+            <th style="width: 37%;">「看似……实则……」辩证高分句式模板</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. 长辈亲情</strong><br><span style="font-size:12px;color:var(--text-faint);">父爱 / 母爱 / 祖辈</span></td>
+            <td>很爱我、唠叨、辛苦、严厉</td>
+            <td><strong>外冷内热、嘴硬心软</strong>；克制隐忍、笨拙而深沉的牵挂；含辛茹苦却从不自怜；润物无声的偏爱</td>
+            <td><mark class="hl-quote">看似</mark>言辞冷淡寡言（或琐碎唠叨），<mark class="hl-quote">实则</mark>将满腔牵挂与疼惜咽进沉默日常，处处顾全晚辈的自尊与体面。</td>
+          </tr>
+          <tr>
+            <td><strong>2. 手艺人 / 匠人</strong><br><span style="font-size:12px;color:var(--text-faint);">修表 / 裁缝 / 木匠</span></td>
+            <td>认真、专业、固执、不懂变通</td>
+            <td><strong>一丝不苟、精益求精</strong>；近乎执拗的匠心坚守；甘守清寂、不逐浮华；守拙执着、恪守职业底线</td>
+            <td><mark class="hl-quote">看似</mark>固执落伍、与快节奏时代格格不入，<mark class="hl-quote">实则</mark>以近乎虔诚的慢功夫对抗浮躁，守护手艺人的尊严与底线。</td>
+          </tr>
+          <tr>
+            <td><strong>3. 底层劳动者</strong><br><span style="font-size:12px;color:var(--text-faint);">摊贩 / 门卫 / 清洁工</span></td>
+            <td>可怜、穷但善良、很尴尬</td>
+            <td><strong>清贫窘迫却不失体面与骨气</strong>；局促拘谨、小心翼翼的自尊；质朴厚道、安分守己；卑微处自带微光与热忱</td>
+            <td><mark class="hl-quote">看似</mark>身处卑微、言行局促谨慎，<mark class="hl-quote">实则</mark>内心澄澈滚烫，在生活重压下依然守住一份不肯将就的尊严与善意。</td>
+          </tr>
+          <tr>
+            <td><strong>4. 严慈师长</strong><br><span style="font-size:12px;color:var(--text-faint);">老师 / 授业前辈</span></td>
+            <td>很凶、严格、对我好</td>
+            <td><strong>严慈相济、言传身教</strong>；不怒自威却暗藏期许；洞察学生敏感自尊的智慧包容；亦师亦友的精神引路人</td>
+            <td><mark class="hl-quote">看似</mark>要求苛刻、不近人情，<mark class="hl-quote">实则</mark>以克制的严厉砥砺学生心性，在关键处用不动声色的护短托住少年的自尊。</td>
+          </tr>
+          <tr>
+            <td><strong>5. 成长和解中的“我”</strong><br><span style="font-size:12px;color:var(--text-faint);">第一人称少年视角</span></td>
+            <td>不懂事、叛逆、后悔、感动</td>
+            <td><strong>年少虚荣与盲目疏离</strong>；渴望挣脱束缚却未体察艰辛；由浅薄嫌弃转为幡然醒悟；迟来的愧疚、读懂与释怀</td>
+            <td>起初<mark class="hl-quote">看似</mark>满腹委屈与嫌弃，<mark class="hl-quote">实则</mark>源于年少轻狂的视野局限；及至目睹真相，终在迟来的愧疚中完成跨越代沟的精神成长。</td>
+          </tr>
+          <tr>
+            <td><strong>6. 清高傲骨人物</strong><br><span style="font-size:12px;color:var(--text-faint);">旧派学者 / 退隐艺人</span></td>
+            <td>骄傲、孤僻、落魄、可怜</td>
+            <td><strong>孤高自持、不肯折腰的风骨</strong>；落魄潦倒却不失精神体面；时代夹缝中的失落与凄清；清冷外表下深藏的赤诚</td>
+            <td><mark class="hl-quote">看似</mark>孤僻冷傲、难融俗世，<mark class="hl-quote">实则</mark>在时代失落中死守内心清贵，用看似迂阔的礼数维系着最后的精神风骨。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout examiner-tip">
+      <div class="callout-title">💡 考场万能三联升格句式（背熟这 3 句，概括与赏析通吃）</div>
+      <ul style="margin-bottom: 0;">
+        <li><strong>① 表里反差型（析性格）：</strong>“表面上……（冷淡/粗粝/严苛），实则内心……（细腻/滚烫/寄望深切），令人物形象丰满立体。”</li>
+        <li><strong>② 言行背离型（析潜台词）：</strong>“口中轻描淡写地说‘……’，行动上却……，一轻一重的错位将人物……的隐忍心理写透。”</li>
+        <li><strong>③ 弧线蜕变型（析“我”的心理变化）：</strong>“从起初的……（嫌弃/敷衍/误解），经由……（关键细节触动）骤然转为……（震动/愧疚），最终归于……（敬重/释怀）。”</li>
+      </ul>
+    </div>
+
+    <!-- 第 2 台互动词库实验台占位符（严格置于 char_effect 之后） -->
+    <div class="lab-box" data-lab-type="char_lexis"></div>
+  </div>
+</article>
+
+
+<article class="topic-section sec-effect" id="sec-handbook">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3>3.5 《文学术语手册》前 25 个术语全解 × 人物阅读提分对接库</h3>
+      <div class="section-en-sub">Handbook Terms 01–25 · IGCSE 0509 Character Reading &amp; 9-Mark Writer's Effect Alignment</div>
+      <div class="tier-row">
+        <span class="badge-p1">对齐《国际文凭中文 A 文学术语手册》01–25</span>
+        <span class="badge-p2">易混术语精细辨析 + 一键套句库</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="sec-handbook">○ 标记掌握</button>
+  </div>
+
+  <!-- 子节 3.5.1 -->
+  <div class="subtopic">
+    <h4>3.5.1 手册前 25 词在明天 0509 人物阅读中的战略分级</h4>
+    <p>
+      你桌面上的《国际文凭大学预科项目中文 A 课程文学术语手册》（董宁编著）共收 66 个术语，其中 <strong>01–19 属于第一部分（诗词赏评常用术语）</strong>、<strong>20–25 属于第二部分（散文赏评常用术语）的开篇精要</strong>。面向明天 <strong>40 分钟 IGCSE 0509 人物类现代文阅读</strong>，绝不能盲目死背，而要按以下「考场实用三层级」精准调用：
+    </p>
+    <ul>
+      <li><strong>★★★ 第一梯队 · 人物题 9 分赏析高频王牌（12 词）：</strong><code>01 意象</code>、<code>11 象征</code>、<code>12 夸张变形</code>、<code>13 通感变形</code>、<code>15 化虚为实</code>、<code>16 张力</code>、<code>18 反复</code>、<code>20 反语</code>、<code>22 气韵生动</code>、<code>23 欲扬先抑</code>、<code>24 衬托（正衬/反衬）</code>、<code>25 渲染烘托</code>（其中 23–25 几乎每篇写人散文/小说必撞见！）。</li>
+      <li><strong>★★☆ 第二梯队 · 人物对话潜台词与语气分析（5 词）：</strong><code>07 双关</code>、<code>08 含混</code>、<code>09 反诘</code>、<code>14 超常搭配</code>、<code>21 反讽</code>（尤其人物说话“言在此意在彼”或愤慨反问时极其精准）。</li>
+      <li><strong>★☆☆ 第三梯队 · 诗词构思为主 / 理解防生僻（8 词）：</strong><code>02 意境</code>、<code>03 错综</code>、<code>04 互文</code>、<code>05 复沓</code>、<code>06 戏拟</code>、<code>10 畸联</code>、<code>17 陌生化</code>、<code>19 母题</code>（其中 <code>02 意境</code> 在写景烘托人物结尾时可用，<code>19 母题</code> 可点明“亲情母题 / 匠心坚守母题”，其余知道定义不乱贴标签即可）。</li>
+    </ul>
+  </div>
+
+  <!-- 子节 3.5.2：SVG 图 4 -->
+  <div class="subtopic">
+    <h4>3.5.2 图解：手册前 25 术语向人物阅读高分点转化雷达图</h4>
+    <figure class="svg-figure">
+      <svg viewBox="0 0 740 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="文学术语手册01到25号词向人物阅读四大得分维度的转化图">
+        <defs>
+          <marker id="arrHb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--svg-teal)" />
+          </marker>
+        </defs>
+        <rect x="2" y="2" width="736" height="246" rx="12" fill="var(--svg-bg)" stroke="var(--svg-grid)" stroke-width="1.5" />
+        <text x="370" y="25" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-ink)">《文学术语手册》前 25 词 → 人物阅读四大高分点转化路径</text>
+
+        <!-- 左栏：四大术语群 -->
+        <rect x="14" y="42" width="302" height="42" rx="7" fill="var(--svg-blue)" fill-opacity="0.08" stroke="var(--svg-blue)" stroke-width="1.4" />
+        <text x="165" y="60" text-anchor="middle" font-size="10.8" font-weight="800" fill="var(--svg-blue)">① 物象虚实群：01意象 · 11象征 · 15化虚为实</text>
+        <text x="165" y="76" text-anchor="middle" font-size="9.6" fill="var(--svg-muted)">把无形情感化为旧怀表/破顶针/暖灯等可触物件</text>
+
+        <rect x="14" y="92" width="302" height="42" rx="7" fill="var(--svg-teal)" fill-opacity="0.08" stroke="var(--svg-teal)" stroke-width="1.4" />
+        <text x="165" y="110" text-anchor="middle" font-size="10.8" font-weight="800" fill="var(--svg-teal)">② 布局烘托群：23欲扬先抑 · 24衬托 · 25渲染</text>
+        <text x="165" y="126" text-anchor="middle" font-size="9.6" fill="var(--svg-muted)">先抑嫌弃后扬敬重 · 正反衬与环境氛围造势</text>
+
+        <rect x="14" y="142" width="302" height="42" rx="7" fill="var(--svg-purple)" fill-opacity="0.08" stroke="var(--svg-purple)" stroke-width="1.4" />
+        <text x="165" y="160" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--svg-purple)">③ 语言张力群：07双关 · 09反诘 · 16张力 · 20/21反语讽</text>
+        <text x="165" y="176" text-anchor="middle" font-size="9.6" fill="var(--svg-muted)">言在此意在彼 · 正话反说 · 克制与冲击之间拉扯</text>
+
+        <rect x="14" y="192" width="302" height="42" rx="7" fill="var(--svg-amber)" fill-opacity="0.08" stroke="var(--svg-amber)" stroke-width="1.4" />
+        <text x="165" y="210" text-anchor="middle" font-size="10.6" font-weight="800" fill="var(--svg-amber)">④ 感官韵律群：12夸张 · 13通感 · 18反复 · 22气韵</text>
+        <text x="165" y="226" text-anchor="middle" font-size="9.6" fill="var(--svg-muted)">跨感官挪移 + 传神写意 + 词句重现强化执念</text>
+
+        <!-- 中间箭头 -->
+        <line x1="318" y1="63" x2="356" y2="115" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arrHb)" />
+        <line x1="318" y1="113" x2="356" y2="128" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arrHb)" />
+        <line x1="318" y1="163" x2="356" y2="148" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arrHb)" />
+        <line x1="318" y1="213" x2="356" y2="162" stroke="var(--svg-teal)" stroke-width="1.8" marker-end="url(#arrHb)" />
+
+        <!-- 中央圆角框 -->
+        <rect x="362" y="96" width="122" height="84" rx="10" fill="var(--svg-red)" fill-opacity="0.10" stroke="var(--svg-red)" stroke-width="1.8" />
+        <text x="423" y="124" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--svg-red)">9 分赏析四步闭环</text>
+        <text x="423" y="144" text-anchor="middle" font-size="10" font-weight="700" fill="var(--svg-ink)">术语精确替代表达</text>
+        <text x="423" y="162" text-anchor="middle" font-size="9.8" fill="var(--svg-muted)">绝不空贴标签不拆词</text>
+
+        <line x1="486" y1="138" x2="514" y2="138" stroke="var(--svg-teal)" stroke-width="2" marker-end="url(#arrHb)" />
+
+        <!-- 右栏：0509 考卷直接加分项 -->
+        <rect x="520" y="48" width="206" height="178" rx="9" fill="var(--svg-green)" fill-opacity="0.08" stroke="var(--svg-green)" stroke-width="1.5" />
+        <text x="623" y="72" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-green)">0509 人物题直接得分点</text>
+        <text x="623" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">✓ 道具象征题：答出化虚为实</text>
+        <text x="623" y="124" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">✓ 态度转变题：点破欲扬先抑</text>
+        <text x="623" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">✓ 旁人/景物题：分清衬托与渲染</text>
+        <text x="623" y="176" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-ink)">✓ 对话潜台词：辨明反语与反诘</text>
+        <text x="623" y="204" text-anchor="middle" font-size="9.8" fill="var(--svg-muted)">* 02–06/10/17/19 备查防生僻</text>
+      </svg>
+      <div class="svg-caption">图 4 · 手册 01–25 术语向 IGCSE 0509 人物阅读得分点精准转化路径</div>
+    </figure>
+  </div>
+
+  <!-- 子节 3.5.3：四组原书重点辨析 -->
+  <div class="subtopic">
+    <h4>3.5.3 手册原书必背：4 组最易混淆的高频术语精细辨析</h4>
+    <div class="vs-grid">
+      <div class="vs-card vs-right">
+        <div class="vs-head">① 24 衬托（正衬 / 反衬） vs 对比（原书 P110 权威四辨）</div>
+        <ul style="margin-bottom: 0;">
+          <li><strong>主次之分：</strong><strong>衬托有主有次</strong>（本体为主，衬体为陪衬配角，如用学徒慌乱反衬老师傅沉稳）；<strong>对比双方并列不分主次</strong>（如前文富人骄奢与穷人清高并置）。</li>
+          <li><strong>正衬 vs 反衬：</strong>正衬性质一致（暖灯衬托老陈温柔匠心）；反衬性质相反（霓虹喧嚣反衬小铺静谧）。常见反衬包括以动衬静、以乐衬哀、以丑衬美。</li>
+        </ul>
+      </div>
+      <div class="vs-card vs-right">
+        <div class="vs-head">② 25 渲染烘托 vs 24 衬托（原书 P113–115 要诀）</div>
+        <ul style="margin-bottom: 0;">
+          <li><strong>渲染：</strong>侧重用环境、天气、声音、光影反复点染铺陈某种特定情绪或时代氛围（如“寒风呼啸、霓虹刺眼”先染足凄清压迫感）。</li>
+          <li><strong>烘托：</strong>出自国画“烘云托月”，不直接正面夸主角，而是先画周围人和环境搭建舞台背景，让主角在呼之欲出后给人<strong>“恍然大悟”</strong>般的鲜明感。</li>
+        </ul>
+      </div>
+      <div class="vs-card vs-right">
+        <div class="vs-head">③ 20 反语 vs 21 反讽 vs 09 反诘（说话态度精准定性）</div>
+        <ul style="margin-bottom: 0;">
+          <li><strong>20 反语（说反话）：</strong>常见正话反说（褒词贬用，如口头骂“真能干”实为讽刺）或反话正说（用嗔怪埋怨表达深爱与心疼，人物对话极高频！）。</li>
+          <li><strong>21 反讽：</strong>假装无知天真或用平淡语调包藏辛辣批判，让对象自己显露可笑荒谬之处。</li>
+          <li><strong>09 反诘：</strong>比一般“反问”更带<strong>追问、质问、责备或悲愤感</strong>，语气极强烈（“飞扬跋扈为谁雄？”）。</li>
+        </ul>
+      </div>
+      <div class="vs-card vs-right">
+        <div class="vs-head">④ 15 化虚为实 + 16 张力 + 23 欲扬先抑（三大 9 分压轴神技）</div>
+        <ul style="margin-bottom: 0;">
+          <li><strong>15 化虚为实：</strong>把抽象的“爱、岁月、浮躁”变成摸得着的实物或动作（如修表老陈把无形浮躁比作“渗不进来的液体”；母亲把母爱化进袖口补丁的“掌心温度”）。</li>
+          <li><strong>16 张力 Tension：</strong>字面冷静克制与内心剧烈暗涌之间的拉扯落差（“越不哭，背影矮半截越震人心”）。</li>
+          <li><strong>23 欲扬先抑：</strong>“抑”是过程铺垫，“扬”是最终敬重落脚点——前半写嫌弃或误解，后半翻转令人物形象陡然高大。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 子节 3.5.4：01–25 全术语逐一速查表 + 互动兵器库 -->
+  <div class="subtopic">
+    <h4>3.5.4 《文学术语手册》前 25 个词汇完整对照速查表（01–25）</h4>
+    <div class="table-wrap">
+      <table class="chi-table">
+        <thead>
+          <tr>
+            <th style="width:17%">手册编号与术语</th>
+            <th style="width:10%">0509 考频</th>
+            <th style="width:35%">原书本义与核心界定（第 1 版精炼）</th>
+            <th style="width:38%">明天人物阅读 / 9 分赏析直接迁移用法</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>01. 意象</strong><br><code>Imagery</code></td><td><span class="badge-p1">★★★ 高频</span></td><td>主观之“意”与客观之“象”结合：作者寓情思于具体物象，读者“以象会意”。</td><td>分析人物身边反复出现的核心物象（铜顶针、老台灯、旧书包）时点出其承载的情感或骨气。</td></tr>
+          <tr><td><strong>02. 意境</strong><br><code>Artistic conception</code></td><td><span class="badge-p2">★☆☆ 景中用</span></td><td>单个或一组意象组合交融形成情景相生、虚实结合的整体艺术画境与想象空间。</td><td>多用于人物篇开篇/结尾景物描写段，分析场景共同营造出的“清寂 / 孤守 / 温馨”氛围境界。</td></tr>
+          <tr><td><strong>03. 错综</strong><br><code>Intricate</code></td><td><span class="badge-p2">★☆☆ 句式</span></td><td>刻意打乱整齐语序、抽换字词或倒装前置，使句子参差错落以突出核心动作或意象。</td><td>遇到人物描写故意把某动作/时间词前置（倒装短句），点出其打破平铺直叙、强调核心瞬间的节奏作用。</td></tr>
+          <tr><td><strong>04. 互文</strong><br><code>Intertextuality</code></td><td><span class="badge-p2">★☆☆ 辨意</span></td><td>上下文两句看似分说实则互省互补（如“当窗理云鬓，对镜贴花黄”），理解须前后拼合。</td><td>读现代文偶见对偶并列描摹人物忙碌或穿梭两处时，避免机械切分，合起来概括人物一以贯之的状态。</td></tr>
+          <tr><td><strong>05. 复沓</strong><br><code>Refrain</code></td><td><span class="badge-p2">★☆☆ 节奏</span></td><td>主体句式基本一致，仅更换少数核心字词而回环往复咏唱（又称复唱）。</td><td>散文若在不同段落用高度相似的微调句感叹同一人物命运，可析其“一唱三叹、情绪层层推进”。</td></tr>
+          <tr><td><strong>06. 戏拟</strong><br><code>Parody</code></td><td><span class="badge-p2">★☆☆ 语态</span></td><td>故意模仿拆解前人经典文本模式、套入现代新语境，产生幽默、批判或反讽错位感。</td><td>极少直接考；若作者借用俗语/名言旧调却写出人物辛酸现实的反差，识别作者并非赞同原意而是在反讽。</td></tr>
+          <tr><td><strong>07. 双关</strong><br><code>Pun</code></td><td><span class="badge-p1">★★☆ 潜台词</span></td><td>借同音（谐音）或一词多义，造成语句“言在此而意在彼”的双重含义，含蓄蕴藉。</td><td>极适配人物对话/标题分析！如“表芯慢不得，人心也是”“补丁补的也是体面”兼指实物与做人道理。</td></tr>
+          <tr><td><strong>08. 含混</strong><br><code>Ambiguity</code></td><td><span class="badge-p1">★★☆ 留白</span></td><td>作为正面美学原则的“多义性”：单一词句同时指向多层复杂立场或矛盾情绪。</td><td>人物最后“似笑非笑叹了一声”包含欣慰、自嘲、辛酸与无奈等多义情绪，避免答成单一扁平情绪！</td></tr>
+          <tr><td><strong>09. 反诘</strong><br><code>Ask (in retort)</code></td><td><span class="badge-p1">★★☆ 语气</span></td><td>明知故问、只问不答，且比普通反问更具追问、质问、愤慨或急切辨白语气。</td><td>分析人物吵架/内心质问句时，用“反诘”点出说话人压抑不住的委屈、控诉或自我拷问力度。</td></tr>
+          <tr><td><strong>10. 畸联</strong><br><code>Association</code></td><td><span class="badge-p2">★☆☆ 跨界</span></td><td>打破常规逻辑，将大小、远近、虚实、因果悬殊的事物强制跨界连接，制造陌生震撼感。</td><td>写人散文偶尔出现大跨度联结（如“一克重的小齿轮竟压着半世纪的分量”），可用作修辞升格点。</td></tr>
+          <tr><td><strong>11. 象征</strong><br><code>Symbol</code></td><td><span class="badge-p1">★★★ 高频</span></td><td>以具体可感之物表现不可见的抽象观念或崇高精神品质（如白鸽→和平）。</td><td>9 分赏析末尾必升格！说明具体物件/光影不止写本身，还象征着人物某项跨时代品格（如微光/定力）。</td></tr>
+          <tr><td><strong>12. 夸张变形</strong><br><code>Exaggerated distortion</code></td><td><span class="badge-p1">★★★ 高频</span></td><td>对形象、程度做有目的的扩大、缩小或超前放大，凸显事物最鲜明本质特征。</td><td>人物神态高频考法（如“背影仿佛一瞬矮了半截”“心一下沉到井底”），析明放大绝非失实而是外化剧痛。</td></tr>
+          <tr><td><strong>13. 通感变形</strong><br><code>Synaesthesia</code></td><td><span class="badge-p1">★★★ 高频</span></td><td>打通听、视、嗅、味、触觉感官通道（又称“移觉”），如“冰冷的目光”“暖融融的叮咛”。</td><td>看到“声音脆生生”“话语沉甸甸/带着温度/刺人”时必点“通感”，解释把无形话语化作有触感的画面。</td></tr>
+          <tr><td><strong>14. 超常搭配</strong><br><code>Unusual diction</code></td><td><span class="badge-p1">★★☆ 炼字</span></td><td>不按常规主谓动宾组合词汇，产生意外的新鲜语义弹性（炼字高阶依据）。</td><td>赏析异常动词/形容词搭配（如“把日子缝进针脚”“时间被敲得很薄”）时极其好用，直击炼字功夫。</td></tr>
+          <tr><td><strong>15. 化虚为实</strong><br><code>Translate inexplicit...</code></td><td><span class="badge-p1">★★★ 王牌</span></td><td>把看不见摸不着的情感（爱、孤独、压力、时间）转化为可看、可触的实物与具体动作。</td><td>9 分赏析第 ② 步最强武器！点明作者把无形的焦虑/母爱具象为“渗不进的液体 / 掌心温度 / 裂缝顶针”。</td></tr>
+          <tr><td><strong>16. 张力</strong><br><code>Tension</code></td><td><span class="badge-p1">★★★ 王牌</span></td><td>相反相斥元素（克制与剧痛、喧闹与寂静、穷苦与尊严）共同拉扯所产生的绷紧力度。</td><td>解释“为什么人物越平静话越少反而越催泪 / 震撼”：内外情绪形成高度紧绷的心理张力。</td></tr>
+          <tr><td><strong>17. 陌生化</strong><br><code>De-familiarisation</code></td><td><span class="badge-p2">★☆☆ 视角</span></td><td>把习以为常的人或事以新奇、略带违和感的新角度重写，唤醒麻木习惯，促使读者深思。</td><td>人物身上反常规的言行（如“明明修破旧物件却比做手术还郑重”），借反常细节打破刻板印象。</td></tr>
+          <tr><td><strong>18. 反复</strong><br><code>Repetition</code></td><td><span class="badge-p1">★★★ 高频</span></td><td>分为连续反复与间隔反复；多次重现同一关键词或核心动作，以突出执念或深化情感。</td><td>人物某句话或某动作（如三次“摩挲”、间隔反复“别耽误”）反复出现，分析其情绪层递加重与核心强调作用。</td></tr>
+          <tr><td><strong>19. 母题</strong><br><code>Motif</code></td><td><span class="badge-p2">★☆☆ 主题</span></td><td>人类文学跨文本反复出现的原型观念（如亲情羁绊、命运抗争、代沟与和解、传统坚守）。</td><td>用于总结全文主旨或末尾评价，指出人物小事折射出普遍共鸣的“代际亲情与时代守望”人文母题。</td></tr>
+          <tr><td><strong>20. 反语</strong><br><code>Antiphrasis</code></td><td><span class="badge-p1">★★★ 对话</span></td><td>正话反说（褒词贬用）或反话正说（用嗔怪/否定字面表达深爱与疼惜）。</td><td>人物嘴硬说“谁稀罕这点手艺”“拿回去别烦我”，必须透过字面反说读出人物深层的关爱或委屈窘迫。</td></tr>
+          <tr><td><strong>21. 反讽</strong><br><code>Irony</code></td><td><span class="badge-p1">★★☆ 态度</span></td><td>用冷静平淡、假装不知或错位对照的方法暴露人物浅薄虚荣或现实矛盾的讽刺效果。</td><td>适合写旁人势利眼与主人公淡然对照，或成年“我”回望少年轻狂虚荣时流露的自嘲式轻微反讽。</td></tr>
+          <tr><td><strong>22. 气韵生动</strong><br><code>Vivid artistic...</code></td><td><span class="badge-p1">★★★ 高阶</span></td><td>源自画论：人物不止外形写得像（形似），更传神写出内在神气韵味与精神风骨（神似）。</td><td>当人物一个背影、一个眼神瞬间“活起来”定格全篇灵魂时，用作 9 分赏析第 ④ 步的高雅评语极加分。</td></tr>
+          <tr><td><strong>23. 欲扬先抑</strong><br><code>Praise after criticism</code></td><td><span class="badge-p1">★★★ 王牌</span></td><td>要褒扬敬重人物，先抑笔写其貌不扬、看似固执/寒酸或令“我”嫌弃，后翻转抬升。</td><td>写人记叙文最常见骨架！直接解答“为何开头先写他的缺点/我嫌弃他”，形成鲜明反差、令结局更震撼。</td></tr>
+          <tr><td><strong>24. 衬托</strong><br><code>Serve as a foil</code></td><td><span class="badge-p1">★★★ 王牌</span></td><td>有主有次地用相似物（正衬）或相反物（反衬）来陪衬、突出主体人物的性格光彩。</td><td>看到急躁顾客衬托老陈沉稳、暴风雨衬托坚守者时，准确区分“反衬/正衬”，绝不笼统只写“比喻”。</td></tr>
+          <tr><td><strong>25. 渲染烘托</strong><br><code>Embellish background</code></td><td><span class="badge-p1">★★★ 王牌</span></td><td>画论技法：先浓墨勾画环境背景或旁人动静营造特定氛围，烘托主角鲜明登场，令读者恍然大悟。</td><td>分析开篇街景声响或深夜雨风段落的作用：为人物登场铺垫心理舞台，在对比中凸显主角人格高度。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="lab-box" data-lab-type="char_terms"></div>
+  </div>
+</article>
+
+
+<article class="topic-section sec-mock" id="sec-mock">
+  <div class="section-header">
+    <h3>4. 40 分钟全真模拟实战（匠人篇 23 分全卷 + 亲情篇热身精批）</h3>
+    <button type="button" class="master-btn" data-section-id="sec-mock">○ 标记掌握</button>
+  </div>
+
+  <p class="section-lead">考前最有效的提分方式，是严格按 <strong>40 分钟</strong> 考场节奏完整落地作答，再逐项对照红笔评分细则复盘。请先启动下方计时与估分实验台，完成《修表铺里的老陈》（23 分全真卷），再用《母亲的旧针线笸箩》热身精练“嫌弃疏离 → 读懂愧疚”这一 0509 亲情成长高频弧线。</p>
+
+  <div class="lab-box" data-lab-type="char_timer"></div>
+
+  <!-- ==================== 实战篇一：匠人篇 23 分全真模拟卷 ==================== -->
+  <div class="subtopic" id="mock-passage-1">
+    <h4>实战篇一 · 40 分钟标准限时模拟考卷（满分 23 分 · 写人匠心题材）</h4>
+
+    <div class="exam-tip-bar">
+      <strong>考场时间分配建议：</strong>
+      <span>① 精读圈画（8 分钟，随手标出外貌/动作/语言/情感转折句）</span> ·
+      <span>② Q1–Q5 客观提炼与人物分析（14 分钟，坚持“不照抄原句”）</span> ·
+      <span>③ Q6 压轴 9 分语言赏析（15 分钟，精选 3 处词句走稳四步法）</span> ·
+      <span>④ 复核去照抄与补漏（3 分钟）</span>
+    </div>
+
+    <div class="reading-passage">
+      <div class="passage-header">
+        <h5>修表铺里的老陈</h5>
+        <span class="passage-meta">体裁：写人现代散文 · 篇幅：约 1000 字 · 考查能力：R1–R4 全覆盖（满分 23 分）</span>
+      </div>
+
+      <p><span class="para-tag">第 1 段</span>老城西口的旧巷翻新后，两旁早已被亮晃晃的奶茶店、霓虹闪烁的手机快修铺和人来人往的快递驿站挤满。夹在喧闹门面缝隙里的，是间不足十平米的低矮木门铺子，褪色木牌上写着“陈记钟表”，玻璃柜台蒙着薄灰，显得格格不入。每次路过，我都觉得它破旧寒酸，连带终日坐在柜台后的老陈，也在我眼里显得呆板落伍，早晚要被这条街淘汰。</p>
+
+      <p><span class="para-tag">第 2 段</span>直到祖父留下的老机械表停了走，我才第一次推开那扇吱呀作响的木门。近看才发现，老陈六十开外，背微驼，常年穿一件洗得泛白的藏青劳动布外套。右侧袖口因长年抵在硬木工作台边缘，磨出一圈毛糙的浅白线头，肘部泛着经年累月的暗光。他鼻梁上架着镜腿缠了白胶布的老花镜，右眼另卡着枚黑胶寸镜；粗糙微黄的指腹布满细碎旧痕，剪得极短的指甲缝里，嵌着洗不净的淡黑机油渍。</p>
+
+      <p><span class="para-tag">第 3 段</span>接过表，老陈旋亮鹅颈台灯，橘黄灯晕瞬间将方寸绒布垫照得透亮。他微微俯身，仿佛整个人都沉进那枚硬币大小的表盘里。左手稳稳抵住表壳，右手执一把针尖般细长的精钢镊子，手腕悬空却纹丝不动。挑起比发丝还细的游丝时，他下意识屏住呼吸，连镜片后的睫毛都几乎不再颤动，额角沁出细密汗珠也顾不上拭去。镊尖轻轻一拨、一放、一扣，轻缓得如同在薄冰上绣花，又精准得像刻进骨血的本能。窗外车笛阵阵，铺子里却仿佛隔了一层无形琉璃，半点浮躁都渗不进来。</p>
+
+      <p><span class="para-tag">第 4 段</span>正看着，一名西装笔挺的年轻顾客匆匆推门，将名表往柜台上一搁，催道：“师傅，半小时能修好吗？我赶着见客户，隔壁换手机屏才十分钟。”老陈透过镜片边缘瞥了他一眼，没因语气轻慢而动怒，只默不作声把表凑到灯下细听了半晌，才缓缓摘下寸镜，声音低沉平和：“机芯积了干油，得拆洗、晾干、重校，急着合盖，过两天还得停。”年轻人啧了一声，焦躁地催促。老陈把表轻轻推回绒布中央，淡淡回道：“表芯急不得，人也一样。”那一瞬，我心头猛地一震，忽然觉得他并非死板固执，话里藏着某种沉甸甸的分量。</p>
+
+      <p><span class="para-tag">第 5 段</span>两天后来取表，恰见一个背着褪色书包的小女孩怯生生凑到柜台边，捧出块表带发黄、表壳裂了细纹的廉价电子表，低声说自己抠开了后盖，怎么按都不亮。我暗想，这种十几块钱的表早该扔了，何必费神。老陈却放下手头的名表，接过它时神情竟比方才更郑重几分。他先用气吹拂净表槽浮灰，拿小镊子小心扶正歪斜的铜片，换上新纽扣电池，又用软布擦亮刮花的表蒙。屏幕重现数字，女孩眼睛一亮，忙递上皱巴巴的五块钱。老陈摆手推回，眼角挤出温厚的皱纹：“没动大件，顺手的事，快回家写作业吧。”目送女孩蹦跳远去，我心底长久以来的轻慢彻底消融，涌起一阵既惭愧又由衷敬重的暖意。</p>
+
+      <p><span class="para-tag">第 6 段</span>暮色四合，老街霓虹渐次亮起，人潮与车流如退不去的洪流涌过巷口。我取回旧表时，老陈已重戴寸镜，微驼着背俯在昏黄的台灯下。暖黄光柱斜落在他花白的鬓角与磨毛的袖口上，像在喧嚣世间为他圈出一座沉静的孤岛。听着怀中重新苏醒的“滴答、滴答”声，我忽然明白：时代滚滚向前，人人都习惯用“快”和“换新”打发日子，可总要有人守在一盏昏黄的灯下，把走慢的时光一点点拨正，把浮躁的人心一寸寸安放。那细微而笃定的秒针声，虽不张扬，却比整条街的霓虹更长久地敲进了我的心里。</p>
+    </div>
+
+    <h5>模拟试题（共 6 题 · 满分 23 分）</h5>
+
+    <div class="exam-q">
+      <p><strong>Q1（2 分 · R1 信息定位与转述）</strong>：老陈的铺面处于怎样的周边环境？请用自己的话概括两点。</p>
+    </div>
+
+    <div class="exam-q">
+      <p><strong>Q2（3 分 · R2 人物动作与外貌推断）</strong>：从第 2–3 段中，哪些细节可以看出老陈对修表技艺的极致专注与长年操劳？（答出 3 点，尽量用自己的话概括）</p>
+    </div>
+
+    <div class="exam-q">
+      <p><strong>Q3（3 分 · R2 语言潜台词理解）</strong>：第 4 段中，面对年轻顾客的不耐烦催促，老陈只淡淡回了一句“表芯急不得，人也一样”。这句话包含哪两层深意？</p>
+    </div>
+
+    <div class="exam-q">
+      <p><strong>Q4（3 分 · R3 人物情感与“我”的态度转变）</strong>：梳理“我”对老陈态度的三阶段变化，并点明触发最终转变的关键一幕。</p>
+    </div>
+
+    <div class="exam-q">
+      <p><strong>Q5（3 分 · R3 人物立体性格概括）</strong>：结合全文，概括老陈身上三种核心品质，并各配一句简明的文本依据。</p>
+    </div>
+
+    <div class="exam-q">
+      <p><strong>Q6（9 分 · R4 压轴人物语言赏析）</strong>：重新阅读第 3 段与第 6 段，分析作者是如何通过精准的用词与描写手法刻画老陈的形象及表达情感的？（从两段中共选择 3 处有表现力的词句展开深入分析）</p>
+    </div>
+
+    <h5>红笔评分细则与满分范答（请作答后再展开自批）</h5>
+
+    <!-- ms-details 1 -->
+    <details class="ms-details">
+      <summary>① Q1–Q2 评分细则与“去照抄”高分转述示范（共 5 分）</summary>
+      <div class="ms-body">
+        <h6>Q1（2 分 · R1 信息定位与转述）</h6>
+        <ul>
+          <li><strong>踩分点 1（1 分）</strong>：周边已被现代化的商业店铺包围，环境十分喧闹繁忙（对应第 1 段奶茶店、手机快修铺、快递驿站林立且人来人往）。</li>
+          <li><strong>踩分点 2（1 分）</strong>：老陈的小铺夹杂其间，规模狭小、陈旧冷清，与光鲜热闹的周围环境形成鲜明反差（显得格格不入）。</li>
+        </ul>
+        <p><strong>去照抄对照示范：</strong></p>
+        <ul>
+          <li><mark class="hl-err">照抄风险病答（仅得 1 分）</mark>：两旁被亮晃晃的奶茶店、手机快修铺和快递驿站挤满，他的是不足十平米的低矮木门铺子，玻璃柜台蒙着薄灰。（直接搬运原句，未做概括提炼）</li>
+          <li><mark class="hl-effect">满分转述范答（2/2 分）</mark>：① 周围遍布现代化、节奏快捷的新潮商铺，人流密集、喧嚣热闹；② 老陈低矮陈旧的小铺夹在其中，显得狭小冷清，与繁华的街景格格不入。</li>
+        </ul>
+
+        <h6>Q2（3 分 · R2 人物动作与外貌推断 · 任答 3 点，须兼顾“操劳”与“专注”）</h6>
+        <ul>
+          <li><strong>长年操劳依据（外貌磨损）</strong>：① 劳动布外套右侧袖口因长年抵桌而磨出毛边、肘部发亮，且背脊微驼，可见数十年伏案修表的辛劳；② 手指粗糙、布满旧划痕且指甲缝渗入洗不掉的机油，老花镜镜腿缠胶布仍继续使用，体现其长年与精密零件打交道且生活简朴。</li>
+          <li><strong>极致专注依据（动作神态）</strong>：③ 修表时微微俯身仿佛融入表盘，手腕悬空持镊却纹丝不动；④ 拨弄极细的游丝时屏住呼吸、睫毛几乎静止，额头冒汗也无暇擦拭，对外界车笛声充耳不闻，足见全神贯注、心无旁骛。</li>
+        </ul>
+        <p><strong>考官红笔提醒：</strong>题目同时问了“极致专注”与“长年操劳”两个维度，答满 3 点时务必<strong>两者兼顾</strong>（例如 1 点操劳 + 2 点专注，或 2 点操劳 + 1 点专注），只写其中一个维度最多得 2 分。</p>
+      </div>
+    </details>
+
+    <!-- ms-details 2 -->
+    <details class="ms-details">
+      <summary>② Q3–Q4 潜台词拆解与“我”的心理弧线踩分点（共 6 分）</summary>
+      <div class="ms-body">
+        <h6>Q3（3 分 · R2 语言潜台词理解）</h6>
+        <ul>
+          <li><strong>第一层 · 事理/技艺层（1 分）</strong>：<mark class="hl-effect">修表必须循序渐进、遵循工艺规律</mark>。机芯清理、晾干与校对缺一不可，若为求快而草草敷衍，手表很快会再次故障，体现了老陈对专业原则的坚守。</li>
+          <li><strong>第二层 · 人理/处世层（2 分）</strong>：<mark class="hl-effect">借修表委婉劝诫年轻人（及浮躁的现代人）做事做人不可急功近利</mark>。面对快节奏的都市生活，更需要沉下心来保持耐心、踏实沉淀；同时也是对对方无礼催促的不卑不亢的温和回应。</li>
+        </ul>
+        <p><strong>避坑点拨：</strong>答潜台词切忌只翻译前半句“修表不能着急”。0509 设 3 分时，深层的人生哲理与对当下浮躁风气的委婉点拨才是核心拉分项（占 2 分）。</p>
+
+        <h6>Q4（3 分 · R3 态度三阶段变化 + 关键触发事件）</h6>
+        <ul>
+          <li><strong>阶段一 · 初印象（0.5 分）</strong>：<mark class="hl-effect">轻视与疏离</mark>——路过时觉得铺子寒酸过时，认为老陈呆板落伍、注定被时代淘汰（第 1 段）。</li>
+          <li><strong>阶段二 · 初次动摇（0.5 分）</strong>：<mark class="hl-effect">讶异与触动</mark>——亲见老陈沉静修表并以一句“表芯急不得，人也一样”温和回应催促后，意识到他并非死板，内心开始重新审视（第 4 段）。</li>
+          <li><strong>阶段三 · 彻底转变（1 分）</strong>：<mark class="hl-effect">羞愧与由衷敬重</mark>——原有轻慢彻底消融，对他坚守慢时光的匠心生出深深的敬佩与自省（第 5–6 段）。</li>
+          <li><strong>触发最终转变的关键一幕（1 分）</strong>：<mark class="hl-effect">老陈放下名表，格外郑重地帮小女孩细心修好一块廉价破旧的电子表、擦亮表蒙，并婉拒五元酬金</mark>（第 5 段）。</li>
+        </ul>
+      </div>
+    </details>
+
+    <!-- ms-details 3 -->
+    <details class="ms-details">
+      <summary>③ Q5 人物立体性格概括三要点规范答法（共 3 分）</summary>
+      <div class="ms-body">
+        <p><strong>答题公式：</strong><strong>精准品质词（不空泛）＋ 简明文本依据（用自己的话概括）</strong>，每点 1 分，答出以下任意 3 组且不重复即可满分：</p>
+        <ol>
+          <li><strong>精益求精、专注敬业（匠心严谨）</strong>：修表时屏气凝神、手稳如磐，对机芯清理与校对绝不因赶时间而偷工减料。</li>
+          <li><strong>沉稳淡定、不卑不亢（坚守原则）</strong>：面对西装顾客的轻慢与焦躁催促，既不动怒争执，也不妥协降标，只用平和而有分量的话语坚持工序。</li>
+          <li><strong>仁厚善良、一视同仁（淡泊重情）</strong>：不以表的贵贱区别对待，愿意停下修名表去郑重修复小女孩的廉价电子表，并笑着推回微薄的维修费。</li>
+          <li><strong>节俭朴素、安于清贫（可作备选点）</strong>：穿着袖口磨毛的旧劳动布衣、戴着胶布粘补的老花镜，在繁华喧嚣的新街里甘守方寸小铺。</li>
+        </ol>
+        <p><strong>红笔警示：</strong>严禁只写“老陈很善良、很敬业、很耐心”三个光秃秃的词语，没有对应文本事实支撑会直接折半扣分；同时避免把“有耐心”与“不急躁”拆成两点重复作答。</p>
+      </div>
+    </details>
+
+    <!-- ms-details 4 -->
+    <details class="ms-details">
+      <summary>④ Q6 压轴 9 分语言赏析：「4/9 分空话病答 vs 9/9 分四步满分范答」红笔逐句对照</summary>
+      <div class="ms-body">
+        <p><strong>9 分压轴题评分逻辑：</strong>考官按“所选词句是否精准聚焦（不是大段抄句）＋ 是否紧扣词语本义与修辞手法 ＋ 是否落回人物形象、氛围与作者情感”综合给分。下表把同一段文字的<strong>中低分空话病答</strong>与<strong>9 分四步满分范答</strong>逐处并排对照：</p>
+
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th style="width:14%">赏析切入点</th>
+              <th style="width:36%">4/9 分空话病答（典型失分样本）</th>
+              <th style="width:50%">9/9 分四步满分范答（引词 → 析法 → 刻画形象 → 扣情主旨）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>例一（第 3 段）</strong><br>细节动作与比喻</td>
+              <td>作者写了“轻轻一拨、一放、一扣，如同在薄冰上绣花”，运用了比喻和动作描写，<mark class="hl-err">生动形象地写出了老陈修表技术很高超，非常认真，表达了作者对老陈的赞美之情。</mark><br><br><strong>红笔扣分病因：</strong>只贴手法标签 + 万能套话（“生动形象”“技术高超”），完全没拆解三个动词的节奏感，也没解释“薄冰上绣花”为何精妙。</td>
+              <td>作者以短促连贯的动作链 <mark class="hl-quote">“轻轻一拨、一放、一扣”</mark> 搭配比喻 <mark class="hl-quote">“如同在薄冰上绣花”</mark>。“拨、放、扣”三字细密紧凑，层层递进地还原了修表工序中分毫不差的微操节奏；而“薄冰”强调极易碎裂的高风险，“绣花”突出极致细腻与柔韧，二者叠加，<mark class="hl-effect">极具画面感地凸显出老陈手下举重若轻的娴熟功力与如履薄冰的敬畏之心</mark>，让读者深切感受到传统手艺人沉潜数十年才练就的匠心定力。</td>
+            </tr>
+            <tr>
+              <td><strong>例二（第 3 段）</strong><br>极致专注与环境衬托</td>
+              <td>“仿佛隔了一层无形琉璃，半点浮躁都渗不进来”这句话写得很好，说明铺子很安静，<mark class="hl-err">突出了老陈不受外界影响，表现了他的专心致志。</mark><br><br><strong>红笔扣分病因：</strong>泛泛而谈“写得很好”，没有扣住“无形琉璃”的通透感与“渗”字的具象化表达，未点出内外对比的张力。</td>
+              <td>作者巧用暗喻与动词 <mark class="hl-quote">“仿佛隔了一层无形琉璃，半点浮躁都渗不进来”</mark>，将窗外刺耳的“车笛阵阵”与铺内屏息凝神的静谧构成鲜明声景对比。“琉璃”清透而坚韧，既写出老陈与世俗街市近在咫尺却精神独立的状态；一个 <mark class="hl-quote">“渗”</mark> 字将无形的现代浮躁化为试图入侵的液体，却被阻挡在外，<mark class="hl-effect">极具感染力地烘托出老陈以专注筑起的精神结界，流露出“我”初见此景时的震撼与由衷折服</mark>。</td>
+            </tr>
+            <tr>
+              <td><strong>例三（第 6 段）</strong><br>光影意象与物象升华</td>
+              <td>第 6 段把台灯照在老陈身上比作“沉静的孤岛”，又写了“滴答、滴答”的秒针声，<mark class="hl-err">首尾呼应，升华了文章主题，让人印象深刻。</mark><br><br><strong>红笔扣分病因：</strong>只会堆砌“首尾呼应”“升华主题”等空壳术语，没有把“孤岛”与“洪流”、“秒针声”与“霓虹”的象征对比说透。</td>
+              <td>结尾作者以 <mark class="hl-quote">“暖黄光柱……圈出一座沉静的孤岛”</mark> 与前文的 <mark class="hl-quote">“退不去的洪流”</mark> 形成强烈视觉对照：“孤岛”并非凄凉孤立，而是被暖光守护的精神坐标，刻画出老陈在奔涌的时代浪潮中岿然不动的坚守姿态。同时，作者用 <mark class="hl-quote">“拨正”</mark> 与 <mark class="hl-quote">“安放”</mark> 两个富有力度的动词，将修表之技升华为安顿人心的力量，并让细微笃定的 <mark class="hl-quote">“秒针声”</mark> 胜过喧闹的 <mark class="hl-quote">“整条街的霓虹”</mark>，<mark class="hl-effect">以小搏大、视听交融，深沉抒发了作者对慢工匠心的礼赞以及对浮躁时代保持从容定力的呼唤</mark>。</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p><strong>9 分满格自查清单：</strong>① 精选 <strong>3 处</strong> 高度凝练的短语/动词/意象（覆盖题目指定的两段）；② 每处都解释了<strong>词句本身的具体画面或含义</strong>；③ 每处都落到了<strong>人物形象/精神境界/读者感受</strong>，杜绝“生动形象地写出了……”空转套话。</p>
+        <p><strong>💡 融入《文学术语手册》加分点睛：</strong>例二中把无形浮躁变成能试图“渗”进来的液体，正是手册 <strong>15. 化虚为实</strong> 与 <strong>16. 张力（Tension）</strong> 的典范；窗外车笛、霓虹喧嚣对小铺灯光的映衬，则是 <strong>24. 衬托（反衬）</strong> 与 <strong>25. 渲染烘托</strong>；结尾老陈定格的孤岛轮廓，堪称人物描写的 <strong>22. 气韵生动</strong>。</p>
+      </div>
+    </details>
+  </div>
+
+  <!-- ==================== 实战篇二：亲情成长类高频热身短篇精读 ==================== -->
+  <div class="subtopic" id="mock-passage-2">
+    <h4>实战篇二 · 亲情成长类高频热身短篇精读（嫌弃疏离 → 读懂愧疚）</h4>
+
+    <div class="exam-tip-bar">
+      <strong>命题规律提示：</strong>IGCSE 0509 写人记叙文除“匠人/小人物”外，另一超高频板块便是<strong>亲情成长类</strong>——常见“少年虚荣疏离 → 深夜撞见隐秘细节 → 读懂深爱并自我反省”的情感弧线。本篇精设 3 道高价值主观题（共 15 分），建议用时 <strong>20 分钟</strong> 完成热身精练。
+    </div>
+
+    <div class="reading-passage">
+      <div class="passage-header">
+        <h5>母亲的旧针线笸箩</h5>
+        <span class="passage-meta">体裁：亲情成长散文 · 篇幅：约 810 字 · 核心聚焦：心理推断 + 情感弧线 + 9 分人物赏析</span>
+      </div>
+
+      <p><span class="para-tag">第 1 段</span>升入初三后，我渐渐生出一种说不出口的虚荣。班里不少同学穿着崭新的运动服、背着印有英文商标的书包，而我家茶几下，总塞着母亲那只边缘磨毛、竹篾泛黄的旧针线笸箩。每晚见她戴着老花镜在灯下缝补衣物，我心里便泛起一阵莫名的窘迫，总觉得那画面透着挥之不去的寒酸与落伍。久而久之，我不仅很少主动同她说话，连经过那只旧笸箩时，也总下意识地加快脚步。</p>
+
+      <p><span class="para-tag">第 2 段</span>深冬一节体育课，我奔跑时摔倒，蓝白校服右肘蹭开一道指长的口子。回到家，我把校服往沙发上一扔，皱眉嘀咕：“都旧成这样了，干脆买件新的算了。”母亲摸了摸破口，轻声说：“布料还结实着呢，补一补看不出来。”我心头一紧，生怕明天穿着打补丁的校服进教室招来嘲笑，没再应声，只赌气似的甩门回了卧室。</p>
+
+      <p><span class="para-tag">第 3 段</span>入夜，冷雨敲打着窗棂。半夜起夜喝水，我发现客厅仍亮着一豆昏黄的灯。透过虚掩的门缝，我看见母亲缩着肩坐在沙发边缘，膝头搁着那只旧针线笸箩。她右手食指套着一枚边缘裂出细缝、内壁磨得锃亮的铜顶针，左手将校服翻了个底朝天，凑到灯下细细缝补。她先把裁好的深蓝碎布衬在破口内侧，针脚极密地走了一遍，翻回正面举到灯下端详片刻，却忽然微微蹙眉——大约是外层仍隐约显出一丝线痕，她竟轻叹一声，捏起小剪刀一点点把刚缝好的线拆掉，抿紧发干的嘴唇，换了更细的藏青丝线，眯起泛红的眼睛，一针比一针更轻、更缓地重缝起来。</p>
+
+      <p><span class="para-tag">第 4 段</span>僵立在门缝阴影里，我瞬间读懂了母亲反复拆线的执拗。她哪里只是舍不得买新衣，她是怕那块补丁在光天化日下露了馅，怕同学的目光刺伤我敏感脆弱的自尊，才拼命想把补丁严严实实地“藏”进内衬。望着她因操劳而微颤的指节、铜顶针裂缝压出的浅红勒痕，我只觉鼻尖猛然一酸，白日里的嫌弃与顶撞像钝刀般扎回心口，烧得我满脸发烫，只能无声退回黑暗。</p>
+
+      <p><span class="para-tag">第 5 段</span>次日清晨，校服叠得方方正正放在餐桌旁。我凑近细看，外层布料平整如初，几乎辨不出破损痕迹；唯有伸手探进袖口内衬，才触到一块方寸大小、针脚细如发丝的柔软补丁。推门步入冬晨寒风，我第一次觉得那块暗藏的补丁毫不寒酸，反倒像母亲悄然贴在我肘间的掌心温度。回头望向茶几下那只旧针线笸箩，我悄悄攥紧书包带——从前我急于遮掩的“落伍”，原是母亲用一针一线替我守住的体面。</p>
+    </div>
+
+    <h5>热身精练试题（共 3 题 · 满分 15 分）</h5>
+
+    <div class="exam-q">
+      <p><strong>Q1（3 分 · R2 人物心理深层推断）</strong>：第 3–4 段中，母亲反复拆线重缝、执意把补丁藏进校服内衬，这背后折射出她哪双重细腻心理？（请用自己的话概括）</p>
+    </div>
+
+    <div class="exam-q">
+      <p><strong>Q2（3 分 · R3 “我”的情感态度演变弧线）</strong>：梳理全文“我”对母亲及旧针线笸箩的情感态度经历了哪三个阶段的转变，并指出促成转变的直接契机。</p>
+    </div>
+
+    <div class="exam-q">
+      <p><strong>Q3（9 分 · R4 人物描写语言赏析）</strong>：重点精读第 3 段与第 5 段，分别从<strong>动作描写、神态细节、核心道具（意象）</strong>三个维度各选 1 处精彩词句，赏析作者如何生动刻画母亲形象并深化文章主题。</p>
+    </div>
+
+    <h5>热身精练红笔范答与踩分解析</h5>
+
+    <!-- ms-details 5 -->
+    <details class="ms-details">
+      <summary>① Q1 母亲“暗藏补丁”的双重细腻心理范答与避坑解析（3 分）</summary>
+      <div class="ms-body">
+        <ul>
+          <li><strong>第一重心理 · 勤俭持家的朴素本心（1 分）</strong>：<mark class="hl-effect">珍惜物件、不愿轻易浪费</mark>。校服布料本身依然结实，在母亲眼里完全可以修补继续穿，体现她节俭过日子的生活态度。</li>
+          <li><strong>第二重心理 · 小心呵护孩子敏感自尊的深沉母爱（2 分）</strong>：<mark class="hl-effect">体察并无声包容儿女青春期的虚荣与难堪</mark>。她明知孩子甩门而去是怕同学看见补丁丢面子，却不戳破、不责备，而是熬夜反复拆缝，力求让补丁在外层“隐形”，宁可自己多费眼力与工夫，也要替孩子保住校园里的尊严与体面。</li>
+        </ul>
+        <p><strong>红笔避坑提示：</strong>若只答“因为家里穷、母亲很节俭”，只能拿到 1 分基础分；必须挖出第 3 段“端详 → 蹙眉 → 拆线重缝”背后<strong>维护少年自尊的克制与体贴</strong>，才能稳拿剩余 2 分。</p>
+      </div>
+    </details>
+
+    <!-- ms-details 6 -->
+    <details class="ms-details">
+      <summary>② Q2 “我”的情感态度三阶段弧线标准答法（3 分）</summary>
+      <div class="ms-body">
+        <ul>
+          <li><strong>阶段一 · 嫌弃与疏离（第 1–2 段，0.5 分）</strong>：受青春期虚荣心影响，觉得母亲缝补衣物的旧针线笸箩寒酸落伍，因怕被同学笑话而冷淡母亲，甚至为买新校服的事赌气甩门。</li>
+          <li><strong>阶段二 · 震撼与羞愧自责（第 4 段，1 分）</strong>：看懂母亲熬夜“藏补丁”的苦心后，瞬间为自己白日里的浅薄嫌弃与顶撞感到剧烈愧疚、无地自容。</li>
+          <li><strong>阶段三 · 释然温暖与由衷敬重（第 5 段，1 分）</strong>：摸到内衬细密柔软的补丁后，彻底放下虚荣心结，把从前嫌弃的旧物重新理解为母爱与体面的象征，内心充满暖意与敬爱。</li>
+          <li><strong>促成转变的直接契机（0.5 分）</strong>：<mark class="hl-effect">深冬雨夜起夜喝水时，隔着门缝无意撞见母亲套着裂了缝的铜顶针、为隐去外层线痕而反复拆线重缝校服的一幕</mark>（第 3 段）。</li>
+        </ul>
+      </div>
+    </details>
+
+    <!-- ms-details 7 -->
+    <details class="ms-details">
+      <summary>③ Q3 9 分人物描写语言赏析满分范答（动作 / 神态 / 道具三维度示范）</summary>
+      <div class="ms-body">
+        <p><strong>答题策略示范：</strong>题目明确要求从<strong>动作、神态、道具</strong>三维度切入，分 3 段作答结构最清晰，每段稳稳拿满 3 分（共 9 分）：</p>
+        <ol>
+          <li>
+            <strong>维度一 · 动作描写（第 3 段，3 分）：</strong>
+            作者连用一组克制而细腻的动作 <mark class="hl-quote">“把刚缝好的线拆掉……一针比一针更轻、更缓地重缝起来”</mark>。明明已经极密地补好了破口，母亲却因容不得外层留下一丝线痕而推倒重来；“一点点拆”与“更轻、更缓”放慢了叙事节奏，将母亲手下的耐心与执拗具象化。<mark class="hl-effect">这一动作反差生动刻画出母亲近乎苛求完美的细致与甘愿为孩子耗尽心力的无声深爱</mark>，令门缝后的“我”与读者同样为之动容。
+          </li>
+          <li>
+            <strong>维度二 · 神态细节（第 3 段，3 分）：</strong>
+            作者捕捉了母亲灯下接连变化的神情——<mark class="hl-quote">“微微蹙眉”</mark>、<mark class="hl-quote">“抿紧发干的嘴唇”</mark>与<mark class="hl-quote">“眯起泛红的眼睛”</mark>。“蹙眉”透出她对微小线痕的不满意与对孩子心思的敏锐体察；“抿紧发干的嘴唇”写出深夜劳作时的专注与隐忍克制；“泛红的眼睛”则不动声色地暴露出她早已熬得双眼酸涩疲惫。<mark class="hl-effect">无需一句自我表白，这三处微表情叠加出一位疲惫却极其坚韧温柔的母亲形象，极大强化了“我”随后涌起的愧疚与心疼</mark>。
+          </li>
+          <li>
+            <strong>维度三 · 核心道具/意象（第 3 段 &amp; 第 5 段，3 分）：</strong>
+            第 3 段中那枚 <mark class="hl-quote">“边缘裂出细缝、内壁磨得锃亮的铜顶针”</mark> 与第 5 段藏在袖口内衬、被喻为 <mark class="hl-quote">“掌心温度”</mark> 的柔软补丁遥相呼应。铜顶针的“裂缝”与“锃亮”浓缩了母亲数十年操持家务的岁月磨损；而补丁从少年眼中象征“寒酸”的污点，转化为抵御冬晨寒风的“掌心温度”，<mark class="hl-effect">以小物件承载大情感，巧妙完成“我”的成长蜕变，将全文主旨升华为“朴素节俭绝非落伍，母亲默默缝补的正是孩子最珍贵的体面”</mark>。
+          </li>
+        </ol>
+        <p><strong>考前终极提醒：</strong>写人物类 9 分赏析时，千万不要把三处例子都选在同一种手法上；像本篇这样<strong>“动作 + 神态 + 关键物件/意象”三路并进</strong>，既展现你对文本的立体掌控力，又最容易命中考官的最高档（Band 1：8–9 分）标准！</p>
+        <p><strong>💡 融入《文学术语手册》点睛加分：</strong>全文“少年嫌弃寒酸 → 深夜见母亲隐忍重缝 → 由衷敬重”的布局属于典型 <strong>23. 欲扬先抑</strong>；把无形母爱化作袖口内衬的“掌心温度”运用了 <strong>15. 化虚为实</strong> 与 <strong>01. 意象 / 11. 象征</strong>；母亲一再“反复”拆线重缝则是 <strong>18. 反复</strong> 深化执着情感！</p>
+      </div>
+    </details>
+  </div>
+</article>
+
+
+<article class="topic-section sec-mock" id="sec-mcq">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3>5. 考前 10 分钟排雷：12 道人物阅读高频失分诊断选择题</h3>
+      <div class="section-en-sub">10-Minute Pre-Exam Pitfall Diagnostics · 12 Interactive MCQs</div>
+      <div class="tier-row">
+        <span class="badge-p1">40分钟配时与转述</span>
+        <span class="badge-p2">9分赏析与人物立体概括</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="sec-mcq">○ 标记掌握</button>
+  </div>
+
+  <div class="callout examiner-tip">
+    <div class="callout-title">⚡ 考前排雷自测用法</div>
+    <p>这 12 道题浓缩了 40 分钟 IGCSE 0509 人物类现代文阅读（含《文学术语手册》前 25 词精准辨析）最易踩中的失分陷阱。点击选项即时诊断；若选错，务必把红框里的排雷口诀默念一遍再进考场。</p>
+  </div>
+
+  <div class="subtopic">
+    <h4>5.1 配时策略、精准转述与 9 分赏析排雷（Q1–Q5）</h4>
+
+    <div class="exam-q" data-mcq-answer="B">
+      <div class="exam-q-head">
+        <span class="q-tag">排雷 01 · 40 分钟考场配时</span>
+        <span class="q-marks">高频失分点：9 分赏析烂尾</span>
+      </div>
+      <div class="q-stem">1. 明天 40 分钟人物类现代文阅读测验（理解简答约 16 分 + 语言赏析 9 分），以下哪种时间分配最能保住 A* 分数线？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong> 前 15 分钟逐字精读全文并详写旁批，中间 20 分钟攻克简答题，最后 5 分钟快速套模板写 9 分赏析。</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong> 5–6 分钟带题速览划定位，16–18 分钟按分值踩点完成理解简答，留足 12–14 分钟精写 9 分赏析，最后 3 分钟复查漏问与字形。</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong> 跳过通读全文，直接看第 1 题去原文找句子抄写，写完一道再找下一道，剩余多少时间就写多少赏析。</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong> 开考先花 20 分钟把 9 分赏析写满 400 字冲满分，剩下 20 分钟再倒回去匆忙补齐所有理解简答题。</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！9 分语言赏析占总分近四成，绝不能挤到最后 5 分钟写空话。5–6 分钟通读抓人物脉络 + 16–18 分钟稳拿理解分 + 12–14 分钟精雕 9 分赏析 + 3 分钟排雷复查，是最稳妥的 40 分钟节奏。" data-err="❌ 未选对。正确答案是 B。把 9 分赏析压缩到最后 5 分钟必然沦为套话（跌至 3–4 分）；不先通读易断章取义；先耗半场写赏析则会挤爆基础理解分。牢记 5+18+14+3 黄金配时。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="C">
+      <div class="exam-q-head">
+        <span class="q-tag">排雷 02 · “用自己的话”转述辨优</span>
+        <span class="q-marks">高频失分点：照抄原文 / 漏因果</span>
+      </div>
+      <div class="q-stem">2. 原文写老木匠：“他把那块裂了纹的紫檀木退回库房，宁可自掏腰包重买好料，也不肯拿胶水糊弄过去。” 题目要求“用自己的话解释老木匠退回紫檀木的原因（2 分）”，哪一项最稳拿满分？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong> 因为那块紫檀木裂了纹，他宁可自掏腰包重买好料，也不肯拿胶水糊弄过去。</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong> 因为老木匠觉得原来的木头质量不够好，所以想换一块更贵的木料来做家具。</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong> 因为这块木料已有开裂瑕疵，而他恪守职业底线、拒绝敷衍凑合，宁愿自行承担费用更换优质木料。</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong> 因为老木匠是一个诚实善良、工作认真负责、非常有耐心的好手艺人。</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！C 用同义词精准改写（裂了纹→开裂瑕疵；自掏腰包→自行承担费用；不肯糊弄→拒绝敷衍、恪守底线），同时完整保住客观缺陷与主观原则两层得分点。" data-err="❌ 未选对。正确答案是 C。A 照抄原句核心词组会被扣转述分；B 漏掉“绝不敷衍、自担成本”的核心因果；D 脱离具体事件空贴性格标签。转述要做到换词不漏因。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="A">
+      <div class="exam-q-head">
+        <span class="q-tag">排雷 03 · 双问句防漏答</span>
+        <span class="q-marks">高频失分点：只答后一问</span>
+      </div>
+      <div class="q-stem">3. 题干问：“听到儿子说不回老家过年时，母亲为何反复擦拭已经干净的灶台？这一举动表现了她怎样的心理？（3 分）” 以下哪种作答方式最不容易失分？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong> 显性分两层作答：①原因：借重复家务掩饰失落、平复情绪，避免在儿子面前显露难过；②心理：既有盼子归来落空的孤寂失落，又有体谅儿子忙碌、不愿添负担的克制牵挂。</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong> 合并为一句话概括：母亲反复擦拭灶台表现了她既爱干净又十分思念儿子的复杂心理。</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong> 全篇围绕第二问写 80 字深层心理分析，第一问“为何擦拭”已在心理中隐含，无需单独回应。</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong> 先抄写原文母亲擦灶台的动作句子，再补一句“说明母亲非常难过和失望”。</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！0509 考官按子问逐项给分。见到两个问号立刻用序号拆成两层，分别交代“借动作掩饰情绪的原因”与“落空孤寂 + 克制体谅的心理”，3 分稳稳落袋。" data-err="❌ 未选对。正确答案是 A。B 错把掩饰动作曲解为“爱干净”；C 漏答第一问直接丢 1 分；D 照抄加单薄结论拿不到高分。双问句必用①②显性拆分。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="D">
+      <div class="exam-q-head">
+        <span class="q-tag">排雷 04 · 9 分赏析空话排雷</span>
+        <span class="q-marks">高频失分点：万能套话卡在 4 分</span>
+      </div>
+      <div class="q-stem">4. 赏析句子“父亲接过那张皱巴巴的汇款单，指腹在金额栏轻轻按了按，像生怕把上面的墨迹蹭花似的”，哪一项最符合 0509 9 分题 Band 1（8–9 分）标准？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong> 运用动作描写和比喻修辞，生动形象地写出了父亲拿汇款单的样子，表现了父亲勤俭节约的优秀品质，表达了作者的敬爱之情。</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong> “皱巴巴”说明汇款单放了很久，“轻轻按了按”说明父亲动作很轻，表现他很珍惜这笔钱，读起来很有感染力。</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong> 这句话细节刻画极为逼真传神，使父亲的形象跃然纸上，增强了文章的真实性与抒情效果，令读者深受感动。</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong> “皱巴巴”暗示单据历经折叠摩挲；“轻轻按了按”与“生怕蹭花墨迹”以极克制的触碰和小心翼翼的比拟，定格父亲珍重抚触的画面，外化出他对血汗钱的珍视与深藏于心的家庭重担及庄重感。</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！D 彻底抛弃空洞套话，紧扣具体短语先讲清字面质感（折叠摩挲、克制抚触），再推进到语境心理与人物形象（珍视来之不易、隐忍庄重），正是考官最爱的 Band 1 表达。" data-err="❌ 未选对。正确答案是 D。A、C 充斥“生动形象、优秀品质、深受感动”等万能空话，通常仅得 3–4 分；B 停留在浅层字面复述，缺少深层心理挖掘。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="B">
+      <div class="exam-q-head">
+        <span class="q-tag">排雷 05 · 9 分赏析选句策略</span>
+        <span class="q-marks">高频失分点：抄整段 / 走马观花</span>
+      </div>
+      <div class="q-stem">5. 题目要求“分析作者在第三段如何通过语言描写刻画老街修表匠的形象（9 分）”。第三段约 180 字，考场最稳妥的选句与剖析策略是？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong> 把第三段最长的两整句话完整抄在答卷上，末尾统一写一段人物品质总结。</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong> 锁定第三段，精选 3 处最具质感的短语（如精准动词、比喻/反差细节、神态微雕），分 3 段逐一落实“引短词 → 析字面画面 → 掘人物心理与性格”。</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong> 从第三段罗列 7–8 个词语，每个词后面配十来字简评，力求覆盖全段每一句。</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong> 除第三段外，再从第一段和结尾各补引两句精彩描写，展现对全文的整体把握。</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！0509 语言赏析重质不重堆砌：严格锁定指定段落，精选 3 处（最多 4 处）高含金量短语，把每一处的字面画面与语境心理吃透，最容易冲上 8–9 分。" data-err="❌ 未选对。正确答案是 B。A 抄整句不拆词无法展示语言敏感度；C 罗列过多会导致每处蜻蜓点水；D 跨出指定段落的引文一律无效，白白浪费考场时间。"></div>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>5.2 刻画手法、潜台词、立体形象与卷面核对（Q6–Q10）</h4>
+
+    <div class="exam-q" data-mcq-answer="C">
+      <div class="exam-q-head">
+        <span class="q-tag">排雷 06 · 正面微雕 vs 侧面烘托</span>
+        <span class="q-marks">高频失分点：漏看旁人/环境映衬</span>
+      </div>
+      <div class="q-stem">6. 文段写古籍修复师：“梅雨季的库房闷热逼人，隔壁年轻学徒早已坐立难安、频频拭汗，而林师傅窗前那盏台灯下，镊子尖稳稳停在薄如蝉翼的纸页上，连呼吸都轻得几乎听不见。” 该句最核心的手法组合是？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong> 心理独白 + 外貌白描</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong> 倒叙插叙 + 夸张讽刺</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong> 恶劣环境与旁人浮躁的侧面反衬 + 精准动作与静默细节的正面微雕</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong> 托物言志 + 第一人称直接抒情</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！前两句借“闷热逼人”的环境与“学徒频频拭汗”的旁人反应作侧面烘托，后半句转入“镊子尖稳稳停住”“呼吸轻得听不见”的正面微雕，一躁一静极大凸显匠人的沉潜定力。" data-err="❌ 未选对。正确答案是 C。人物阅读切忌只盯着主角动作而忽略环境与配角——旁人越浮躁、环境越恶劣，越能反衬主角的心无旁骛与专注坚守。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="A">
+      <div class="exam-q-head">
+        <span class="q-tag">排雷 07 · 语言潜台词解读</span>
+        <span class="q-marks">高频失分点：机械照字面理解</span>
+      </div>
+      <div class="q-stem">7. 母亲重病初愈，女儿执意请假照料，母亲却摆手笑道：“这点小毛病哪用得着大惊小怪，赶紧回公司上班去，别耽误正事，我一个人在家清静着呢。” 这段对话的深层意蕴是？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong> 运用轻描淡写与善意推拒的潜台词，表面故作轻松嫌女儿小题大做，实则心疼女儿奔波劳累、唯恐拖累工作，以自我克制折射出无私深沉的母爱。</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong> 母亲性格孤僻固执，确实更喜欢独自清静，对女儿的关心并不领情。</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong> 母亲缺乏基本健康意识，把重病当成小毛病，对待病情过于轻率。</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong> 作者通过轻松幽默的对话缓解紧张气氛，表现母女之间习惯互相调侃。</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！写人散文里长辈的“轻描淡写”“嘴硬赶人”或“反话”，几乎都是怕添麻烦、克制关爱的潜台词。点破“表层推拒—深层体谅”的反差，即得满分。" data-err="❌ 未选对。正确答案是 A。B、C 都陷入了字面直译陷阱，未读出“小毛病”“清静着呢”背后的善意掩饰；D 则错判了情感基调。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="D">
+      <div class="exam-q-head">
+        <span class="q-tag">排雷 08 · 人物性格立体概括</span>
+        <span class="q-marks">高频失分点：使用扁平泛化词</span>
+      </div>
+      <div class="q-stem">8. 文中老班主任平时板着脸严查作业，全班都怕他；但得知贫困生缺冬衣，他悄悄把新羽绒服放进对方课桌，并叮嘱班长“别说是老师放的”。概括其性格（2 分），哪一项最具高分区分度？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong> 他是一个非常善良、热心肠、关心学生的好老师。</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong> 他性格古怪矛盾，平时特别凶，背地里却又偷偷送衣服。</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong> 他工作认真负责，对学生学习生活都很上心，令人敬佩。</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong> 外冷内热、严慈相济；既坚守教学原则不苟言笑，又体贴细致、懂得悄然守护学生的自尊。</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！D 用“外冷内热、严慈相济”精准统摄表里反差，并用“悄然守护学生自尊”点亮“不让说是老师放的”这一高能细节，远胜空泛标签。" data-err="❌ 未选对。正确答案是 D。A、C 是放之四海而皆准的扁平低分词（善良、好老师），很难拿满 2 分；B 误将严爱兼备解读成“古怪矛盾”。概括人物首选双面立体词。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="B">
+      <div class="exam-q-head">
+        <span class="q-tag">排雷 09 · 核心物象与道具双重作用</span>
+        <span class="q-marks">高频失分点：只答象征漏结构</span>
+      </div>
+      <div class="q-stem">9. 一篇忆外婆散文三次写到“磨掉漆皮、却始终擦得锃亮的红木针线匣”：开头引出童年回忆，中段写外婆灯下缝补，结尾写“我”带它去异国书桌旁。分析该物象作用（3 分），最完整的思路是？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong> 运用细节描写写出盒子很旧，说明外婆家以前经济困难、舍不得换新物件。</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong> 结构上作为线索串联童年、日常与异国追忆，首尾呼应；象征上，“磨掉漆皮”见证一生操劳，“擦得锃亮”折射外婆清贫仍守体面的生活态度，并寄托跨越时空陪伴“我”的绵长亲情。</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong> 交代了外婆的职业是老裁缝，同时推动了“我”后来出国留学的情节转折。</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong> 象征外婆对“我”的爱，表达了作者对外婆深深的思念之情。</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！写人散文里的反复物象（旧怀表、褪色补丁、针线匣等）必从“结构线索/呼应 + 人物性格折射 + 情感/精神传承”三维落点，才能轻松打满 3 分。" data-err="❌ 未选对。正确答案是 B。A、C 浮浅偏题；D 过于空泛且漏掉结构线索与“磨掉漆皮却擦得锃亮”的细节深意。物象题务必兼顾结构与象征。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="C">
+      <div class="exam-q-head">
+        <span class="q-tag">排雷 10 · 分值核对与简繁卷面规范</span>
+        <span class="q-marks">高频失分点：同义绕圈 / 混写涂污</span>
+      </div>
+      <div class="q-stem">10. 考场最后 3 分钟收尾复查时，哪一项检查清单最符合 IGCSE 0509 的得分规范？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong> 把横线填满最关键，哪怕把同一个意思换两句车轱辘话重复写也能凑够 3 分；简繁体混写不影响任何观感。</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong> 写错句子直接用黑笔涂成厚黑块，免得考官误读；理解题尽量多抄原句确保覆盖关键词。</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong> 按分值逐题核查独立要点数（3 分题写足 3 个不重复的新点）、确认双问句无漏答、全卷保持简繁统一，修改处仅划一条轻斜线保持清爽。</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong> 查完前两道基础题即可提前停笔，9 分赏析凭第一印象写完，复读只会越改越乱。</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！0509 严格按独立要点踩分，同义重复只给 1 分。最后 3 分钟数清分值与要点数、补齐漏问、统一简繁字形、用单斜线清爽修正，往往能直接抢回 2–3 分。" data-err="❌ 未选对。正确答案是 C。绕圈重复绝不会多给分；大片涂黑破坏卷面、照抄原句丢转述分；不复读赏析则易遗漏错别字和偏离人物心理的病句。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="B">
+      <div class="exam-q-head">
+        <span class="q-tag">Q11 · 术语手册 24 衬托 vs 对比辨析</span>
+        <span class="q-marks">[1 分 · 手册 P110 核心区别]</span>
+      </div>
+      <div class="q-stem">
+        某人物散文先写了半段“整条老街被刺眼霓虹与按笛催促的人群淹没”，随后转入修表老陈坐在昏黄台灯下屏息校表的寂静背影。按《文学术语手册》第 24、25 条，下列分析最准确、最易拿高分的是？
+      </div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong> 这是单纯的并列“对比”，因为街景和老陈各自占有相同篇幅且没有主次之分。</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong> 这是“渲染烘托”与“反衬（衬托）”的结合：以喧嚣浮躁的街景为“次”渲染出时代氛围，从而从反面衬托出主体人物老陈“静定坚守”的工匠风骨。</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong> 这是“正衬”，因为霓虹灯与老陈台灯都是灯光，性质完全一致。</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong> 这是“欲扬先抑”，因为作者在第一句贬低了整条老街的居民道德水平。</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！手册 P110 明确指出衬托分主次（主体老陈为主，噪杂街景为次衬体），性质相反（喧闹 vs 沉静）属反衬；同时先行铺排街景氛围烘托人物出场正是渲染烘托。" data-err="❌ 未选对。正确答案是 B。对比才是不分主次并列；此处明显为凸显主角老陈而写外街喧嚣，属主次分明的反衬与渲染烘托，并非正衬或欲扬先抑。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="D">
+      <div class="exam-q-head">
+        <span class="q-tag">Q12 · 术语手册 15 化虚为实 + 23 欲扬先抑</span>
+        <span class="q-marks">[1 分 · 高阶 9 分赏析]</span>
+      </div>
+      <div class="q-stem">
+        读到亲情文开头“我讨厌极了母亲那旧针线笸箩的寒酸味”，而结尾却写“深夜摸到内衬补丁传来的掌心温度，眼眶骤然发烫”。如在答案中精准运用《文学术语手册》前 25 词，下列哪项分析最地道？
+      </div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong> 作者开篇用了“反语”，其实“我”一开始最喜欢的正是母亲缝补衣裳的样子。</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong> 结尾“掌心温度”运用了“戏拟”手法，嘲讽了同学们只认新校服的虚荣心。</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong> 全文采用“错综”手法打乱了所有时间顺序，令人产生陌生化的阅读障碍。</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong> 全文结构是典型的“欲扬先抑”（先抑少年嫌弃，后扬深夜微动作触发的敬重与愧疚）；结尾将无形母爱转化为可触摸的“掌心温度”，妙用了“化虚为实”与“通感”。</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！先贬抑嫌弃作铺垫、后翻转为敬重赞颂正是“23 欲扬先抑”；把抽象的母爱转为触觉温度兼顾“15 化虚为实”与“13 通感变形”，在 0509 赏析中极其提分。" data-err="❌ 未选对。正确答案是 D。开篇嫌弃是少年真实心理（抑），并非反语；结尾亦无戏拟嘲讽或打乱句序错综。"></div>
+    </div>
+  </div>
+</article>
+
+<article class="topic-section sec-cards" id="app-concepts">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3>6. 睡前 10 分钟快刷：25 张人物阅读手法、赏析词与术语闪卡库</h3>
+      <div class="section-en-sub">10-Minute Bedtime Rapid Review · 25 Character Reading &amp; Handbook Terms Flashcards</div>
+      <div class="tier-row">
+        <span class="badge-p1">刻画手法 × 高阶性格词</span>
+        <span class="badge-p2">9分满分句式 × 考场避坑</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="app-concepts">○ 标记掌握</button>
+  </div>
+
+  <p>点击右侧<strong>「🙈 开启遮罩自测」</strong>，按 4 个模块睡前默背一轮；点开遮罩核对红色高亮关键词，明天提笔就能条件反射般写出考官想要的精准表达。</p>
+
+  <div class="concept-toolbar">
+    <div class="concept-filter-group" id="conceptFilterTabs">
+      <button type="button" class="tab-btn active" data-concept-part="all">全部 (25)</button>
+      <button type="button" class="tab-btn" data-concept-part="mth">人物刻画手法 (5)</button>
+      <button type="button" class="tab-btn" data-concept-part="lex">性格情感高阶词 (5)</button>
+      <button type="button" class="tab-btn" data-concept-part="eff">9分赏析满分句式 (5)</button>
+      <button type="button" class="tab-btn" data-concept-part="pit">40分钟配时与避坑 (5)</button>
+      <button type="button" class="tab-btn" data-concept-part="hb">手册前25词精萃 (5)</button>
+    </div>
+    <div class="concept-actions">
+      <span class="concept-count-pill" id="conceptCountPill">显示 25 / 25 题</span>
+      <button type="button" class="tab-btn" id="conceptQuizToggle">🙈 开启遮罩自测</button>
+    </div>
+  </div>
+
+  <div class="concept-grid" id="conceptGrid">
+    <!-- 人物刻画手法 (5) -->
+    <div class="concept-card" data-part="mth">
+      <div class="cq-head">
+        <span class="q-tag">手法 #01</span>
+        <span class="badge-p1">人物刻画手法</span>
+      </div>
+      <div class="cq-title">动作微雕（连续细微动词）</div>
+      <div class="cq-sub">如：摩挲杯沿、攥紧衣角、停顿半秒又悄然放下</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">不写宏观大事，而是放大手指、停顿、重复等微动作，将人物内心难以启齿的<span class="kw">迟疑、局促、隐忍或深爱外化为可见画面</span>；赏析时必须拆解具体动词的力度与节奏。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="mth">
+      <div class="cq-head">
+        <span class="q-tag">手法 #02</span>
+        <span class="badge-p1">人物刻画手法</span>
+      </div>
+      <div class="cq-title">外貌与肖像反差细节</div>
+      <div class="cq-sub">如：洗得发白的旧衣却扣得一丝不苟 / 粗粝老茧与温柔神情</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">外貌不是孤立画皮，而是<span class="kw">沧桑经历与精神风骨的浓缩投影</span>。抓住“陈旧破损”与“整洁端正”的视觉反差，立刻提炼出人物<span class="kw">清贫却坚守体面自尊</span>的立体形象。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="mth">
+      <div class="cq-head">
+        <span class="q-tag">手法 #03</span>
+        <span class="badge-p1">人物刻画手法</span>
+      </div>
+      <div class="cq-title">语言潜台词与沉默留白</div>
+      <div class="cq-sub">如：“我还不饿”“别耽误正事”“听罢一言不发只转身添茶”</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">答题必须写出<span class="kw">“表层轻描淡写/推拒 → 深层体谅/怕添负担/克制悲痛”</span>两层落差；人物越沉默、话语越平淡，往往越能凸显情感的厚重与克制。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="mth">
+      <div class="cq-head">
+        <span class="q-tag">手法 #04</span>
+        <span class="badge-p1">人物刻画手法</span>
+      </div>
+      <div class="cq-title">侧面烘托（环境映衬 + 旁人反应）</div>
+      <div class="cq-sub">如：寒风夜唯独修鞋摊亮灯 / 学徒焦躁拭汗衬托师傅沉稳</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">不直接夸赞主角，而是借<span class="kw">恶劣环境反衬坚韧</span>，或借<span class="kw">旁人的慌乱、嫌弃、肃然起敬</span>从侧面抬升主角定力与人格魅力，使形象更真实可信。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="mth">
+      <div class="cq-head">
+        <span class="q-tag">手法 #05</span>
+        <span class="badge-p1">人物刻画手法</span>
+      </div>
+      <div class="cq-title">核心物象 / 道具的双重作用</div>
+      <div class="cq-sub">如：旧怀表、红木针线匣、磨平的门栓、褪色补丁</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">必答两维：①<span class="kw">结构上</span>作为叙事线索贯穿全文、首尾呼应；②<span class="kw">人物与主题上</span>物化人物品格（操劳、匠心、体面）并承载跨越时间的<span class="kw">亲情记忆与精神传承</span>。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <!-- 性格情感高阶词 (5) -->
+    <div class="concept-card" data-part="lex">
+      <div class="cq-head">
+        <span class="q-tag">词汇 #06</span>
+        <span class="badge-p1">性格情感高阶词</span>
+      </div>
+      <div class="cq-title">亲情长辈类（替代“很爱我/很关心我”）</div>
+      <div class="cq-sub">适用：父母、祖辈默默留菜、目送、塞钱、嘴硬心软</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">高分替换词：<span class="kw">外冷内热、嘴硬心软</span>；<span class="kw">克制隐忍、润物无声的偏爱</span>；<span class="kw">笨拙而深沉的牵挂</span>；将满腔挂念咽进日常沉默与细碎照料里。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="lex">
+      <div class="cq-head">
+        <span class="q-tag">词汇 #07</span>
+        <span class="badge-p1">性格情感高阶词</span>
+      </div>
+      <div class="cq-title">手艺人 / 匠人类（替代“认真/固执”）</div>
+      <div class="cq-sub">适用：修表匠、木匠、裁缝、古籍修复师等坚守者</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">高分替换词：<span class="kw">一丝不苟、精益求精</span>；<span class="kw">守拙执着、甘守清寂</span>；<span class="kw">恪守职业底线、不逐浮华</span>；写“固执”时辩证点出不肯敷衍的倔强与风骨。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="lex">
+      <div class="cq-head">
+        <span class="q-tag">词汇 #08</span>
+        <span class="badge-p1">性格情感高阶词</span>
+      </div>
+      <div class="cq-title">底层劳动者 / 陌生微光类（替代“穷但善良”）</div>
+      <div class="cq-sub">适用：摊贩、门卫、清洁工、挑山工、乡邻长者</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">高分替换词：<span class="kw">清贫拮据却不失体面尊严</span>；<span class="kw">质朴厚道、任劳任怨</span>；<span class="kw">卑微处自带热忱与微光</span>；饱经风霜却从不自怜自艾。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="lex">
+      <div class="cq-head">
+        <span class="q-tag">词汇 #09</span>
+        <span class="badge-p1">性格情感高阶词</span>
+      </div>
+      <div class="cq-title">第一人称“我”的情感变化弧线（极高频）</div>
+      <div class="cq-sub">适用：先误解/嫌弃/疏离，后读懂/愧疚/怀念的成长文</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">三段式高阶表述：前半段<span class="kw">年少虚荣、浅薄嫌弃、盲目疏离</span> → 转折点<span class="kw">深受触动、幡然醒悟</span> → 结尾<span class="kw">迟来的愧疚、跨越代沟的精神读懂与长久缅怀</span>。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="lex">
+      <div class="cq-head">
+        <span class="q-tag">词汇 #10</span>
+        <span class="badge-p1">性格情感高阶词</span>
+      </div>
+      <div class="cq-title">敏感窘迫与清高风骨类（替代“尴尬/骄傲”）</div>
+      <div class="cq-sub">适用：怕添麻烦、回避眼神、时代失意的老学者/旧艺人</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">窘迫自尊用：<span class="kw">局促拘谨、小心翼翼的自尊</span>、<span class="kw">敏锐脆弱却竭力维持体面</span>；傲骨失意用：<span class="kw">孤高自持、不肯折腰的风骨</span>、时代夹缝中的失落与凄清。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <!-- 9分赏析满分句式 (5) -->
+    <div class="concept-card" data-part="eff">
+      <div class="cq-head">
+        <span class="q-tag">句式 #11</span>
+        <span class="badge-p2">9分赏析满分句式</span>
+      </div>
+      <div class="cq-title">9 分语言赏析四步铁律公式</div>
+      <div class="cq-sub">3 处精选短语 × 每处 4 步 = 稳站 8–9 分 Band 1</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">①<span class="kw">引短词+定手法</span>（2–6 字精准摘引）→ ②<span class="kw">释字面画面与质感</span> → ③<span class="kw">挖语境心理与立体性格</span> → ④<span class="kw">结读者感受/主题效果</span>；绝不跳过第②步直接喊口号。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="eff">
+      <div class="cq-head">
+        <span class="q-tag">句式 #12</span>
+        <span class="badge-p2">9分赏析满分句式</span>
+      </div>
+      <div class="cq-title">动作微雕高分套写句式</div>
+      <div class="cq-sub">专克精准动词（摩挲、攥紧、拨、按、伫立）</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">“作者以‘……’一词精准定格<span class="kw">（具体动作力度/停顿画面）</span>，将人物内心难以宣之于口的<span class="kw">（迟疑/珍重/隐忍）</span>外化为可感细节，无声凸显其<span class="kw">（核心性格）</span>。”</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="eff">
+      <div class="cq-head">
+        <span class="q-tag">句式 #13</span>
+        <span class="badge-p2">9分赏析满分句式</span>
+      </div>
+      <div class="cq-title">外貌 / 反差细节高分套写句式</div>
+      <div class="cq-sub">专克“旧却整洁”“凶却温柔”“瘦小却挺拔”等张力句</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">“‘……’与‘……’形成鲜明视觉/质感反差：前者暗示<span class="kw">（岁月操劳或生活清贫）</span>，后者折射人物<span class="kw">（坚守体面/一丝不苟的精神骨气）</span>，令立体形象跃然纸上。”</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="eff">
+      <div class="cq-head">
+        <span class="q-tag">句式 #14</span>
+        <span class="badge-p2">9分赏析满分句式</span>
+      </div>
+      <div class="cq-title">比喻 / 夸张化视觉比拟高分句式</div>
+      <div class="cq-sub">专克“背影矮了半截”“双手像老树皮”“眼里亮起微光”</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">“将抽象的<span class="kw">（打击/沧桑/期盼）</span>具象化为<span class="kw">（可感视觉形象）</span>，化无形为有形，瞬间放大人物所承受的<span class="kw">（重压或悲恸）</span>，予读者强烈共情与震撼。”</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="eff">
+      <div class="cq-head">
+        <span class="q-tag">句式 #15</span>
+        <span class="badge-p2">9分赏析满分句式</span>
+      </div>
+      <div class="cq-title">环境反衬 / 克制留白高分句式</div>
+      <div class="cq-sub">专克景物映衬人物或“不哭不闹只默默转身”的留白结尾</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">“避开直白抒情，借<span class="kw">（萧瑟冷色调/克制静默白描）</span>反衬出人物内心的<span class="kw">（炽热坚守或深沉悲痛）</span>，以平淡笔触蓄积绵长余韵，更具催泪张力。”</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <!-- 40分钟配时与避坑 (5) -->
+    <div class="concept-card" data-part="pit">
+      <div class="cq-head">
+        <span class="q-tag">避坑 #16</span>
+        <span class="badge-p2">40分钟配时与避坑</span>
+      </div>
+      <div class="cq-title">40 分钟考场黄金时间切片（5+18+14+3）</div>
+      <div class="cq-sub">开考先盯表，硬性守住 9 分赏析 14 分钟红线</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner"><span class="kw">0–5 分</span>带题速览划段落人物线；<span class="kw">5–23 分</span>按分值速攻 16 分理解简答；<span class="kw">23–37 分</span>专心精写 9 分赏析（3 处深析）；<span class="kw">37–40 分</span>查漏问、核点数、清错字。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="pit">
+      <div class="cq-head">
+        <span class="q-tag">避坑 #17</span>
+        <span class="badge-p2">40分钟配时与避坑</span>
+      </div>
+      <div class="cq-title">“用自己的话”转述防抄三招</div>
+      <div class="cq-sub">杜绝整句照搬原文，同时绝不丢失得分关键词</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">①<span class="kw">换核心动词</span>（如“糊弄”→“敷衍凑合”）；②<span class="kw">换修饰形容</span>（如“裂了纹”→“存在开裂瑕疵”）；③<span class="kw">保完整因果</span>，用“因为……体现/导致……”扣住题干。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="pit">
+      <div class="cq-head">
+        <span class="q-tag">避坑 #18</span>
+        <span class="badge-p2">40分钟配时与避坑</span>
+      </div>
+      <div class="cq-title">9 分语言赏析三大致命禁区</div>
+      <div class="cq-sub">踩中任意一条，分数立刻锁死在 4–5 分以下</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">一禁<span class="kw">万能空话</span>（“生动形象写出优秀品质”）；二禁<span class="kw">抄整段不拆词</span>（未交代词义质感）；三禁<span class="kw">超范围跨段引句</span>（指定第 3 段就绝对只析第 3 段）。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="pit">
+      <div class="cq-head">
+        <span class="q-tag">避坑 #19</span>
+        <span class="badge-p2">40分钟配时与避坑</span>
+      </div>
+      <div class="cq-title">分值踩点与双问句显性拆分法则</div>
+      <div class="cq-sub">看分下菜，杜绝 3 分题写两行车轱辘话</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner"><span class="kw">1 分 = 1 个独立不重复的新要点</span>（3 分题标清①②③三层不同维度）；遇到“原因 + 心理”或“做法 + 作用”双问句，<span class="kw">先分两段各答一问</span>，确保零漏项。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="pit">
+      <div class="cq-head">
+        <span class="q-tag">避坑 #20</span>
+        <span class="badge-p2">40分钟配时与避坑</span>
+      </div>
+      <div class="cq-title">交卷前 3 分钟卷面排雷清单</div>
+      <div class="cq-sub">规范细节稳稳抢回最后 2 分印象与保底分</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">①查<span class="kw">简繁统一</span>（全卷用简体或全卷用繁体，不混写）；②查<span class="kw">人名/称谓/段落号</span>无笔误；③查所有子问无空白；④改错处只划<span class="kw">一条轻斜线</span>，绝不涂黑块。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <!-- 手册前25词精萃 (5) -->
+    <div class="concept-card" data-part="hb">
+      <div class="cq-head">
+        <span class="q-tag">手册 #21 · 术语 15 &amp; 16</span>
+        <span class="badge-p1">手册前25词精萃</span>
+      </div>
+      <div class="cq-title">化虚为实 &amp; 张力（Tension）</div>
+      <div class="cq-sub">Translate inexplicit meaning &amp; Tension（手册 P64–72）</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner"><span class="kw">化虚为实</span>是把抽象情感（爱、孤独、岁月）转化为可看可触的动作或旧物（如“渗不进的液体 / 掌心温度”）；<span class="kw">张力</span>指字面平静克制与内心巨痛之间的紧绷拉扯，解释“越平淡越催泪”极其有力。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="hb">
+      <div class="cq-head">
+        <span class="q-tag">手册 #22 · 术语 23</span>
+        <span class="badge-p1">手册前25词精萃</span>
+      </div>
+      <div class="cq-title">欲扬先抑（Praise after criticism）</div>
+      <div class="cq-sub">又称先抑后扬（手册 P104–107）</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner">为最终褒扬人物，先写其貌不扬、看似固执/寒酸或令“我”嫌弃，“抑”是<span class="kw">过程衬垫</span>，“扬”是<span class="kw">核心落脚点</span>；遇到作者为何前段贬低或我为何起初嫌弃的题目必答此词。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="hb">
+      <div class="cq-head">
+        <span class="q-tag">手册 #23 · 术语 24</span>
+        <span class="badge-p1">手册前25词精萃</span>
+      </div>
+      <div class="cq-title">正衬 vs 反衬 vs 对比（手册 P108–111）</div>
+      <div class="cq-sub">Serve as a foil · 高频易混第一雷区</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner"><span class="kw">衬托分主次</span>（本体为主，配角或景物为衬体）：同类相映为<span class="kw">正衬</span>，相反相映（闹衬静、丑衬美）为<span class="kw">反衬</span>；而<span class="kw">对比</span>双方并列不分主次（也可写同一人物前后自比）。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="hb">
+      <div class="cq-head">
+        <span class="q-tag">手册 #24 · 术语 22 &amp; 25</span>
+        <span class="badge-p1">手册前25词精萃</span>
+      </div>
+      <div class="cq-title">渲染烘托 &amp; 气韵生动</div>
+      <div class="cq-sub">Embellish background &amp; Vivid artistic conception（P100, P113）</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner"><span class="kw">渲染烘托</span>先描周围环境氛围搭台造势、令主角登场如烘云托月（产生恍然大悟感）；<span class="kw">气韵生动</span>赞人物不仅外貌形似，更传神写出内在风骨与神韵。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="hb">
+      <div class="cq-head">
+        <span class="q-tag">手册 #25 · 术语 07, 09, 20, 21</span>
+        <span class="badge-p1">手册前25词精萃</span>
+      </div>
+      <div class="cq-title">反语 vs 反讽 vs 反诘 vs 双关</div>
+      <div class="cq-sub">人物对话语气与潜台词四剑客（P30, P38, P90–99）</div>
+      <div class="cq-answer">
+        <div class="cq-answer-inner"><span class="kw">反语</span>正话反说/反话正说（嘴硬疼人）；<span class="kw">反讽</span>装糊涂揭露虚荣；<span class="kw">反诘</span>带强烈追问责问愤慨；<span class="kw">双关</span>借多义谐音一语关涉物件与人心（如“表芯急不得”）。</div>
+        <div class="cq-mask-hint">点击揭示要点</div>
+      </div>
+    </div>
+  </div>
+</article>
+
+
+        <nav class="chapter-pager" aria-label="延伸学习导航">
+          <div><a class="pager-btn" href="Chinese_0509_Modules/C02_Language_Analysis_Writers_Effect.html">← 回看 C02 9 分语言赏析专题</a></div>
+          <div><a class="pager-btn primary" href="Chinese_0509_Modules/index.html">🖋️ 返回语文 0509 全套目录</a></div>
+          <div><a class="pager-btn" href="Final_Exam_Sprint/F05_Chinese_0509_Final_Sprint.html">期末冲刺 F05 →</a></div>
+        </nav>
+      </div>
+    </main>
+  </div>
+
+  <button type="button" class="back-top-btn" id="backTopBtn" title="返回顶部">↑</button>
+
+  <script>
+(function () {
+  'use strict';
+
+  const THEME_KEY = 'igcse_chi0509_char40_theme';
+  const STORAGE_PREFIX = 'igcse_chi0509_char40_';
+  const htmlEl = document.documentElement;
+  const bodyEl = document.body;
+
+  let currentViewMode = localStorage.getItem(STORAGE_PREFIX + 'viewMode') || 'all';
+  let activeConceptPart = 'all';
+  let quizMasked = localStorage.getItem(STORAGE_PREFIX + 'quizMasked') === '1';
+  let allMsExpanded = false;
+  let masteredIds = [];
+  let timerId = null;
+  try {
+    masteredIds = JSON.parse(localStorage.getItem(STORAGE_PREFIX + 'mastered') || '[]');
+    if (!Array.isArray(masteredIds)) masteredIds = [];
+  } catch (e) {
+    masteredIds = [];
+  }
+
+  // ---------- 1. Theme ----------
+  const themeToggle = document.getElementById('themeToggle');
+  const themeIcon = document.getElementById('themeIcon');
+  function applyTheme(theme) {
+    htmlEl.setAttribute('data-theme', theme);
+    if (themeIcon) themeIcon.textContent = theme === 'dark' ? '☀️' : '🌙';
+    localStorage.setItem(THEME_KEY, theme);
+  }
+  applyTheme(localStorage.getItem(THEME_KEY) || 'light');
+  if (themeToggle) {
+    themeToggle.addEventListener('click', function () {
+      applyTheme(htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    });
+  }
+
+  // ---------- 2. View Mode Filter ----------
+  function applyViewMode(mode) {
+    currentViewMode = mode;
+    bodyEl.classList.remove('mode-method', 'mode-effect', 'mode-mock', 'mode-cards');
+    if (mode !== 'all') bodyEl.classList.add('mode-' + mode);
+    document.querySelectorAll('[data-view-mode]').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-view-mode') === mode);
+    });
+    localStorage.setItem(STORAGE_PREFIX + 'viewMode', mode);
+  }
+  document.querySelectorAll('[data-view-mode]').forEach(function (btn) {
+    btn.addEventListener('click', function () { applyViewMode(btn.getAttribute('data-view-mode')); });
+  });
+  applyViewMode(currentViewMode);
+
+  // ---------- 3. Sidebar ----------
+  const sidebar = document.getElementById('sidebar');
+  const menuToggle = document.getElementById('menuToggle');
+  if (menuToggle && sidebar) {
+    menuToggle.addEventListener('click', function () { sidebar.classList.toggle('open'); });
+    sidebar.querySelectorAll('.nav-link').forEach(function (lnk) {
+      lnk.addEventListener('click', function () {
+        if (window.innerWidth <= 980) sidebar.classList.remove('open');
+      });
+    });
+  }
+  document.querySelectorAll('.nav-unit-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const unit = btn.closest('.nav-unit');
+      if (unit) unit.classList.toggle('collapsed');
+    });
+  });
+
+  // ---------- 4. Mastery Progress ----------
+  const progressText = document.getElementById('progressText');
+  const progressFill = document.getElementById('progressFill');
+  const masterBtns = Array.from(document.querySelectorAll('.master-btn'));
+  const totalSections = masterBtns.length;
+  const validIds = new Set(masterBtns.map(function (b) { return b.getAttribute('data-section-id'); }));
+
+  function renderMastery() {
+    const doneList = masteredIds.filter(function (id) { return validIds.has(id); });
+    if (progressText) progressText.textContent = doneList.length + '/' + totalSections;
+    if (progressFill && totalSections > 0) {
+      progressFill.style.width = Math.round((doneList.length / totalSections) * 100) + '%';
+    }
+    masterBtns.forEach(function (btn) {
+      const sid = btn.getAttribute('data-section-id');
+      const done = doneList.indexOf(sid) !== -1;
+      btn.classList.toggle('is-mastered', done);
+      btn.textContent = done ? '✓ 已掌握' : '○ 标记掌握';
+    });
+    document.querySelectorAll('.nav-link').forEach(function (lnk) {
+      const id = (lnk.getAttribute('href') || '').replace('#', '');
+      lnk.classList.toggle('mastered', doneList.indexOf(id) !== -1);
+    });
+  }
+  masterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const sid = btn.getAttribute('data-section-id');
+      const idx = masteredIds.indexOf(sid);
+      if (idx === -1) masteredIds.push(sid);
+      else masteredIds.splice(idx, 1);
+      localStorage.setItem(STORAGE_PREFIX + 'mastered', JSON.stringify(masteredIds));
+      renderMastery();
+    });
+  });
+  if (totalSections > 0) renderMastery();
+
+  // ---------- 5. Toggle Details & Print ----------
+  const toggleAllMs = document.getElementById('toggleAllMs');
+  if (toggleAllMs) {
+    toggleAllMs.addEventListener('click', function () {
+      allMsExpanded = !allMsExpanded;
+      document.querySelectorAll('details.ms-details').forEach(function (det) { det.open = allMsExpanded; });
+      const lbl = toggleAllMs.querySelector('.btn-label');
+      if (lbl) lbl.textContent = allMsExpanded ? '收起解析' : '展开解析';
+      toggleAllMs.classList.toggle('active', allMsExpanded);
+    });
+  }
+  const printBtn = document.getElementById('printBtn');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+  // ---------- 6. Instant Search ----------
+  const searchInput = document.getElementById('searchInput');
+  const searchClear = document.getElementById('searchClear');
+  const searchBar = document.getElementById('searchBar');
+  const searchSummary = document.getElementById('searchSummary');
+  const searchResetBtn = document.getElementById('searchResetBtn');
+  const emptySearchNotice = document.getElementById('emptySearchNotice');
+
+  function runSearch() {
+    if (!searchInput) return;
+    const raw = searchInput.value.trim().toLowerCase();
+    if (searchClear) searchClear.style.display = raw ? 'block' : 'none';
+    const sections = Array.from(document.querySelectorAll('.topic-section'));
+    if (!raw) {
+      sections.forEach(function (s) { s.classList.remove('search-dim'); });
+      if (searchBar) searchBar.classList.remove('visible');
+      if (emptySearchNotice) emptySearchNotice.style.display = 'none';
+      return;
+    }
+    let hits = 0;
+    sections.forEach(function (sec) {
+      const ok = sec.textContent.toLowerCase().indexOf(raw) !== -1;
+      sec.classList.toggle('search-dim', !ok);
+      if (ok) hits++;
+    });
+    if (searchBar) searchBar.classList.add('visible');
+    if (searchSummary) searchSummary.textContent = '关键词 “' + searchInput.value.trim() + '” 匹配 ' + hits + ' 个板块';
+    if (emptySearchNotice) emptySearchNotice.style.display = hits === 0 ? 'block' : 'none';
+  }
+  if (searchInput) searchInput.addEventListener('input', runSearch);
+  function resetSearch() { if (searchInput) searchInput.value = ''; runSearch(); }
+  if (searchClear) searchClear.addEventListener('click', resetSearch);
+  if (searchResetBtn) searchResetBtn.addEventListener('click', resetSearch);
+
+  // ---------- 7. Interactive MCQ ----------
+  document.querySelectorAll('.exam-q[data-mcq-answer]').forEach(function (qBox) {
+    const ans = qBox.getAttribute('data-mcq-answer');
+    const fb = qBox.querySelector('.mcq-feedback');
+    const opts = qBox.querySelectorAll('.mcq-opt');
+    opts.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const chosen = btn.getAttribute('data-opt');
+        opts.forEach(function (o) { o.classList.remove('correct', 'wrong'); });
+        if (chosen === ans) {
+          btn.classList.add('correct');
+          if (fb) { fb.textContent = fb.getAttribute('data-ok') || '✅ 回答正确！'; fb.className = 'mcq-feedback visible ok'; }
+        } else {
+          btn.classList.add('wrong');
+          opts.forEach(function (o) { if (o.getAttribute('data-opt') === ans) o.classList.add('correct'); });
+          if (fb) { fb.textContent = fb.getAttribute('data-err') || '❌ 未选对，请检查人物阅读答题逻辑。'; fb.className = 'mcq-feedback visible err'; }
+        }
+      });
+    });
+  });
+
+  // ---------- 8. Flashcards ----------
+  const conceptCountPill = document.getElementById('conceptCountPill');
+  const conceptQuizToggle = document.getElementById('conceptQuizToggle');
+
+  function filterConcepts() {
+    const cards = Array.from(document.querySelectorAll('#conceptGrid .concept-card'));
+    if (!cards.length) return;
+    let visible = 0;
+    cards.forEach(function (card) {
+      const part = card.getAttribute('data-part');
+      const show = activeConceptPart === 'all' || part === activeConceptPart;
+      card.classList.toggle('concept-hidden', !show);
+      if (show) visible++;
+    });
+    if (conceptCountPill) conceptCountPill.textContent = '显示 ' + visible + ' / ' + cards.length + ' 题';
+  }
+  document.querySelectorAll('#conceptFilterTabs [data-concept-part]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activeConceptPart = btn.getAttribute('data-concept-part');
+      document.querySelectorAll('#conceptFilterTabs [data-concept-part]').forEach(function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+      filterConcepts();
+    });
+  });
+  function applyQuizMask(masked) {
+    quizMasked = masked;
+    document.querySelectorAll('#conceptGrid .concept-card').forEach(function (c) { c.classList.toggle('masked', masked); });
+    if (conceptQuizToggle) {
+      conceptQuizToggle.textContent = masked ? '👁️ 显示全部答案' : '🙈 开启遮罩自测';
+      conceptQuizToggle.classList.toggle('active', masked);
+    }
+    localStorage.setItem(STORAGE_PREFIX + 'quizMasked', masked ? '1' : '0');
+  }
+  if (conceptQuizToggle) {
+    conceptQuizToggle.addEventListener('click', function () { applyQuizMask(!quizMasked); });
+  }
+  document.querySelectorAll('#conceptGrid .cq-answer').forEach(function (box) {
+    box.addEventListener('click', function () {
+      const card = box.closest('.concept-card');
+      if (card && card.classList.contains('masked')) card.classList.remove('masked');
+    });
+  });
+
+  // ---------- 9. Three Character Reading Interactive Labs ----------
+  function mountCharLab(el) {
+    const t = el.getAttribute('data-lab-type');
+    if (!t) return;
+
+    if (t === 'char_effect') {
+      el.innerHTML =
+        '<div class="lab-header"><div class="lab-title">✨ 互动升格台 1 · 9 分人物描写赏析「空洞套话 → 四步满分」拆解器</div></div>' +
+        '<div class="lab-panel"><div class="lab-controls">' +
+        '<label>切换人物描写原句：<select id="ceSel">' +
+        '<option value="act">1. 动作微雕：“父亲没有抬头，只用那双布满老茧的手反复摩挲着茶杯沿。”</option>' +
+        '<option value="app">2. 外貌肖像：“他那件洗得发白的中山装，袖口磨出毛边，却扣得一丝不苟。”</option>' +
+        '<option value="dial">3. 语言潜台词：“‘没事，我还不饿，你们先吃。’她笑着把最后一块排骨拨到我碗里。”</option>' +
+        '<option value="sil">4. 神态留白：“听完噩耗，祖父只静静立在窗前，背影仿佛在一瞬之间矮了半截。”</option>' +
+        '<option value="env">5. 侧面烘托：“弄堂里寒风卷着枯叶呼啸而过，唯有修鞋摊那盏昏黄灯泡稳稳亮着。”</option></select></label>' +
+        '</div><div class="lab-readout"><div class="readout-pill" id="ceOut"></div></div></div>';
+      const data = {
+        act: {
+          bad: '❌ <strong>3–4/9 分空话病答：</strong>运用了动作描写，“摩挲”写出了父亲的动作，生动形象地表现了父亲很担心、很爱我。',
+          good: '✅ <strong>8–9/9 分四步满分：</strong><br>① <strong>引词+手法：</strong>精准抓出“没有抬头”“布满老茧”“反复摩挲”这一组细微动作与肖像细节；<br>② <strong>字面画面：</strong>“反复摩挲”写出手指来回轻抚杯沿的迟疑停顿，与粗粝老茧形成质感反差；<br>③ <strong>人物心理/性格：</strong>生动外化父亲不善言辞、克制隐忍的性格，以及内心欲言又止的担忧与窘迫；<br>④ <strong>情感效果：</strong>无声胜有声，将父爱深沉笨拙的分量烘托得极富感染力。'
+        },
+        app: {
+          bad: '❌ <strong>3–4/9 分空话病答：</strong>通过外貌描写写出了他衣服很旧，表现了他家里很穷但是很爱干净。',
+          good: '✅ <strong>8–9/9 分四步满分：</strong><br>① <strong>引词+手法：</strong>运用外貌细节与转折对比，“洗得发白”“磨出毛边”与“扣得一丝不苟”形成强烈张力；<br>② <strong>字面画面：</strong>勾勒出衣衫陈旧磨损却依然整洁端正的立体视觉形象；<br>③ <strong>人物性格：</strong>前者暗示生活清贫拮据与岁月操劳，后者折射人物身处困顿仍坚守体面、自尊自律、一丝不苟的精神骨气；<br>④ <strong>情感效果：</strong>短短一句令“穷而不潦倒”的立体形象跃然纸上，引发读者肃然起敬。'
+        },
+        dial: {
+          bad: '❌ <strong>3–4/9 分空话病答：</strong>运用语言和动作描写，写出她不饿、把排骨让给我，说明她非常善良无私。',
+          good: '✅ <strong>8–9/9 分四步满分：</strong><br>① <strong>引词+手法：</strong>运用语言潜台词与动词“拨”的配合；<br>② <strong>字面与潜台词：</strong>表面轻描淡写推辞“还不饿”，实则是善意的掩饰与自我克制，“拨”字轻柔自然、不着痕迹；<br>③ <strong>人物性格：</strong>避开直接抒情，凸显人物将关爱化入日常细处、宁可委屈自己也不让家人有心理负担的体贴与无私；<br>④ <strong>结构情感：</strong>以平淡口吻反衬深厚亲情，极具催泪张力。'
+        },
+        sil: {
+          bad: '❌ <strong>3–4/9 分空话病答：</strong>运用了比喻/夸张，写出祖父变矮了，表现了他非常伤心难过。',
+          good: '✅ <strong>8–9/9 分四步满分：</strong><br>① <strong>引词+手法：</strong>运用背影留白与极具冲击力的夸张化视觉比拟“仿佛在一瞬之间矮了半截”；<br>② <strong>字面画面：</strong>省略正面的哭泣呐喊，只定格僵立窗前、骤然佝偻萎缩的孤寂背影；<br>③ <strong>人物心理：</strong>写出噩耗瞬间击垮老人精神支柱的沉重打击，凸显其隐忍克制、不愿在晚辈面前失态的悲恸；<br>④ <strong>情感效果：</strong>克制白描反而放大了悲伤的回响，给读者留下强烈震撼与共情空间。'
+        },
+        env: {
+          bad: '❌ <strong>3–4/9 分空话病答：</strong>环境描写渲染了寒冷的气氛，突出修鞋摊还在营业，说明师傅很勤劳。',
+          good: '✅ <strong>8–9/9 分四步满分：</strong><br>① <strong>引词+手法：</strong>运用恶劣环境反衬与冷暖色调对比，“寒风呼啸”与“昏黄灯泡稳稳亮着”形成动静冷暖对照；<br>② <strong>字面画面：</strong>萧瑟凌冽的冬夜里，一盏微弱却毫不摇晃的暖光定格在街头；<br>③ <strong>侧面映衬人物：</strong>以“稳稳”二字暗喻修鞋匠如灯火般不畏清苦、风雨无阻的坚韧与职业坚守，也折射出他给街坊带来的微光暖意；<br>④ <strong>主题升华：</strong>物象与人物精神合二为一，含蓄点亮平凡劳动者的高贵底色。'
+        }
+      };
+      const sel = el.querySelector('#ceSel'), out = el.querySelector('#ceOut');
+      const upd = function () {
+        const d = data[sel.value];
+        out.innerHTML = '<div style="margin-bottom:8px;padding:7px 10px;border-radius:5px;background:var(--err-bg);color:var(--err-text);">' + d.bad + '</div>' +
+          '<div style="padding:8px 10px;border-radius:5px;background:var(--ok-bg);color:var(--ok-text);">' + d.good + '</div>';
+      };
+      sel.addEventListener('change', upd);
+      upd();
+    } else if (t === 'char_lexis') {
+      el.innerHTML =
+        '<div class="lab-header"><div class="lab-title">📚 互动词库台 2 · 人物性格与心理「低分扁平词 → Band 1 立体词」速查器</div></div>' +
+        '<div class="lab-panel"><div class="lab-controls">' +
+        '<label>按人物类型：<select id="clCat">' +
+        '<option value="all">全部 6 大常考人物类型</option>' +
+        '<option value="family">亲情长辈（父爱/母爱/祖辈）</option>' +
+        '<option value="craft">手艺人 / 匠人 / 坚守者</option>' +
+        '<option value="worker">底层劳动者 / 陌生微光</option>' +
+        '<option value="teacher">师长 / 引路人</option>' +
+        '<option value="growth">成长蜕变 / 误解与和解</option>' +
+        '<option value="pride">清高傲骨 / 时代失意者</option></select></label>' +
+        '<label>关键词速搜：<input type="text" id="clQ" placeholder="如：爱 / 严厉 / 固执 / 穷 / 愧疚..." style="width:200px;"></label>' +
+        '</div><div class="lab-readout"><div class="readout-pill" id="clOut"></div></div></div>';
+      const lex = [
+        { cat: 'family', low: '很爱我、关心我', high: '克制隐忍、润物无声的偏爱 / 笨拙而深沉的牵挂 / 嘴硬心软、外冷内热', use: '用于描写长辈不说爱却默默留菜、目送、塞钱等细节。' },
+        { cat: 'family', low: '辛苦、苍老', high: '饱经风霜、任劳任怨 / 含辛茹苦却从不自怜 / 将沧桑咽进日常沉默里', use: '用于外貌描写（老茧、白发、佝偻背影）的深层性格提炼。' },
+        { cat: 'craft', low: '工作认真、很专业', high: '一丝不苟、精益求精 / 近乎执拗的匠心坚守 / 甘守清寂、不逐浮华', use: '用于修表匠、木匠、古籍修复师、老裁缝等“慢手艺”人物。' },
+        { cat: 'craft', low: '固执、不听劝', high: '守拙执着、恪守原则 / 面对时代变迁的倔强与不甘妥协', use: '辩证写“固执”：既显落伍的执拗，也见不肯敷衍的底线。' },
+        { cat: 'worker', low: '很穷但善良乐观', high: '清贫窘迫却不失体面与尊严 / 卑微处自带微光与热忱 / 质朴厚道、安分守己', use: '用于清洁工、摊贩、门卫、挑山工等底层小人物。' },
+        { cat: 'worker', low: '尴尬、不好意思', high: '局促拘谨、小心翼翼的自尊 / 敏锐脆弱却竭力维持体面', use: '用于人物怕添麻烦、攥衣角、搓手、刻意回避眼神的心理分析。' },
+        { cat: 'teacher', low: '严厉、对我好', high: '严慈相济、言传身教 / 看似不近人情实则寄望深切 / 洞察学生自尊的智慧包容', use: '用于老师或前辈“当众苛责/私下护短”的反差细节。' },
+        { cat: 'growth', low: '后悔、感动了', high: '由浅薄嫌弃转为幡然醒悟 / 迟来的愧疚与释怀 / 跨越代沟的精神读懂', use: '用于第一人称“我”的心理变化弧线概括题（极高频！）。' },
+        { cat: 'growth', low: '叛逆、不理解父母', high: '年少虚荣与盲目疏离 / 渴望摆脱束缚却尚未体察生活艰辛', use: '用来精准概括文章前半段“我”的幼稚心态，与后文形成对比。' },
+        { cat: 'pride', low: '骄傲、孤单、可怜', high: '孤高自持、不肯折腰的风骨 / 时代夹缝中的失落与凄清 / 落魄却不失精神体面', use: '用于老学者、退隐艺人、旧时代读书人等悲情立体人物。' }
+      ];
+      const catEl = el.querySelector('#clCat'), qEl = el.querySelector('#clQ'), out = el.querySelector('#clOut');
+      const render = function () {
+        const c = catEl.value, q = qEl.value.trim().toLowerCase();
+        const hits = lex.filter(function (x) {
+          const okC = c === 'all' || x.cat === c;
+          const okQ = !q || (x.low + x.high + x.use).toLowerCase().indexOf(q) !== -1;
+          return okC && okQ;
+        });
+        if (!hits.length) { out.innerHTML = '未找到匹配词条，请清空关键词或切换全部分类。'; return; }
+        out.innerHTML = hits.map(function (x) {
+          return '<div style="padding:6px 0;border-bottom:1px dashed var(--border);">' +
+            '<span style="color:var(--err-text);text-decoration:line-through;">' + x.low + '</span> → ' +
+            '<strong style="color:var(--accent);">' + x.high + '</strong><br>' +
+            '<span style="font-size:12.6px;color:var(--text-muted);">适用场景：' + x.use + '</span></div>';
+        }).join('');
+      };
+      catEl.addEventListener('change', render);
+      qEl.addEventListener('input', render);
+      render();
+    } else if (t === 'char_timer') {
+      el.innerHTML =
+        '<div class="lab-header"><div class="lab-title">⏱️ 互动考场台 3 · 明天 40 分钟人物阅读限时倒计时 &amp; 23 分自测估分</div></div>' +
+        '<div class="lab-panel"><div class="lab-controls">' +
+        '<label>现代文理解与概括 (Q1–Q5, /14)：<input type="number" id="ct1" value="12" min="0" max="14"></label>' +
+        '<label>9 分语言赏析 (Q6, /9)：<input type="number" id="ct2" value="7" min="0" max="9"></label>' +
+        '<button type="button" class="tab-btn active" id="ctStart">⏳ 开始 40min 计时</button>' +
+        '<button type="button" class="tab-btn" id="ctReset">重置</button>' +
+        '<span class="timer-big" id="ctClk">40:00</span>' +
+        '</div><div class="lab-readout"><div class="readout-pill" id="ctOut"></div></div></div>';
+      const clk = el.querySelector('#ctClk'), bS = el.querySelector('#ctStart'), bR = el.querySelector('#ctReset');
+      let sec = 40 * 60;
+      const fmtT = function (s) { return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
+      const phaseHint = function (s) {
+        const elapsed = 40 - s / 60;
+        if (elapsed <= 6) return '当前阶段 [0–6 min]：带题通读全文，随手圈画人物动作/神态/转折词！';
+        if (elapsed <= 20) return '当前阶段 [6–20 min]：攻坚 Q1–Q5 理解转述（按分给点，戒除照抄原文）！';
+        if (elapsed <= 36) return '当前阶段 [20–36 min]：全力拿下 9 分赏析（选 3 处高张力词句，套满四步闭环）！';
+        return '当前阶段 [36–40 min]：终审清雷！检查双问句漏问、分值点数与错别字！';
+      };
+      const upd = function () {
+        const s1 = Math.max(0, Math.min(14, Number(el.querySelector('#ct1').value) || 0));
+        const s2 = Math.max(0, Math.min(9, Number(el.querySelector('#ct2').value) || 0));
+        const tot = s1 + s2, pct = Math.round((tot / 23) * 100);
+        const level = tot >= 20 ? '🌟 A* 顶尖表现！保持四步赏析与精准转述节奏。'
+          : (tot >= 16 ? '👍 稳健 A 档！若想冲 20+，重点把 9 分赏析的“字面画面+复杂心理”写透。'
+            : '⚠️ 需抓紧今晚复盘！先用上方升格台改掉空洞套话，再对照实战篇 1 核对漏点原因。');
+        el.querySelector('#ctOut').innerHTML =
+          '<strong>模拟自测总分：' + tot + ' / 23（' + pct + '%）</strong> ｜ 理解 ' + s1 + '/14 · 赏析 ' + s2 + '/9<br>' +
+          '<strong>诊断建议：</strong>' + level + '<br>' +
+          '<span style="color:var(--accent);font-weight:700;">' + phaseHint(sec) + '</span>';
+      };
+      bS.addEventListener('click', function () {
+        if (timerId) { clearInterval(timerId); timerId = null; bS.textContent = '▶ 继续计时'; }
+        else {
+          bS.textContent = '⏸ 暂停计时';
+          timerId = setInterval(function () {
+            if (sec > 0) sec--;
+            clk.textContent = fmtT(sec);
+            upd();
+            if (sec === 0) { clearInterval(timerId); timerId = null; bS.textContent = '⏰ 40 分钟到'; }
+          }, 1000);
+        }
+      });
+      bR.addEventListener('click', function () {
+        if (timerId) { clearInterval(timerId); timerId = null; }
+        sec = 40 * 60; clk.textContent = fmtT(sec); bS.textContent = '⏳ 开始 40min 计时'; upd();
+      });
+      el.querySelector('#ct1').addEventListener('input', upd);
+      el.querySelector('#ct2').addEventListener('input', upd);
+      upd();
+    } else if (t === 'char_terms') {
+      el.innerHTML =
+        '<div class="lab-header"><div class="lab-title">📖 互动兵器库 3 · 《文学术语手册》01–25 全词速查与人物赏析套句台</div></div>' +
+        '<div class="lab-panel"><div class="lab-controls">' +
+        '<label>筛选梯队：<select id="hbCat">' +
+        '<option value="all">全部前 25 个术语 (01–25)</option>' +
+        '<option value="star">★★★ 明天人物阅读高频王牌</option>' +
+        '<option value="prose">第二部分 · 散文赏评开篇 (20–25)</option>' +
+        '<option value="poet">第一部分 · 诗词赏评常用 (01–19)</option></select></label>' +
+        '<label>关键词检索：<input type="text" id="hbQ" placeholder="如：衬托 / 欲扬先抑 / 张力 / 化虚..." style="width:210px;"></label>' +
+        '</div><div class="lab-readout"><div class="readout-pill" id="hbOut"></div></div></div>';
+      const terms = [
+        { id: '01', zh: '意象', en: 'Imagery', grp: 'poet', star: true, def: '主观情“意”与客观物“象”结合，寓情思于具象之中。', tip: '写人题抓人物随身旧物/环境意象，点明作者以象传情、借物见人。' },
+        { id: '02', zh: '意境', en: 'Artistic conception', grp: 'poet', star: false, def: '单/多组意象交融形成情景相生、虚实相济的整体画面氛围。', tip: '用于首尾环境描写段，概括“清寂孤守 / 温馨宁谧”的整体氛围感。' },
+        { id: '03', zh: '错综', en: 'Intricate', grp: 'poet', star: false, def: '刻意打乱语序或倒装前置，令句式错落、突出核心动作或神态。', tip: '遇到现代文倒装短句，析明前置词句打破平淡、强制聚焦人物细节。' },
+        { id: '04', zh: '互文', en: 'Intertextuality', grp: 'poet', star: false, def: '两句看似分说实则互省互补（如“当窗理云鬓，对镜贴花黄”）。', tip: '读到对称排比句写人物忙碌穿梭时，合并上下句整体概括，勿割裂。' },
+        { id: '05', zh: '复沓', en: 'Refrain', grp: 'poet', star: false, def: '句式基本相同仅替换少数关键词而回环咏叹（民间歌谣常见）。', tip: '若散文微调相似句式再三复现同一人物神情，析其“回环深化情感”。' },
+        { id: '06', zh: '戏拟', en: 'Parody', grp: 'poet', star: false, def: '刻意模仿拆解前人经典模式套入新语境，制造幽默或批判反差。', tip: '极少直接考；若作者反用俗套佳话衬托现实凄清，辨出其批判态度。' },
+        { id: '07', zh: '双关', en: 'Pun', grp: 'poet', star: true, def: '借同音或多义使一句兼指两事（言在此而意在彼），含蓄蕴藉。', tip: '人物金句与标题常用！点明一词兼指“物件状态”与“做人骨气/心境”。' },
+        { id: '08', zh: '含混', en: 'Ambiguity', grp: 'poet', star: true, def: '单一词句兼容多种复杂立场或矛盾情绪，增强文学弹性与余味。', tip: '分析人物“又哭又笑 / 无声轻叹”等多层情绪时绝佳，显出心理立体度。' },
+        { id: '09', zh: '反诘', en: 'Ask (in retort)', grp: 'poet', star: true, def: '明知故问、只问不答，且带有追问、责问与强烈的愤慨感。', tip: '遇人物质问句（或内心挣扎问句），比仅写“反问”更能凸显责问与激动语气。' },
+        { id: '10', zh: '畸联', en: 'Association', grp: 'poet', star: false, def: '打破常态把远近大小、具体抽象跨界强联，营造震撼新奇感。', tip: '散文遇跨度极大的隐喻联想（如微小物压着半世沧桑），可用此词点睛。' },
+        { id: '11', zh: '象征', en: 'Symbol', grp: 'poet', star: true, def: '借具体可感事物表现不可见的抽象观念、人格底线或精神品格。', tip: '第 ④ 步拔高常用：说明灯光、铜顶针、钟表不仅是实物，还象征坚守与传承。' },
+        { id: '12', zh: '夸张变形', en: 'Exaggerated distortion', grp: 'poet', star: true, def: '有目的扩大、缩小或超前放大特征，令人物情态或冲击瞬间鲜明。', tip: '如“背影一瞬矮了半截”，析明并非失实，而是用视觉放大突显瞬间悲恸冲击。' },
+        { id: '13', zh: '通感变形', en: 'Synaesthesia', grp: 'poet', star: true, def: '打通视觉、听觉、嗅觉、味觉、触觉感官通道互相挪移（移觉）。', tip: '析“话语暖融融”“眼神冰冷如铁”“脆生生的笑”时点出感官打通，瞬间显专业。' },
+        { id: '14', zh: '超常搭配', en: 'Unusual diction', grp: 'poet', star: true, def: '打破常规动宾/主谓搭配，赋予日常词语异常鲜活的炼字张力。', tip: '遇“把心事缝进针脚”“时间被擦得发亮”等炼字句，直指超常搭配之美。' },
+        { id: '15', zh: '化虚为实', en: 'Translate inexplicit meaning', grp: 'poet', star: true, def: '把看不见的爱、孤独、岁月、浮躁转化成可看可触的动作或实物。', tip: '9 分赏析神器！如把抽象的爱变成“掌心温度”，把浮躁化作“渗不进的液体”。' },
+        { id: '16', zh: '张力', en: 'Tension', grp: 'poet', star: true, def: '相互排斥对立的因素（克制 vs 痛楚、喧嚣 vs 静谧）平衡拉扯出的力度。', tip: '9 分点睛高频词！写清楚字面平静微弱与背后情绪翻涌之间的紧绷反差力度。' },
+        { id: '17', zh: '陌生化', en: 'De-familiarisation', grp: 'poet', star: false, def: '改变习以为常事物的常规面貌，让人以新鲜视角重新审视并深思。', tip: '作者故意把寻常动作慢放或赋予反常庄重感，唤醒读者对微小劳动者的敬意。' },
+        { id: '18', zh: '反复', en: 'Repetition', grp: 'poet', star: true, def: '连续反复与间隔反复；重现核心词句以突出执念、节奏与递进情感。', tip: '遇人物多次重复同一动作或同一句话，点明“反复出现凸显执着与情感递进”。' },
+        { id: '19', zh: '母题', en: 'Motif', grp: 'poet', star: false, def: '不同作品中反复出现的基本人文主题原型（亲情、坚守、代沟和解）。', tip: '可用于结尾段主旨归类：点明文章属于“代际和解 / 传统匠心坚守”母题。' },
+        { id: '20', zh: '反语', en: 'Antiphrasis', grp: 'prose', star: true, def: '说反话，分正话反说（讽刺贬抑）与反话正说（用嗔怪责备表深爱）。', tip: '人物嘴硬心软（如说“不用你管”“拿走”）必辨明是反话正说，勿读反！' },
+        { id: '21', zh: '反讽', en: 'Irony', grp: 'prose', star: true, def: '以含蓄冷静或装糊涂的反差语气揭露虚荣、浅薄与现实荒谬矛盾。', tip: '看“我”回忆年少虚荣或势利顾客自以为是时，析出温和自嘲或犀利讽意。' },
+        { id: '22', zh: '气韵生动', en: 'Vivid artistic conception', grp: 'prose', star: true, def: '原为画论最高准则：人物不仅形似，更传神写出内在神气韵味与风骨。', tip: '高度评价人物神态/背影句：“形神兼备、气韵生动，仅数笔便立住人物风骨”。' },
+        { id: '23', zh: '欲扬先抑', en: 'Praise after criticism', grp: 'prose', star: true, def: '先故意贬抑/嫌弃/写缺点，后笔锋转折褒扬敬重，形成强烈落差惊喜。', tip: '几乎必考布局作用题！答“前抑后扬制造反转张力，更凸显后文精神之可贵”。' },
+        { id: '24', zh: '衬托', en: 'Serve as a foil', grp: 'prose', star: true, def: '分主次地以同类（正衬）或对立事物（反衬）烘托主体；区别于并列“对比”。', tip: '看清主次关系：白领焦躁、街头喧闹是“次”，反衬老陈沉稳匠心之“主”。' },
+        { id: '25', zh: '渲染烘托', en: 'Embellish background', grp: 'prose', star: true, def: '先点染环境氛围（渲染）并从旁搭建舞台背景（烘托），令主角闪耀登场。', tip: '分析冬夜寒风、窄巷声响作用：渲染凄清氛围、烘托人物出场，产生“恍然大悟”效果。' }
+      ];
+      const catEl = el.querySelector('#hbCat'), qEl = el.querySelector('#hbQ'), out = el.querySelector('#hbOut');
+      const renderHb = function () {
+        const c = catEl.value, q = qEl.value.trim().toLowerCase();
+        const hits = terms.filter(function (x) {
+          const okC = c === 'all' || (c === 'star' && x.star) || x.grp === c;
+          const okQ = !q || (x.id + x.zh + x.en + x.def + x.tip).toLowerCase().indexOf(q) !== -1;
+          return okC && okQ;
+        });
+        if (!hits.length) { out.innerHTML = '未匹配到相关术语，请更换关键词。'; return; }
+        out.innerHTML = '<div style="margin-bottom:6px;font-size:12.6px;color:var(--text-muted);">共显示 <strong>' + hits.length + ' / 25</strong> 个《文学术语手册》词条：</div>' +
+          hits.map(function (x) {
+            return '<div style="padding:7px 0;border-bottom:1px dashed var(--border);">' +
+              '<strong>' + x.id + '. ' + x.zh + '</strong> <code>' + x.en + '</code> ' +
+              (x.star ? '<span class="badge-p1">★★★ 人物必用</span>' : '<span class="badge-p2">了解防生僻</span>') +
+              '<br><span style="font-size:13px;"><strong>手册界定：</strong>' + x.def + '</span>' +
+              '<br><span style="font-size:13px;color:var(--accent);"><strong>0509 考场怎么用：</strong>' + x.tip + '</span></div>';
+          }).join('');
+      };
+      catEl.addEventListener('change', renderHb);
+      qEl.addEventListener('input', renderHb);
+      renderHb();
+    }
+  }
+  document.querySelectorAll('.lab-box[data-lab-type]').forEach(mountCharLab);
+
+  // ---------- 10. ScrollSpy & Back Top ----------
+  const navLinksAll = Array.from(document.querySelectorAll('.sidebar .nav-link[href^="#"]'));
+  const observedSections = navLinksAll
+    .map(function (l) { return document.getElementById((l.getAttribute('href') || '').slice(1)); })
+    .filter(Boolean);
+
+  if ('IntersectionObserver' in window && observedSections.length) {
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          navLinksAll.forEach(function (l) {
+            l.classList.toggle('active', l.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-18% 0px -70% 0px' });
+    observedSections.forEach(function (sec) { io.observe(sec); });
+  }
+
+  const backTopBtn = document.getElementById('backTopBtn');
+  if (backTopBtn) {
+    window.addEventListener('scroll', function () {
+      backTopBtn.classList.toggle('visible', window.scrollY > 420);
+    });
+    backTopBtn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  applyQuizMask(quizMasked);
+  filterConcepts();
+})();
+
+  </script>
+</body>
+</html>
