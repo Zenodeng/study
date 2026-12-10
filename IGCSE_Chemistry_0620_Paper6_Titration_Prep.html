@@ -1,0 +1,2559 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IGCSE Chemistry (0620) · Paper 6 Alternative to Practical — Titration 实验与计算完整复习</title>
+  <style>
+/* ==========================================================================
+   IGCSE Chemistry (0620) Chapter 5: Chemical Calculations Masterclass
+   ========================================================================== */
+
+:root {
+  --bg-page: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F1F5F9;
+  --bg-sidebar: #FFFFFF;
+  --bg-code: #EFF6FF;
+  --text-main: #0F172A;
+  --text-muted: #475569;
+  --text-faint: #64748B;
+  --border: #E2E8F0;
+  --border-strong: #CBD5E1;
+
+  --accent: #0D9488;
+  --accent-hover: #0F766E;
+  --accent-soft: #CCFBF1;
+
+  --core-bg: #E0F2FE;
+  --core-text: #075985;
+  --core-border: #BAE6FD;
+  --ext-bg: #FEF3C7;
+  --ext-text: #92400E;
+  --ext-border: #FDE68A;
+
+  --deep-bg: #EFF6FF;
+  --deep-border: #2563EB;
+  --tip-bg: #FFFBEB;
+  --tip-border: #D97706;
+  --mistake-bg: #FFF1F2;
+  --mistake-border: #E11D48;
+  --example-bg: #F0FDF4;
+  --example-border: #16A34A;
+  --formula-bg: #F8FAFC;
+  --formula-border: #0D9488;
+  --think-bg: #F5F3FF;
+  --think-border: #7C3AED;
+
+  --ok-bg: #DCFCE7;
+  --ok-text: #166534;
+  --ok-border: #86EFAC;
+  --err-bg: #FEE2E2;
+  --err-text: #991B1B;
+  --err-border: #FCA5A5;
+
+  --svg-bg: #FFFFFF;
+  --svg-grid: #E2E8F0;
+  --svg-ink: #0F172A;
+  --svg-muted: #64748B;
+  --svg-blue: #2563EB;
+  --svg-indigo: #4338CA;
+  --svg-teal: #0D9488;
+  --svg-amber: #D97706;
+  --svg-red: #DC2626;
+  --svg-green: #16A34A;
+  --svg-purple: #7C3AED;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.07);
+  --shadow-lg: 0 10px 26px rgba(15, 23, 42, 0.11);
+
+  --sidebar-w: 278px;
+  --topbar-h: 58px;
+  --radius-sm: 7px;
+  --radius-md: 11px;
+  --radius-lg: 16px;
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+  --font-serif: Georgia, "Times New Roman", "Songti SC", "Noto Serif SC", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+[data-theme="dark"] {
+  --bg-page: #0B1120;
+  --bg-surface: #111827;
+  --bg-subtle: #1E293B;
+  --bg-sidebar: #0F172A;
+  --bg-code: #1E293B;
+  --text-main: #F1F5F9;
+  --text-muted: #CBD5E1;
+  --text-faint: #94A3B8;
+  --border: #1E293B;
+  --border-strong: #334155;
+
+  --accent: #38BDF8 !important;
+  --accent-hover: #7DD3FC;
+  --accent-soft: rgba(56, 189, 248, 0.18);
+
+  --core-bg: rgba(56, 189, 248, 0.16);
+  --core-text: #BAE6FD;
+  --core-border: rgba(56, 189, 248, 0.36);
+  --ext-bg: rgba(245, 158, 11, 0.16);
+  --ext-text: #FDE68A;
+  --ext-border: rgba(245, 158, 11, 0.36);
+
+  --deep-bg: rgba(37, 99, 235, 0.14);
+  --deep-border: #60A5FA;
+  --tip-bg: rgba(217, 119, 6, 0.14);
+  --tip-border: #FBBF24;
+  --mistake-bg: rgba(225, 29, 72, 0.15);
+  --mistake-border: #FB7185;
+  --example-bg: rgba(22, 163, 74, 0.13);
+  --example-border: #4ADE80;
+  --formula-bg: #172033;
+  --formula-border: #38BDF8;
+  --think-bg: rgba(124, 58, 237, 0.14);
+  --think-border: #A78BFA;
+
+  --ok-bg: rgba(22, 163, 74, 0.22);
+  --ok-text: #BBF7D0;
+  --ok-border: #22C55E;
+  --err-bg: rgba(220, 38, 38, 0.22);
+  --err-text: #FECACA;
+  --err-border: #EF4444;
+
+  --svg-bg: #0F172A;
+  --svg-grid: #334155;
+  --svg-ink: #F1F5F9;
+  --svg-muted: #94A3B8;
+  --svg-blue: #60A5FA;
+  --svg-indigo: #818CF8;
+  --svg-teal: #2DD4BF;
+  --svg-amber: #FBBF24;
+  --svg-red: #F87171;
+  --svg-green: #34D399;
+  --svg-purple: #A78BFA;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme="dark"] .seg-btn.active,
+[data-theme="dark"] .tab-btn.active,
+[data-theme="dark"] .icon-btn.active,
+[data-theme="dark"] .brand-code,
+[data-theme="dark"] .pager-btn.primary { color: #0B1120; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--topbar-h) + 18px); }
+body { margin: 0; font-family: var(--font-sans); background: var(--bg-page); color: var(--text-main); line-height: 1.72; font-size: 15.5px; -webkit-font-smoothing: antialiased; }
+
+h1, h2, h3, h4 { margin: 0 0 0.55em 0; line-height: 1.32; font-weight: 700; color: var(--text-main); }
+p { margin: 0 0 0.9em 0; }
+ul, ol { margin: 0 0 1em 0; padding-left: 1.45em; }
+li { margin-bottom: 0.35em; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code { font-family: var(--font-mono); font-size: 0.9em; background: var(--bg-code); color: var(--accent); padding: 2px 6px; border-radius: 4px; }
+
+/* View Mode Filters */
+body.mode-concepts .topic-section:not(.sec-concepts) { display: none !important; }
+body.mode-method .topic-section:not(.sec-method) { display: none !important; }
+body.mode-practice .topic-section:not(.sec-practice) { display: none !important; }
+body.mode-cards .topic-section:not(.sec-cards) { display: none !important; }
+
+/* Math & Chemistry Typography */
+.math { font-family: var(--font-serif); font-style: italic; font-weight: 600; }
+.frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.88em; line-height: 1.15; margin: 0 3px; }
+.frac .num { border-bottom: 1.5px solid currentColor; padding: 0 4px 1px 4px; }
+.frac .den { padding: 1px 4px 0 4px; }
+.sqrt { display: inline-flex; align-items: center; font-family: var(--font-serif); }
+.sqrt-rad { border-top: 1.5px solid currentColor; padding: 0 3px; margin-left: 1px; }
+
+.badge-core, .badge-ext { display: inline-block; font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.badge-core { background: var(--core-bg); color: var(--core-text); border: 1px solid var(--core-border); }
+.badge-ext { background: var(--ext-bg); color: var(--ext-text); border: 1px solid var(--ext-border); }
+
+.formula-card { background: var(--formula-bg); border: 1.5px solid var(--border-strong); border-left: 5px solid var(--formula-border); border-radius: var(--radius-md); padding: 14px 18px; margin: 14px 0; font-size: 15px; }
+.formula-main { font-family: var(--font-serif); font-size: 16.5px; font-weight: 700; color: var(--accent); margin: 4px 0 6px 0; }
+
+/* Problem-Solving Thinking Cards & Right/Wrong Comparison */
+.thinking-box { background: var(--think-bg); border: 1px solid var(--border); border-left: 5px solid var(--think-border); border-radius: var(--radius-md); padding: 14px 18px; margin: 14px 0; font-size: 14.6px; }
+.thinking-title { font-weight: 800; font-size: 14px; color: var(--think-border); margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }
+.vs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin: 14px 0; }
+.vs-card { border-radius: var(--radius-sm); padding: 13px 15px; border: 1.5px solid var(--border); font-size: 14px; line-height: 1.6; }
+.vs-wrong { background: var(--err-bg); border-color: var(--err-border); }
+.vs-wrong .vs-head { color: var(--err-text); font-weight: 800; margin-bottom: 5px; }
+.vs-right { background: var(--ok-bg); border-color: var(--ok-border); }
+.vs-right .vs-head { color: var(--ok-text); font-weight: 800; margin-bottom: 5px; }
+
+/* Topbar */
+.topbar {
+  position: sticky; top: 0; z-index: 100; height: var(--topbar-h);
+  background: var(--bg-surface); border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm); display: flex; align-items: center;
+  justify-content: space-between; gap: 8px; padding: 0 14px;
+}
+.topbar-left { display: flex; align-items: center; gap: 7px; min-width: 0; flex-shrink: 1; }
+.icon-btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 34px; padding: 0 9px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: var(--bg-surface); color: var(--text-main); font-size: 12.8px; font-weight: 600; cursor: pointer; white-space: nowrap; text-decoration: none; }
+.icon-btn:hover { background: var(--bg-subtle); border-color: var(--accent); text-decoration: none; }
+.icon-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+.menu-toggle { display: none; }
+.brand-pill { display: flex; align-items: center; gap: 7px; font-weight: 700; font-size: 13.8px; white-space: nowrap; flex-shrink: 1; min-width: 0; }
+.brand-code { background: var(--accent); color: #fff; padding: 2px 8px; border-radius: 5px; font-size: 12px; letter-spacing: 0.4px; white-space: nowrap; flex-shrink: 0; }
+.brand-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 175px; }
+.search-wrap { position: relative; flex: 1 1 130px; min-width: 120px; max-width: 215px; }
+.search-input { width: 100%; height: 34px; padding: 0 28px 0 30px; border: 1px solid var(--border-strong); border-radius: 999px; background: var(--bg-subtle); color: var(--text-main); font-size: 13px; outline: none; }
+.search-input:focus { border-color: var(--accent); background: var(--bg-surface); }
+.search-input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+.search-icon { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--text-faint); font-size: 12.5px; pointer-events: none; }
+.search-clear { position: absolute; right: 7px; top: 50%; transform: translateY(-50%); border: none; background: transparent; color: var(--text-faint); cursor: pointer; font-size: 14px; display: none; }
+.search-results-bar { display: none; background: var(--accent-soft); border-bottom: 1px solid var(--border); padding: 8px 20px; font-size: 13.5px; color: var(--text-main); align-items: center; justify-content: space-between; gap: 12px; }
+.search-results-bar.visible { display: flex; }
+.topbar-controls { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.seg-group { display: inline-flex; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); overflow: hidden; background: var(--bg-subtle); }
+.seg-btn { border: none; background: transparent; color: var(--text-muted); padding: 6px 7px; font-size: 11.8px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.seg-btn.active { background: var(--accent); color: #fff; }
+.progress-chip { display: flex; align-items: center; gap: 6px; padding: 4px 9px; border-radius: 999px; background: var(--bg-subtle); border: 1px solid var(--border); font-size: 12px; font-weight: 600; white-space: nowrap; }
+.progress-track { width: 46px; height: 7px; background: var(--border-strong); border-radius: 99px; overflow: hidden; }
+.progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), #2563EB); transition: width 0.25s ease; }
+
+.app-layout { display: flex; min-height: calc(100vh - var(--topbar-h)); }
+.sidebar { width: var(--sidebar-w); flex-shrink: 0; background: var(--bg-sidebar); border-right: 1px solid var(--border); position: sticky; top: var(--topbar-h); height: calc(100vh - var(--topbar-h)); overflow-y: auto; padding: 14px 10px 44px 10px; }
+.sidebar::-webkit-scrollbar { width: 6px; }
+.sidebar::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 99px; }
+.nav-unit { margin-bottom: 8px; }
+.nav-unit-btn { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px; border: none; border-radius: var(--radius-sm); background: transparent; color: var(--text-main); font-size: 13px; font-weight: 700; text-align: left; cursor: pointer; }
+.nav-unit-btn:hover { background: var(--bg-subtle); }
+.nav-unit-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+.nav-unit-title { flex: 1; display: flex; align-items: center; gap: 7px; line-height: 1.3; }
+.nav-chevron { font-size: 11px; color: var(--text-faint); transition: transform 0.2s; }
+.nav-unit.collapsed .nav-chevron { transform: rotate(-90deg); }
+.nav-unit.collapsed .nav-links { display: none; }
+.nav-links { list-style: none; padding: 2px 0 4px 12px; margin: 0 0 0 14px; border-left: 2px solid var(--border); }
+.nav-link { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 5px 9px; margin: 2px 0; border-radius: var(--radius-sm); color: var(--text-muted); font-size: 12.6px; line-height: 1.35; text-decoration: none; }
+.nav-link:hover { background: var(--bg-subtle); color: var(--text-main); text-decoration: none; }
+.nav-link.active { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+.nav-done-mark { color: #10B981; font-weight: 800; font-size: 12px; opacity: 0; }
+.nav-link.mastered .nav-done-mark { opacity: 1; }
+.main-content { flex: 1; min-width: 0; padding: 24px 28px 80px 28px; }
+.content-inner { max-width: 960px; margin: 0 auto; }
+
+.hero-card { background: linear-gradient(135deg, #0F172A 0%, #0F766E 58%, #0284C7 100%); color: #fff; border-radius: var(--radius-lg); padding: 26px 30px; margin-bottom: 24px; box-shadow: var(--shadow-lg); }
+.hero-card h1 { color: #fff; font-size: 24px; margin-bottom: 8px; letter-spacing: -0.3px; }
+.hero-sub { color: rgba(255,255,255,0.92); font-size: 14.5px; max-width: 850px; margin-bottom: 14px; }
+.hero-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.hero-pill { background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28); color: #fff; padding: 4px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 600; }
+.unit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 10px; }
+.unit-tile { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.24); border-radius: var(--radius-md); padding: 10px 12px; color: #fff; text-decoration: none; display: block; transition: transform 0.15s, background 0.15s; }
+.unit-tile:hover { transform: translateY(-2px); background: rgba(255,255,255,0.22); text-decoration: none; }
+.unit-tile-num { font-size: 11px; text-transform: uppercase; letter-spacing: 0.6px; opacity: 0.85; font-weight: 700; }
+.unit-tile-title { font-size: 13.4px; font-weight: 700; margin: 3px 0 0 0; }
+
+.topic-section { background: var(--bg-surface); border: 1px solid var(--border); border-top: 4px solid var(--accent); border-radius: var(--radius-md); padding: 22px 24px; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+.topic-section.search-dim { display: none; }
+.section-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; padding-bottom: 14px; margin-bottom: 18px; border-bottom: 2px solid var(--border); }
+.section-title-group h3 { font-size: 19px; margin-bottom: 4px; }
+.section-en-sub { font-size: 13.5px; color: var(--text-faint); font-weight: 600; }
+.tier-row { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 7px; }
+.master-btn { flex-shrink: 0; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border-strong); background: var(--bg-subtle); color: var(--text-muted); font-size: 12.5px; font-weight: 700; cursor: pointer; }
+.master-btn:hover { border-color: #10B981; color: #10B981; }
+.master-btn.is-mastered { background: var(--ok-bg); color: var(--ok-text); border-color: var(--ok-border); }
+.subtopic { margin-bottom: 20px; }
+.subtopic:last-of-type { margin-bottom: 12px; }
+.subtopic h4 { font-size: 16px; color: var(--accent); margin: 0 0 10px 0; padding-bottom: 4px; border-bottom: 1px dashed var(--border); display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+
+.worked-example { background: var(--example-bg); border: 1px solid var(--border); border-left: 4px solid var(--example-border); border-radius: var(--radius-md); padding: 14px 18px; margin: 14px 0; }
+.worked-title { font-weight: 800; font-size: 14px; color: var(--example-border); margin-bottom: 6px; }
+.callout { border-radius: var(--radius-sm); padding: 13px 16px; margin: 14px 0; border-left: 4px solid var(--border-strong); font-size: 14.5px; }
+.callout-title { font-weight: 800; font-size: 13.5px; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+.deep-dive { background: var(--deep-bg); border-left-color: var(--deep-border); }
+.deep-dive .callout-title { color: var(--deep-border); }
+.examiner-tip { background: var(--tip-bg); border-left-color: var(--tip-border); }
+.examiner-tip .callout-title { color: var(--tip-border); }
+.common-mistake { background: var(--mistake-bg); border-left-color: var(--mistake-border); }
+.common-mistake .callout-title { color: var(--mistake-border); }
+
+.table-wrap { width: 100%; overflow-x: auto; margin: 14px 0; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+table.chem-table, table.ice-table { width: 100%; border-collapse: collapse; font-size: 13.8px; text-align: left; }
+table.chem-table th, table.ice-table th { background: var(--bg-subtle); color: var(--text-main); font-weight: 700; padding: 9px 12px; border-bottom: 2px solid var(--border-strong); white-space: nowrap; }
+table.chem-table td, table.ice-table td { padding: 8px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+table.chem-table tr:last-child td, table.ice-table tr:last-child td { border-bottom: none; }
+table.chem-table tbody tr:hover, table.ice-table tbody tr:hover { background: var(--bg-subtle); }
+table.ice-table td:first-child { font-weight: 700; color: var(--accent); white-space: nowrap; }
+
+.svg-figure { background: var(--svg-bg); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 14px; margin: 16px 0; text-align: center; break-inside: avoid; }
+.svg-figure svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+.svg-caption { margin-top: 8px; font-size: 13px; color: var(--text-faint); font-weight: 600; }
+
+/* Interactive Labs */
+.lab-box { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: var(--radius-md); padding: 16px 18px; margin: 18px 0; break-inside: avoid; }
+.lab-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+.lab-title { font-size: 15.5px; font-weight: 800; color: var(--accent); display: flex; align-items: center; gap: 7px; }
+.lab-panel { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 16px; }
+.lab-controls { display: flex; flex-wrap: wrap; gap: 10px 14px; margin-bottom: 12px; align-items: center; }
+.lab-controls label { font-size: 13px; font-weight: 700; color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px; }
+.lab-controls input[type="number"], .lab-controls input[type="text"], .lab-controls select { padding: 5px 8px; border-radius: 6px; border: 1px solid var(--border-strong); background: var(--bg-subtle); color: var(--text-main); font-size: 13.2px; font-weight: 700; }
+.lab-controls input[type="number"] { min-width: 100px; width: 108px; text-align: center; }
+.tab-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.tab-btn { border: 1px solid var(--border-strong); background: var(--bg-surface); color: var(--text-muted); padding: 5px 10px; border-radius: 6px; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+.tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+.lab-readout { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13.4px; font-weight: 600; }
+.readout-pill { background: var(--bg-page); border: 1px solid var(--border-strong); padding: 9px 12px; border-radius: 6px; width: 100%; line-height: 1.62; }
+
+/* Practice & Concepts */
+.practice-block { margin-top: 18px; padding-top: 14px; border-top: 2px dashed var(--border-strong); }
+.practice-heading { font-size: 16px; font-weight: 800; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+.exam-q { background: var(--bg-page); border: 1px solid var(--border-strong); border-radius: var(--radius-md); padding: 16px 18px; margin-bottom: 14px; break-inside: avoid; }
+.exam-q-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; font-size: 12.5px; }
+.q-tag { font-weight: 800; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 5px; }
+.q-marks { font-weight: 700; color: var(--text-faint); }
+.q-stem-en { font-size: 14.8px; font-weight: 600; color: var(--text-main); margin-bottom: 6px; }
+.q-stem-cn { font-size: 13.5px; color: var(--text-muted); margin-bottom: 12px; }
+.mcq-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; margin-bottom: 10px; }
+.mcq-opt { text-align: left; padding: 9px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-strong); background: var(--bg-surface); color: var(--text-main); font-size: 13.8px; cursor: pointer; display: flex; align-items: flex-start; gap: 8px; }
+.mcq-opt:hover { border-color: var(--accent); background: var(--bg-subtle); }
+.mcq-opt.correct { background: var(--ok-bg); border-color: var(--ok-border); color: var(--ok-text); font-weight: 700; }
+.mcq-opt.wrong { background: var(--err-bg); border-color: var(--err-border); color: var(--err-text); }
+.mcq-feedback { display: none; font-size: 13.5px; padding: 10px 12px; border-radius: var(--radius-sm); margin-top: 8px; }
+.mcq-feedback.visible { display: block; }
+.mcq-feedback.ok { background: var(--ok-bg); color: var(--ok-text); border: 1px solid var(--ok-border); }
+.mcq-feedback.err { background: var(--err-bg); color: var(--err-text); border: 1px solid var(--err-border); }
+details.ms-details { margin-top: 10px; background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 8px 12px; }
+details.ms-details summary { cursor: pointer; font-weight: 700; font-size: 13.5px; color: var(--accent); user-select: none; }
+.ms-body { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 13.8px; }
+.ms-mark { display: inline-block; font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: var(--core-text); background: var(--core-bg); padding: 1px 5px; border-radius: 4px; margin-right: 4px; }
+.ms-cn { color: var(--text-muted); margin-top: 4px; }
+
+.concept-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 12px 14px; margin-bottom: 18px; }
+.concept-filter-group { display: flex; flex-wrap: wrap; gap: 6px; }
+.concept-actions { display: flex; align-items: center; gap: 10px; }
+.concept-count-pill { font-size: 12.5px; font-weight: 700; color: var(--text-muted); }
+.concept-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 14px; }
+.concept-card { background: var(--bg-page); border: 1px solid var(--border-strong); border-radius: var(--radius-md); padding: 16px; display: flex; flex-direction: column; gap: 8px; break-inside: avoid; }
+.concept-card:hover { border-color: var(--accent); box-shadow: var(--shadow-sm); }
+.concept-card.concept-hidden { display: none !important; }
+.cq-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.cq-en { font-weight: 700; font-size: 14.5px; color: var(--text-main); line-height: 1.45; }
+.cq-cn { font-size: 13.5px; color: var(--text-muted); margin-bottom: 2px; }
+.cq-answer { position: relative; margin-top: auto; background: var(--bg-surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: var(--radius-sm); padding: 11px 13px; font-size: 13.8px; line-height: 1.6; }
+.kw { color: var(--accent); background: var(--accent-soft); padding: 0 4px; border-radius: 3px; font-weight: 700; }
+.cq-mask-hint { display: none; }
+.concept-card.masked .cq-answer { cursor: pointer; }
+.concept-card.masked .cq-answer-inner { filter: blur(7px); opacity: 0.22; user-select: none; pointer-events: none; transition: filter 0.2s, opacity 0.2s; }
+.concept-card.masked .cq-mask-hint { display: flex; align-items: center; justify-content: center; position: absolute; inset: 0; font-size: 13.5px; font-weight: 700; color: var(--accent); background: rgba(255,255,255,0.25); border-radius: var(--radius-sm); }
+[data-theme="dark"] .concept-card.masked .cq-mask-hint { background: rgba(15,23,42,0.35); }
+
+.chapter-pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 28px; padding: 16px 20px; background: var(--bg-surface); border: 1px solid var(--border-strong); border-radius: var(--radius-md); }
+.pager-btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: var(--radius-sm); background: var(--bg-subtle); border: 1px solid var(--border-strong); color: var(--text-main); font-size: 13.5px; font-weight: 700; text-decoration: none; }
+.pager-btn:hover { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); text-decoration: none; }
+.pager-btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.pager-btn.primary:hover { background: var(--accent-hover); color: #fff; }
+
+.back-top-btn { position: fixed; right: 22px; bottom: 22px; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border-strong); background: var(--bg-surface); color: var(--text-main); box-shadow: var(--shadow-md); cursor: pointer; display: none; align-items: center; justify-content: center; font-size: 17px; font-weight: 800; z-index: 80; }
+.back-top-btn.visible { display: flex; }
+
+@media (max-width: 1220px) {
+  .brand-title, .btn-label { display: none; }
+}
+@media (max-width: 980px) {
+  .menu-toggle { display: inline-flex; }
+  .sidebar { position: fixed; left: 0; top: var(--topbar-h); z-index: 95; transform: translateX(-100%); transition: transform 0.22s ease; box-shadow: var(--shadow-lg); }
+  .sidebar.open { transform: translateX(0); }
+  .main-content { padding: 18px 14px 64px 14px; }
+  .topic-section { padding: 18px 16px; }
+  .progress-chip { display: none; }
+  .search-wrap { min-width: 110px; }
+}
+@media (max-width: 640px) {
+  .topbar { padding: 0 10px; gap: 6px; }
+  .search-wrap { max-width: none; }
+  .concept-grid, .vs-grid { grid-template-columns: 1fr; }
+}
+@media print {
+  .topbar, .sidebar, .search-results-bar, .back-top-btn, .master-btn, .lab-controls button, .concept-toolbar, .cq-mask-hint, .chapter-pager { display: none !important; }
+  body { background: #fff !important; color: #000 !important; font-size: 11pt; }
+  .main-content { padding: 0 !important; }
+  .content-inner { max-width: 100% !important; }
+  .topic-section, .exam-q, .callout, .worked-example, .svg-figure, .concept-card, .thinking-box { box-shadow: none !important; break-inside: avoid; border-color: #CBD5E1 !important; }
+  details.ms-details, details.ms-details .ms-body, .mcq-feedback { display: block !important; }
+  .concept-card.masked .cq-answer-inner { filter: none !important; opacity: 1 !important; }
+}
+
+/* ==========================================================================
+   Paper 6 · Alternative to Practical — Titration 追加样式
+   ========================================================================== */
+
+/* View Mode Filters */
+body.mode-theory .topic-section:not(.sec-theory) { display: none !important; }
+body.mode-method .topic-section:not(.sec-method) { display: none !important; }
+body.mode-calc .topic-section:not(.sec-calc) { display: none !important; }
+body.mode-err .topic-section:not(.sec-err) { display: none !important; }
+body.mode-practice .topic-section:not(.sec-practice) { display: none !important; }
+body.mode-cards .topic-section:not(.sec-cards) { display: none !important; }
+
+/* Section accent stripes */
+.topic-section.sec-theory { border-top: 4px solid #0D9488; }
+.topic-section.sec-method { border-top: 4px solid #2563EB; }
+.topic-section.sec-calc { border-top: 4px solid #7C3AED; }
+.topic-section.sec-err { border-top: 4px solid #DC2626; }
+.topic-section.sec-practice { border-top: 4px solid #D97706; }
+.topic-section.sec-cards { border-top: 4px solid #4338CA; }
+
+/* Chapter chips */
+.chip-paper { display: inline-block; font-size: 11.5px; font-weight: 800; padding: 2px 9px; border-radius: 999px; letter-spacing: 0.3px; background: #FEF3C7; color: #92400E; border: 1px solid #FDE68A; }
+[data-theme="dark"] .chip-paper { background: #78350F; color: #FEF3C7; border-color: #B45309; }
+
+/* Step list */
+.step-list { counter-reset: stepcounter; list-style: none; padding-left: 0; margin: 10px 0 14px 0; }
+.step-list > li { counter-increment: stepcounter; position: relative; padding-left: 34px; margin-bottom: 9px; }
+.step-list > li::before { content: counter(stepcounter); position: absolute; left: 0; top: 1px; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+[data-theme="dark"] .step-list > li::before { color: #0B1120; }
+
+/* Data tables */
+.data-table { width: 100%; border-collapse: collapse; font-size: 14.2px; }
+.data-table th, .data-table td { padding: 8px 10px; border: 1px solid var(--border); text-align: center; }
+.data-table thead th { background: var(--bg-subtle); font-size: 12.8px; font-weight: 800; color: var(--text-muted); }
+.data-table td.rowhead { text-align: left; font-weight: 700; background: var(--bg-subtle); white-space: nowrap; }
+.data-table td.blank { color: var(--text-faint); }
+.data-table tr.highlight td { background: var(--core-bg); font-weight: 700; }
+
+.formula-table { width: 100%; border-collapse: collapse; font-size: 14.2px; }
+.formula-table th, .formula-table td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+.formula-table thead th { background: var(--bg-subtle); font-size: 12.8px; font-weight: 800; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.4px; }
+.formula-table td.key { font-weight: 800; color: var(--accent); white-space: nowrap; }
+.formula-table td.cond { color: var(--text-muted); font-size: 13.4px; }
+.formula-table tbody tr:last-child td { border-bottom: none; }
+
+/* Answer key table */
+.answer-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.answer-table th, .answer-table td { padding: 7px 10px; border: 1px solid var(--border); text-align: left; }
+.answer-table thead th { background: var(--bg-subtle); font-size: 12.8px; font-weight: 800; color: var(--text-muted); }
+.answer-table td.ans { font-weight: 800; color: var(--accent); white-space: nowrap; }
+
+/* Answer script box */
+.script-box { background: var(--bg-subtle); border: 1.5px solid var(--border-strong); border-left: 5px solid var(--accent); border-radius: var(--radius-md); padding: 13px 16px; margin: 14px 0; font-size: 14.2px; line-height: 1.7; }
+.script-box .script-title { font-weight: 800; font-size: 13.5px; color: var(--accent); margin-bottom: 6px; }
+
+/* Lab helpers */
+.lab-controls input[type="number"] { width: 78px; }
+.lab-controls input[type="text"] { width: 78px; }
+.lab-controls select { max-width: 260px; }
+.titre-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; margin-bottom: 10px; }
+
+  </style>
+</head>
+<body data-chapter-code="PAPER6TITRATION">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="展开目录">☰ 目录</button>
+      <a class="icon-btn" href="Chemistry_0620_Chapters/index.html" title="返回 22 章化学总目录"><span>⚗️</span><span class="btn-label">总目录</span></a>
+      <div class="brand-pill">
+        <span class="brand-code">0620 PAPER 6</span>
+        <span class="brand-title">Alternative to Practical · Titration 实验与计算</span>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input type="search" id="searchInput" class="search-input" placeholder="搜 滴定管、润洗、concordant、n=cV、纯度、误差..." autocomplete="off" />
+      <button type="button" class="search-clear" id="searchClear" title="清空搜索">✕</button>
+    </div>
+
+    <div class="topbar-controls">
+      <div class="seg-group" role="group" aria-label="内容视图筛选">
+        <button type="button" class="seg-btn active" data-view-mode="all">All</button>
+        <button type="button" class="seg-btn" data-view-mode="theory">原理仪器</button>
+        <button type="button" class="seg-btn" data-view-mode="method">步骤数据</button>
+        <button type="button" class="seg-btn" data-view-mode="calc">计算</button>
+        <button type="button" class="seg-btn" data-view-mode="err">误差考点</button>
+        <button type="button" class="seg-btn" data-view-mode="practice">练习</button>
+        <button type="button" class="seg-btn" data-view-mode="cards">闪卡</button>
+      </div>
+
+      <div class="progress-chip" title="本页 10 大板块掌握进度">
+        <span id="progressText">0/0</span>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+
+      <button type="button" class="icon-btn" id="toggleAllMs" title="展开或收起全部解析"><span>📝</span><span class="btn-label">展开解析</span></button>
+      <button type="button" class="icon-btn" id="themeToggle" title="切换亮色/暗色主题"><span id="themeIcon">🌙</span><span class="btn-label">主题</span></button>
+      <button type="button" class="icon-btn" id="printBtn" title="打印或导出为 PDF"><span>🖨️</span><span class="btn-label">导出</span></button>
+    </div>
+  </header>
+
+  <div class="search-results-bar" id="searchBar">
+    <span id="searchSummary">找到 0 个匹配板块</span>
+    <button type="button" class="icon-btn" id="searchResetBtn">重置过滤</button>
+  </div>
+
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar" aria-label="Paper 6 滴定复习导航">
+      <div class="nav-unit">
+        <button class="nav-unit-btn" type="button">
+          <span class="nav-unit-title"><span class="nav-unit-dot" style="background: #0D9488;"></span>Paper 6 滴定十大板块</span>
+          <span class="nav-chevron">▾</span>
+        </button>
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#sec-purpose"><span>PAPER 6 1. 实验目的与原理（Aim &amp; Principle）</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#sec-apparatus"><span>PAPER 6 2. 仪器与试剂（Apparatus &amp; Reagents）</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#sec-steps"><span>PAPER 6 3. 操作步骤（Procedure）</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#sec-data"><span>PAPER 6 4. 数据记录表模板（Results Table）</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#sec-calc"><span>PAPER 6 5. 滴定计算步骤与常用公式（Calculation）</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#sec-errors"><span>PAPER 6 6. 误差来源与改进方法（Errors &amp; Improvements）</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#sec-exam"><span>PAPER 6 7. 易错点与考点总结（Exam Focus）</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#sec-practice"><span>PAPER 6 8. 练习题（10 MCQ + 6 道结构化大题）</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#sec-answers"><span>PAPER 6 9. 答案区（Answer Key）</span><span class="nav-done-mark">✓</span></a></li>
+          <li><a class="nav-link" href="#app-concepts"><span>PAPER 6 10. 考前速背闪卡（20 张）</span><span class="nav-done-mark">✓</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-unit">
+        <button class="nav-unit-btn" type="button">
+          <span class="nav-unit-title"><span class="nav-unit-dot" style="background: #2563EB;"></span>关联化学资料</span>
+          <span class="nav-chevron">▾</span>
+        </button>
+        <ul class="nav-links">
+          <li><a class="nav-link" href="IGCSE_Chemistry_0620_Stoichiometry_Complete_Prep.html"><span>🧮 Stoichiometry 完整备考宝典</span></a></li>
+          <li><a class="nav-link" href="IGCSE_Chemistry_0620_Ch5_Calculations_Masterclass.html"><span>📐 Ch 5 纯计算专项</span></a></li>
+          <li><a class="nav-link" href="Chemistry_0620_Chapters/index.html"><span>📚 化学 22 章全书总目录</span></a></li>
+          <li><a class="nav-link" href="IGCSE_Chemistry_0620_Complete_Guide.html"><span>🗺️ 考纲 12 Topic 浓缩总览</span></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="content-inner">
+        <section class="hero-card" id="top">
+          <h1>Paper 6 · Alternative to Practical — Titration（实验与计算）完整复习页</h1>
+          <p class="hero-sub">
+            专为 <strong>IGCSE Chemistry 0620 Paper 6（Alternative to Practical，实验替代卷）</strong>打造：<strong>实验目的与原理 → 仪器与试剂 → 标准操作步骤 → 数据记录表模板 → 滴定计算五步与常用公式 → 误差来源与改进 → 易错点与考点总结 → 练习题与答案区</strong>，一页打通。内置 <strong>3 台交互实验室</strong>（滴定数据表与 concordant 判定、滴定计算验算器、指示剂选择器）、<strong>10 道 MCQ + 6 道结构化大题（附完整 Mark Scheme）</strong>与 <strong>20 张考前闪卡</strong>。
+          </p>
+          <div class="hero-badges">
+            <span class="hero-pill">🧪 Paper 6 A&amp;P 题型全覆盖</span>
+            <span class="hero-pill">📋 数据表模板可直接照抄</span>
+            <span class="hero-pill">⚡ 3 台交互实验室</span>
+            <a class="hero-pill" href="#sec-practice" style="text-decoration: none;">📝 直达练习题 →</a>
+            <a class="hero-pill" href="#sec-answers" style="text-decoration: none;">✅ 直达答案区 →</a>
+            <a class="hero-pill" href="#app-concepts" style="text-decoration: none; background: rgba(255,255,255,0.24);">🧠 20 张闪卡 →</a>
+          </div>
+          <div class="unit-grid">
+            <a class="unit-tile" href="#sec-purpose">
+              <div class="unit-tile-num">Part 01</div>
+              <div class="unit-tile-title">PAPER 6 1. 实验目的与原理（Aim &amp; Principle）</div>
+            </a>
+            <a class="unit-tile" href="#sec-apparatus">
+              <div class="unit-tile-num">Part 02</div>
+              <div class="unit-tile-title">PAPER 6 2. 仪器与试剂（Apparatus &amp; Reagents）</div>
+            </a>
+            <a class="unit-tile" href="#sec-steps">
+              <div class="unit-tile-num">Part 03</div>
+              <div class="unit-tile-title">PAPER 6 3. 操作步骤（Procedure）</div>
+            </a>
+            <a class="unit-tile" href="#sec-data">
+              <div class="unit-tile-num">Part 04</div>
+              <div class="unit-tile-title">PAPER 6 4. 数据记录表模板（Results Table）</div>
+            </a>
+            <a class="unit-tile" href="#sec-calc">
+              <div class="unit-tile-num">Part 05</div>
+              <div class="unit-tile-title">PAPER 6 5. 滴定计算步骤与常用公式（Calculation）</div>
+            </a>
+            <a class="unit-tile" href="#sec-errors">
+              <div class="unit-tile-num">Part 06</div>
+              <div class="unit-tile-title">PAPER 6 6. 误差来源与改进方法（Errors &amp; Improvements）</div>
+            </a>
+            <a class="unit-tile" href="#sec-exam">
+              <div class="unit-tile-num">Part 07</div>
+              <div class="unit-tile-title">PAPER 6 7. 易错点与考点总结（Exam Focus）</div>
+            </a>
+            <a class="unit-tile" href="#sec-practice">
+              <div class="unit-tile-num">Part 08</div>
+              <div class="unit-tile-title">PAPER 6 8. 练习题（10 MCQ + 6 道结构化大题）</div>
+            </a>
+            <a class="unit-tile" href="#sec-answers">
+              <div class="unit-tile-num">Part 09</div>
+              <div class="unit-tile-title">PAPER 6 9. 答案区（Answer Key）</div>
+            </a>
+            <a class="unit-tile" href="#app-concepts">
+              <div class="unit-tile-num">Part 10</div>
+              <div class="unit-tile-title">PAPER 6 10. 考前速背闪卡（20 张）</div>
+            </a>
+          </div>
+        </section>
+
+        <div id="emptySearchNotice" class="callout deep-dive" style="display: none;">
+          <div class="callout-title">🔍 未找到匹配内容</div>
+          <p style="margin-bottom: 0;">请尝试更换关键词，或点击右上角“重置过滤”恢复显示。</p>
+        </div>
+
+<!-- ==========================================================================
+     Paper 6 Titration · Part 1: 实验目的与原理 + 仪器与试剂
+     ========================================================================== -->
+
+<article class="topic-section sec-theory" id="sec-purpose">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3><span class="chip-paper">PAPER 6</span> 1. 实验目的与原理（Aim &amp; Principle）</h3>
+      <div class="section-en-sub">Volumetric Analysis · Acid–Base Titration, Standard Solution, Equivalence vs End Point</div>
+      <div class="tier-row">
+        <span class="badge-ext">Paper 6 必考：实验目的 + 原理 + 方程式</span>
+        <span class="badge-core">高频：指示剂选择与颜色变化</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="sec-purpose">○ 标记掌握</button>
+  </div>
+
+  <div class="subtopic">
+    <h4>1.1 实验目的：滴定到底在测什么？</h4>
+    <p>滴定（titration，也叫<strong>容量分析 volumetric analysis</strong>）是用<strong>已知浓度的标准溶液</strong>去精确测定<strong>未知溶液浓度</strong>的定量实验。Paper 6 中它可以衍生出四类任务：</p>
+    <ul>
+      <li><strong>测未知溶液浓度</strong>（最常见）：如用 0.100 mol/dm³ HCl 测 NaOH 溶液浓度。</li>
+      <li><strong>测固体样品纯度</strong>：把固体配成 250 cm³ 溶液，取 25.0 cm³ 滴定，反推纯物质质量，再算 <code>百分比纯度</code>。</li>
+      <li><strong>测结晶水数目 / Mᵣ</strong>：滴定求出无水盐的物质的量，再与失去的水的物质的量作比。</li>
+      <li><strong>比较两种溶液浓度</strong>：用同一标准液分别滴定等体积的两种溶液，体积越小浓度越低。</li>
+    </ul>
+
+    <div class="formula-card">
+      <div class="formula-main">
+        核心反应：酸 + 碱 → 盐 + 水　｜　净离子：H⁺(aq) + OH⁻(aq) → H₂O(l)
+      </div>
+      <p style="margin-bottom: 0;">
+        <strong>定量依据：</strong>用 <code>n = c × V</code> 算出标准液的物质的量，再按<strong>配平方程式的计量比</strong>折算未知物的物质的量，最后除以未知液的体积得到浓度。<br>
+        <strong>一句话原理（考试可直接写）：</strong>“The concentration of an unknown solution is determined by reacting it with a standard solution of known concentration, using the stoichiometric ratio from the balanced equation.”
+      </p>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>1.2 六个必背术语（Paper 6 常直接考定义）</h4>
+    <div class="table-wrap">
+      <table class="formula-table">
+        <thead>
+          <tr><th>英文术语</th><th>中文</th><th>含义 / 考试写法</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="key">standard solution</td><td>标准溶液</td><td class="cond">浓度<strong>准确已知</strong>的溶液，如 0.100 mol/dm³ HCl；装在滴定管中</td></tr>
+          <tr><td class="key">titrant</td><td>滴定剂</td><td class="cond">从<strong>滴定管</strong>加入的溶液（通常是标准液）</td></tr>
+          <tr><td class="key">analyte</td><td>被滴定液</td><td class="cond">放在<strong>锥形瓶</strong>里的未知溶液</td></tr>
+          <tr><td class="key">titre</td><td>滴定体积</td><td class="cond">一次滴定中标准液的用量 = 最终读数 − 初始读数</td></tr>
+          <tr><td class="key">equivalence point</td><td>等当点</td><td class="cond">酸碱<strong>恰好完全反应</strong>的理论点（不可直接看见）</td></tr>
+          <tr><td class="key">end point</td><td>终点</td><td class="cond"><strong>指示剂颜色首次持久改变</strong>的实验点，用来估计等当点</td></tr>
+          <tr><td class="key">concordant titres</td><td>一致滴定值</td><td class="cond">两次滴定体积<strong>相差不超过 0.10 cm³</strong>，才能取平均</td></tr>
+          <tr><td class="key">rough titration</td><td>粗滴定</td><td class="cond">先快速做一次估体积，<strong>不参与平均</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout examiner-tip">
+      <div class="callout-title">💡 考官提示：等当点 ≠ 终点</div>
+      <p style="margin-bottom: 0;">等当点是<strong>理论</strong>上的完全反应点；终点是<strong>实验</strong>中看到颜色变化的那一点。两者越接近，结果越准——所以要选对指示剂、逐滴接近终点。问「why is the end point not exactly the equivalence point」时，答：<strong>指示剂本身需要少量酸/碱才会变色</strong>，所以终点略过等当点。</p>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>1.3 指示剂怎么选（Paper 6 高频）</h4>
+    <div class="table-wrap">
+      <table class="formula-table">
+        <thead>
+          <tr><th>指示剂</th><th>酸性中颜色</th><th>碱性中颜色</th><th>变色范围</th><th>适用组合</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="key">酚酞 phenolphthalein</td><td>无色</td><td>粉红 / 品红</td><td class="cond">pH 8.2 – 10</td><td class="cond">强酸+强碱；<strong>弱酸+强碱</strong></td></tr>
+          <tr><td class="key">甲基橙 methyl orange</td><td>红 / 橙红</td><td>黄</td><td class="cond">pH 3.1 – 4.4</td><td class="cond">强酸+强碱；<strong>强酸+弱碱</strong>；<strong>强酸+碳酸盐</strong></td></tr>
+          <tr><td class="key">蓝色石蕊 litmus</td><td>红</td><td>蓝</td><td class="cond">pH 5 – 8</td><td class="cond"><strong>不用于滴定</strong>（变色不明显，终点模糊）</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="lab-box" data-lab-type="p6_indicator"></div>
+
+    <div class="svg-figure">
+      <svg viewBox="0 0 740 210" width="740" height="210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="酚酞与甲基橙在酸性和碱性中的颜色变化示意">
+        <rect x="0" y="0" width="740" height="210" rx="10" fill="none" />
+        <text x="370" y="24" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-ink)">指示剂颜色变化（滴定终点判断依据）</text>
+
+        <rect x="40" y="44" width="140" height="70" rx="8" fill="rgba(148,163,184,0.18)" stroke="var(--svg-grid)" stroke-width="1.5" />
+        <text x="110" y="70" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-ink)">酚酞 · 酸性</text>
+        <text x="110" y="92" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-muted)">无色</text>
+
+        <rect x="190" y="44" width="140" height="70" rx="8" fill="rgba(219,39,119,0.20)" stroke="var(--svg-red)" stroke-width="1.5" />
+        <text x="260" y="70" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-ink)">酚酞 · 碱性</text>
+        <text x="260" y="92" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-red)">粉红</text>
+
+        <rect x="410" y="44" width="140" height="70" rx="8" fill="rgba(220,38,38,0.20)" stroke="var(--svg-red)" stroke-width="1.5" />
+        <text x="480" y="70" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-ink)">甲基橙 · 酸性</text>
+        <text x="480" y="92" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-red)">红 / 橙红</text>
+
+        <rect x="560" y="44" width="140" height="70" rx="8" fill="rgba(234,179,8,0.22)" stroke="var(--svg-amber)" stroke-width="1.5" />
+        <text x="630" y="70" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-ink)">甲基橙 · 碱性</text>
+        <text x="630" y="92" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-amber)">黄</text>
+
+        <text x="370" y="142" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-ink)">滴定方向：酸在锥形瓶、碱从滴定管加入时</text>
+        <text x="370" y="166" text-anchor="middle" font-size="12" font-weight="700" fill="var(--svg-teal)">酚酞：无色 → 浅粉红（保持约 30 秒）</text>
+        <text x="370" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="var(--svg-amber)">甲基橙：黄 → 橙（酸过量）</text>
+      </svg>
+      <div class="svg-caption">图 1 · 两种常用指示剂在酸 / 碱中的颜色，滴定终点就是「颜色首次持久改变」</div>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>1.4 必背方程式与计量比</h4>
+    <div class="table-wrap">
+      <table class="formula-table">
+        <thead>
+          <tr><th>方程式（含状态符号）</th><th>计量比</th><th>推荐指示剂</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="key">HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)</td><td>1 : 1</td><td class="cond">酚酞或甲基橙</td></tr>
+          <tr><td class="key">H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l)</td><td>1 : 2</td><td class="cond">酚酞或甲基橙</td></tr>
+          <tr><td class="key">Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g)</td><td>1 : 2</td><td class="cond"><strong>甲基橙</strong></td></tr>
+          <tr><td class="key">CH₃COOH(aq) + NaOH(aq) → CH₃COONa(aq) + H₂O(l)</td><td>1 : 1</td><td class="cond"><strong>酚酞</strong></td></tr>
+          <tr><td class="key">HCl(aq) + NH₃(aq) → NH₄Cl(aq)</td><td>1 : 1</td><td class="cond"><strong>甲基橙</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="svg-figure">
+      <svg viewBox="0 0 740 230" width="740" height="230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="酸碱滴定曲线示意：pH 随加入碱体积变化，等当点处出现突跃，酚酞与甲基橙变色范围落在突跃内">
+        <rect x="0" y="0" width="740" height="230" rx="10" fill="none" />
+        <line x1="70" y1="190" x2="640" y2="190" stroke="var(--svg-muted)" stroke-width="1.4" />
+        <line x1="70" y1="190" x2="70" y2="34" stroke="var(--svg-muted)" stroke-width="1.4" />
+        <text x="355" y="212" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-ink)">加入碱的体积 / cm³</text>
+        <text x="52" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-ink)" transform="rotate(-90 52 112)">pH</text>
+        <line x1="70" y1="66" x2="640" y2="66" stroke="var(--svg-grid)" stroke-width="1" stroke-dasharray="4,4" />
+        <text x="644" y="70" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--svg-muted)">7</text>
+        <path d="M 70 178 L 250 170 Q 330 166 348 120 L 356 66 Q 372 48 440 44 L 640 38" fill="none" stroke="var(--svg-teal)" stroke-width="2.4" />
+        <line x1="352" y1="190" x2="352" y2="40" stroke="var(--svg-red)" stroke-width="1.2" stroke-dasharray="5,3" />
+        <text x="352" y="30" text-anchor="middle" font-size="11" font-weight="800" fill="var(--svg-red)">等当点</text>
+        <rect x="336" y="96" width="32" height="18" rx="4" fill="rgba(219,39,119,0.18)" stroke="var(--svg-red)" stroke-width="1" />
+        <text x="352" y="109" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--svg-red)">酚酞</text>
+        <rect x="336" y="128" width="32" height="18" rx="4" fill="rgba(234,179,8,0.22)" stroke="var(--svg-amber)" stroke-width="1" />
+        <text x="352" y="141" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--svg-amber)">甲基橙</text>
+        <text x="500" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="var(--svg-teal)">突跃区：pH 在很少体积内急剧变化</text>
+        <text x="500" y="170" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-muted)">→ 指示剂变色范围落在突跃内才有清晰终点</text>
+      </svg>
+      <div class="svg-caption">图 2 · 滴定曲线：等当点附近 pH 突跃，指示剂变色范围必须落在突跃内</div>
+    </div>
+
+    <div class="callout common-mistake">
+      <div class="callout-title">⚠️ 本节最常见 4 个错</div>
+      <ol style="margin-bottom: 0;">
+        <li>把<strong>标准溶液</strong>和<strong>未知溶液</strong>弄反：标准液浓度已知，装在<strong>滴定管</strong>；未知液装在<strong>锥形瓶</strong>。</li>
+        <li>写方程式漏掉<strong>状态符号</strong>（Paper 6 常给 1 分）。</li>
+        <li>碳酸钠 + 盐酸用酚酞：酚酞在生成 NaHCO₃ 时就变色，<strong>只中和了一半</strong>，必须用甲基橙。</li>
+        <li>说「终点就是等当点」——两者是<strong>近似</strong>关系，不是同一个点。</li>
+      </ol>
+    </div>
+  </div>
+</article>
+
+<article class="topic-section sec-theory" id="sec-apparatus">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3><span class="chip-paper">PAPER 6</span> 2. 仪器与试剂（Apparatus &amp; Reagents）</h3>
+      <div class="section-en-sub">Burette, Pipette, Conical Flask, Volumetric Flask, White Tile · Rinsing Rules &amp; Precision</div>
+      <div class="tier-row">
+        <span class="badge-ext">必考：仪器名称 + 用途 + 润洗规则</span>
+        <span class="badge-core">高频：读数精度 0.05 cm³</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="sec-apparatus">○ 标记掌握</button>
+  </div>
+
+  <div class="subtopic">
+    <h4>2.1 仪器清单与「洗 / 润洗」规则</h4>
+    <div class="table-wrap">
+      <table class="formula-table">
+        <thead>
+          <tr><th>仪器</th><th>用途</th><th>洗涤与润洗</th><th>关键提醒</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="key">滴定管 burette<br>（50 cm³）</td>
+            <td>准确量取并逐滴加入标准液</td>
+            <td>蒸馏水洗 → <strong>用待装的标准液润洗 2–3 次</strong></td>
+            <td class="cond">装液后<strong>排尽尖嘴气泡</strong>；读数到 0.05 cm³；不能用来配制溶液</td>
+          </tr>
+          <tr>
+            <td class="key">移液管 pipette<br>（25.0 cm³）</td>
+            <td>准确移取一定体积的未知液</td>
+            <td>蒸馏水洗 → <strong>用待吸的未知液润洗</strong></td>
+            <td class="cond">放液时<strong>竖直</strong>、让液体自然流尽，<strong>最后几滴不吹出</strong>；不可加热</td>
+          </tr>
+          <tr>
+            <td class="key">锥形瓶 conical flask<br>（250 cm³）</td>
+            <td>盛放未知液，滴定反应容器</td>
+            <td><strong>只用蒸馏水洗，绝不润洗</strong></td>
+            <td class="cond">若用未知液润洗会额外带入溶质，结果偏大</td>
+          </tr>
+          <tr>
+            <td class="key">容量瓶 volumetric flask<br>（250 cm³）</td>
+            <td>准确配制或稀释溶液</td>
+            <td>蒸馏水洗 → 用待装液润洗</td>
+            <td class="cond"><strong>不能当反应容器</strong>；加水到刻度线后摇匀</td>
+          </tr>
+          <tr>
+            <td class="key">铁架台 + 滴定管夹</td>
+            <td>竖直固定滴定管</td>
+            <td>—</td>
+            <td class="cond">滴定管必须<strong>竖直</strong>，读数才准</td>
+          </tr>
+          <tr>
+            <td class="key">白瓷板 white tile</td>
+            <td>垫在锥形瓶下，便于观察颜色</td>
+            <td>—</td>
+            <td class="cond">没有它颜色变化很难分辨</td>
+          </tr>
+          <tr>
+            <td class="key">漏斗 funnel</td>
+            <td>把标准液装入滴定管</td>
+            <td>—</td>
+            <td class="cond">装完<strong>必须取下</strong>，否则液体会滴回</td>
+          </tr>
+          <tr>
+            <td class="key">洗瓶（蒸馏水）</td>
+            <td>冲洗锥形瓶内壁</td>
+            <td>—</td>
+            <td class="cond">加蒸馏水<strong>不改变溶质摩尔数</strong>，不影响结果</td>
+          </tr>
+          <tr>
+            <td class="key">烧杯 / 玻璃棒 / 胶头滴管</td>
+            <td>转移液体、加指示剂</td>
+            <td>蒸馏水洗</td>
+            <td class="cond">指示剂只加 <strong>2–3 滴</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="vs-grid">
+      <div class="vs-card vs-wrong">
+        <div class="vs-head">❌ 润洗三大错</div>
+        ① 滴定管只用蒸馏水洗 → 标准液被稀释，消耗体积偏大；<br>
+        ② 移液管不润洗 → 未知液被稀释，测得浓度偏低；<br>
+        ③ <strong>锥形瓶用未知液润洗</strong> → 瓶内多出溶质，消耗体积偏大，测得浓度偏高。
+      </div>
+      <div class="vs-card vs-right">
+        <div class="vs-head">✅ 记忆口诀</div>
+        <strong>「装什么就润什么，装水的只洗水」</strong>：<br>
+        滴定管、移液管、容量瓶 → 用<strong>将要装的溶液</strong>润洗；<br>
+        锥形瓶、烧杯 → <strong>只用蒸馏水</strong>洗，因为它们只是「反应容器」，不参与量取体积。
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>2.2 标准滴定装置图（会画、会标注）</h4>
+
+    <div class="svg-figure">
+      <svg viewBox="0 0 740 300" width="740" height="300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="酸碱滴定标准装置图：铁架台固定的滴定管、锥形瓶与白瓷板">
+        <rect x="0" y="0" width="740" height="300" rx="10" fill="none" />
+        <text x="370" y="24" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-ink)">滴定装置（Paper 6 常要求 draw and label）</text>
+
+        <line x1="150" y1="50" x2="150" y2="270" stroke="var(--svg-muted)" stroke-width="3" />
+        <rect x="110" y="264" width="80" height="10" rx="3" fill="var(--svg-muted)" />
+        <text x="150" y="290" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--svg-ink)">铁架台 stand</text>
+        <rect x="150" y="92" width="90" height="8" rx="3" fill="var(--svg-muted)" />
+        <text x="236" y="90" text-anchor="start" font-size="10.5" font-weight="800" fill="var(--svg-ink)">滴定管夹 clamp</text>
+
+        <rect x="228" y="48" width="22" height="150" rx="4" fill="rgba(37,99,235,0.10)" stroke="var(--svg-blue)" stroke-width="1.8" />
+        <line x1="228" y1="70" x2="238" y2="70" stroke="var(--svg-blue)" stroke-width="1" />
+        <line x1="228" y1="90" x2="238" y2="90" stroke="var(--svg-blue)" stroke-width="1" />
+        <line x1="228" y1="110" x2="238" y2="110" stroke="var(--svg-blue)" stroke-width="1" />
+        <line x1="228" y1="130" x2="238" y2="130" stroke="var(--svg-blue)" stroke-width="1" />
+        <line x1="228" y1="150" x2="238" y2="150" stroke="var(--svg-blue)" stroke-width="1" />
+        <line x1="228" y1="170" x2="238" y2="170" stroke="var(--svg-blue)" stroke-width="1" />
+        <rect x="231" y="120" width="16" height="60" fill="rgba(13,148,136,0.28)" />
+        <rect x="224" y="198" width="30" height="8" rx="2" fill="var(--svg-ink)" />
+        <line x1="239" y1="206" x2="239" y2="228" stroke="var(--svg-ink)" stroke-width="2.2" />
+        <text x="262" y="70" text-anchor="start" font-size="11" font-weight="800" fill="var(--svg-blue)">滴定管 burette</text>
+        <text x="262" y="86" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--svg-muted)">标准溶液 standard solution</text>
+        <text x="262" y="206" text-anchor="start" font-size="10.5" font-weight="800" fill="var(--svg-ink)">活塞 stopcock</text>
+        <text x="262" y="222" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--svg-muted)">尖嘴不能有气泡</text>
+
+        <polygon points="206,244 272,244 258,214 220,214" fill="rgba(219,39,119,0.10)" stroke="var(--svg-red)" stroke-width="1.8" />
+        <rect x="205" y="246" width="68" height="8" rx="2" fill="rgba(148,163,184,0.35)" stroke="var(--svg-muted)" stroke-width="1.2" />
+        <text x="290" y="240" text-anchor="start" font-size="11" font-weight="800" fill="var(--svg-red)">锥形瓶 conical flask</text>
+        <text x="290" y="256" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--svg-muted)">未知液 + 2–3 滴指示剂</text>
+        <text x="290" y="272" text-anchor="start" font-size="10.5" font-weight="800" fill="var(--svg-ink)">白瓷板 white tile</text>
+
+        <rect x="470" y="60" width="240" height="190" rx="10" fill="none" stroke="var(--svg-grid)" stroke-width="1.5" />
+        <text x="590" y="84" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-ink)">标注要点</text>
+        <text x="486" y="110" text-anchor="start" font-size="11" font-weight="700" fill="var(--svg-teal)">① 滴定管竖直、夹在铁架台上</text>
+        <text x="486" y="134" text-anchor="start" font-size="11" font-weight="700" fill="var(--svg-teal)">② 尖嘴伸入瓶口，不接触液面</text>
+        <text x="486" y="158" text-anchor="start" font-size="11" font-weight="700" fill="var(--svg-teal)">③ 锥形瓶放在白瓷板上</text>
+        <text x="486" y="182" text-anchor="start" font-size="11" font-weight="700" fill="var(--svg-teal)">④ 指示剂只加 2–3 滴</text>
+        <text x="486" y="206" text-anchor="start" font-size="11" font-weight="700" fill="var(--svg-teal)">⑤ 滴定时不断摇匀锥形瓶</text>
+        <text x="486" y="230" text-anchor="start" font-size="11" font-weight="700" fill="var(--svg-red)">⑥ 画图要标名称，不写中文</text>
+      </svg>
+      <div class="svg-caption">图 3 · 标准滴定装置：滴定管（标准液）+ 锥形瓶（未知液 + 指示剂）+ 白瓷板</div>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>2.3 试剂与安全</h4>
+    <ul>
+      <li><strong>标准溶液</strong>：浓度准确已知，例如 <code>0.100 mol/dm³ HCl</code> 或 <code>0.100 mol/dm³ NaOH</code>。</li>
+      <li><strong>未知溶液</strong>：待测浓度的酸或碱，或由固体样品配成的 250 cm³ 溶液。</li>
+      <li><strong>指示剂</strong>：酚酞或甲基橙，<strong>只用 2–3 滴</strong>（加太多会消耗少量滴定剂，影响结果）。</li>
+      <li><strong>蒸馏水</strong>：用于洗涤仪器、冲洗瓶壁、稀释。</li>
+    </ul>
+
+    <div class="callout common-mistake">
+      <div class="callout-title">🦺 安全提示（Paper 6 常问 1–2 分）</div>
+      <ul style="margin-bottom: 0;">
+        <li>酸和碱都有<strong>腐蚀性</strong>：全程戴<strong>护目镜 (goggles)</strong>，必要时戴手套。</li>
+        <li>溅到皮肤或眼睛：<strong>立即用大量流动清水冲洗</strong>，并报告老师。</li>
+        <li>NaOH 溶液手感滑腻；HCl 有刺激性气味，<strong>不要直接凑近闻</strong>（用扇闻法）。</li>
+        <li>废液<strong>倒入指定的废液容器</strong>，不能直接倒下水道。</li>
+        <li>滴定管是玻璃器材，<strong>不能加热</strong>，也不能用力敲击。</li>
+      </ul>
+    </div>
+
+    <div class="formula-card">
+      <div class="formula-main">
+        精度：滴定管刻度最小 0.1 cm³ → 读数精确到 0.05 cm³（单次读数误差 ±0.05）｜ 体积 = 两次读数之差 → 误差 ±0.10 cm³
+      </div>
+      <p style="margin-bottom: 0;">
+        <strong>为什么 25.0 cm³ 移液管比量筒准：</strong>移液管刻度本身是<strong>校准到 0.06 cm³</strong> 以内，而量筒误差可达 0.5–1 cm³。Paper 6 若问「which apparatus is most suitable for measuring 25.0 cm³ accurately」，答案是 <strong>pipette</strong>，不是量筒或烧杯。
+      </p>
+    </div>
+  </div>
+</article>
+
+
+<!-- ==========================================================================
+     Paper 6 Titration · Part 2: 操作步骤 + 数据记录表
+     ========================================================================== -->
+
+<article class="topic-section sec-method" id="sec-steps">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3><span class="chip-paper">PAPER 6</span> 3. 操作步骤（Procedure）</h3>
+      <div class="section-en-sub">Rinsing · Filling the Burette · Removing Air Bubbles · Reading the Meniscus · Titration to End Point · Repeating</div>
+      <div class="tier-row">
+        <span class="badge-ext">必考：describe how to carry out the titration</span>
+        <span class="badge-core">高频：排气泡 · 读数 · 终点 · 重复滴定</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="sec-steps">○ 标记掌握</button>
+  </div>
+
+  <div class="subtopic">
+    <h4>3.1 标准八步流程（按顺序背下来）</h4>
+    <ol class="step-list">
+      <li><strong>洗仪器</strong>：滴定管、移液管、锥形瓶、烧杯先用<strong>蒸馏水</strong>洗净。</li>
+      <li><strong>润洗</strong>：滴定管用<strong>将要装的标准溶液</strong>润洗 2–3 次；移液管用<strong>将要吸取的未知溶液</strong>润洗；锥形瓶<strong>只用蒸馏水洗，不润洗</strong>。</li>
+      <li><strong>装液 + 排气泡</strong>：用漏斗把标准液装入滴定管，打开活塞让液体流出，<strong>排尽尖嘴处的气泡</strong>，然后把液面调到刻度附近（如 0.00），<strong>取下漏斗</strong>。</li>
+      <li><strong>读初始读数</strong>：视线与<strong>弯月面最低点</strong>水平，读到 <strong>0.05 cm³</strong>，记录在表格中。</li>
+      <li><strong>移取未知液</strong>：用 25.0 cm³ 移液管吸取未知液，<strong>竖直</strong>放入锥形瓶，让液体自然流尽，<strong>不吹出最后一滴</strong>。</li>
+      <li><strong>加指示剂</strong>：向锥形瓶中加 <strong>2–3 滴</strong>酚酞或甲基橙，把锥形瓶放在<strong>白瓷板</strong>上。</li>
+      <li><strong>滴定</strong>：先较快加入标准液并<strong>不断摇匀</strong>；接近终点时<strong>逐滴加入</strong>，必要时用洗瓶<strong>冲洗瓶壁</strong>；直到颜色<strong>首次持久改变</strong>（约保持 30 秒）。</li>
+      <li><strong>读最终读数 + 重复</strong>：记录最终读数；<strong>重复滴定 2–3 次</strong>（先做一次 rough 粗滴定），直到出现<strong>两次体积相差 ≤ 0.10 cm³</strong> 的 concordant 结果。</li>
+    </ol>
+
+    <div class="callout examiner-tip">
+      <div class="callout-title">💡 终点判断的三个细节</div>
+      <ul style="margin-bottom: 0;">
+        <li><strong>颜色要「持久」</strong>：摇匀后颜色能保持约 <strong>30 秒</strong>不褪色，才算终点；一摇就褪色说明还没到。</li>
+        <li><strong>接近终点必须逐滴</strong>：一滴往往就是 0.05 cm³，足够造成误差；可以先做 rough 滴定估出大致体积，再在接近时放慢。</li>
+        <li><strong>冲洗瓶壁不算错</strong>：用洗瓶把溅到瓶壁上的液体冲回溶液中，<strong>不改变溶质的物质的量</strong>，结果不变。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>3.2 读数方法：弯月面 + 视线水平</h4>
+
+    <div class="svg-figure">
+      <svg viewBox="0 0 740 250" width="740" height="250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="滴定管读数：视线与弯月面最低点水平，读数精确到0.05立方厘米">
+        <rect x="0" y="0" width="740" height="250" rx="10" fill="none" />
+        <text x="370" y="24" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-ink)">滴定管读数：视线与弯月面最低点水平</text>
+
+        <rect x="150" y="40" width="34" height="180" rx="5" fill="rgba(37,99,235,0.08)" stroke="var(--svg-blue)" stroke-width="1.8" />
+        <rect x="153" y="96" width="28" height="122" fill="rgba(13,148,136,0.30)" />
+        <path d="M 153 96 Q 167 108 181 96" fill="rgba(13,148,136,0.30)" stroke="var(--svg-teal)" stroke-width="1.6" />
+        <line x1="150" y1="60" x2="166" y2="60" stroke="var(--svg-blue)" stroke-width="1.2" />
+        <line x1="150" y1="80" x2="166" y2="80" stroke="var(--svg-blue)" stroke-width="1.2" />
+        <line x1="150" y1="100" x2="166" y2="100" stroke="var(--svg-blue)" stroke-width="1.2" />
+        <line x1="150" y1="120" x2="166" y2="120" stroke="var(--svg-blue)" stroke-width="1.2" />
+        <line x1="150" y1="140" x2="166" y2="140" stroke="var(--svg-blue)" stroke-width="1.2" />
+        <line x1="150" y1="160" x2="166" y2="160" stroke="var(--svg-blue)" stroke-width="1.2" />
+        <line x1="150" y1="180" x2="166" y2="180" stroke="var(--svg-blue)" stroke-width="1.2" />
+        <line x1="150" y1="200" x2="166" y2="200" stroke="var(--svg-blue)" stroke-width="1.2" />
+        <line x1="130" y1="104" x2="330" y2="104" stroke="var(--svg-red)" stroke-width="1.4" stroke-dasharray="5,3" />
+        <text x="118" y="108" text-anchor="end" font-size="11" font-weight="800" fill="var(--svg-red)">视线</text>
+        <circle cx="345" cy="104" r="9" fill="none" stroke="var(--svg-ink)" stroke-width="1.6" />
+        <circle cx="349" cy="104" r="3.2" fill="var(--svg-ink)" />
+        <text x="366" y="108" text-anchor="start" font-size="11" font-weight="800" fill="var(--svg-ink)">眼睛（与液面同高）</text>
+        <text x="200" y="92" text-anchor="start" font-size="11" font-weight="800" fill="var(--svg-teal)">弯月面最低点</text>
+        <text x="200" y="130" text-anchor="start" font-size="11" font-weight="800" fill="var(--svg-blue)">读数示例：22.35 cm³</text>
+        <text x="200" y="150" text-anchor="start" font-size="10.5" font-weight="700" fill="var(--svg-muted)">最小刻度 0.1 → 估读到 0.05</text>
+
+        <rect x="440" y="60" width="270" height="160" rx="10" fill="none" stroke="var(--svg-grid)" stroke-width="1.5" />
+        <text x="575" y="84" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-ink)">读数三铁律</text>
+        <text x="456" y="110" text-anchor="start" font-size="11" font-weight="700" fill="var(--svg-teal)">① 读<strong>凹液面最低点</strong>（深色溶液读上缘）</text>
+        <text x="456" y="134" text-anchor="start" font-size="11" font-weight="700" fill="var(--svg-teal)">② 视线<strong>水平</strong>，俯视读数偏小、仰视偏大</text>
+        <text x="456" y="158" text-anchor="start" font-size="11" font-weight="700" fill="var(--svg-teal)">③ 记录到 <strong>0.05 cm³</strong>，如 22.35</text>
+        <text x="456" y="182" text-anchor="start" font-size="11" font-weight="700" fill="var(--svg-red)">④ 等液面稳定（约 30 秒）再读</text>
+        <text x="456" y="206" text-anchor="start" font-size="11" font-weight="700" fill="var(--svg-muted)">⑤ 滴定管读数自上而下<strong>增大</strong></text>
+      </svg>
+      <div class="svg-caption">图 4 · 滴定管读数：视线水平、读凹液面最低点、精确到 0.05 cm³</div>
+    </div>
+
+    <div class="vs-grid">
+      <div class="vs-card vs-wrong">
+        <div class="vs-head">❌ 俯视 / 仰视的影响</div>
+        <strong>俯视（从上往下看）</strong>：读数偏<strong>小</strong>；<br>
+        <strong>仰视（从下往上看）</strong>：读数偏<strong>大</strong>。<br>
+        两次读数若一次俯视一次仰视，体积误差会叠加。
+      </div>
+      <div class="vs-card vs-right">
+        <div class="vs-head">✅ 正确做法</div>
+        眼睛与弯月面最低点<strong>同一水平线</strong>，滴定管<strong>竖直</strong>夹在铁架台上；读数时不要把滴定管拿在手里。写答案时把读数写成 <strong>22.35</strong> 而不是 22.3 或 22.350。
+      </div>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>3.3 英文答题模板（Paper 6 描述题直接背）</h4>
+
+    <div class="script-box">
+      <div class="script-title">📝 满分描述模板 · 测定未知 NaOH 浓度（标准液 0.100 mol/dm³ HCl）</div>
+      Rinse the burette with distilled water and then with the standard solution. Fill the burette with the standard solution and remove any air bubbles from the tip. Record the initial burette reading to the nearest 0.05 cm³.<br>
+      Use a 25.0 cm³ pipette to transfer the unknown NaOH solution into a conical flask (rinsed with distilled water only). Add 2–3 drops of phenolphthalein indicator and place the flask on a white tile.<br>
+      Add the standard solution from the burette, swirling the flask constantly, until the indicator changes colour permanently (colourless to pale pink). Record the final reading.<br>
+      Repeat the titration until two titres are concordant (differ by no more than 0.10 cm³). Calculate the average of the concordant titres only.
+    </div>
+
+    <div class="script-box">
+      <div class="script-title">📝 常见追问的标准答案</div>
+      <strong>Q: Why is the conical flask rinsed with distilled water only?</strong><br>
+      A: Rinsing it with the unknown solution would add extra solute, so more standard solution would be needed and the calculated concentration would be too high.<br><br>
+      <strong>Q: Why is the burette rinsed with the standard solution?</strong><br>
+      A: To remove any remaining distilled water that would dilute the standard solution.<br><br>
+      <strong>Q: Why add distilled water to wash down the flask?</strong><br>
+      A: It does not change the number of moles of the unknown solution, so it does not affect the result.<br><br>
+      <strong>Q: Why repeat the titration?</strong><br>
+      A: To check that the results are concordant and to reduce the effect of random errors by taking an average.
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>3.4 步骤题高频失分点</h4>
+    <div class="callout common-mistake">
+      <div class="callout-title">⚠️ 这 6 个词写错就丢分</div>
+      <ol style="margin-bottom: 0;">
+        <li>写成「rinse the conical flask with the solution」——必须是 <strong>distilled water only</strong>。</li>
+        <li>漏写 <strong>remove air bubbles</strong>——这是独立的 1 分。</li>
+        <li>只说「add indicator」不说 <strong>2–3 drops</strong>。</li>
+        <li>不说 <strong>swirl / shake the flask</strong>。</li>
+        <li>不说 <strong>white tile</strong>。</li>
+        <li>不说 <strong>repeat until concordant</strong>，或者把 rough 也算进平均。</li>
+      </ol>
+    </div>
+  </div>
+</article>
+
+<article class="topic-section sec-method" id="sec-data">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3><span class="chip-paper">PAPER 6</span> 4. 数据记录表模板（Results Table）</h3>
+      <div class="section-en-sub">Rough + Three Accurate Titrations · Readings to 0.05 cm³ · Concordant Average</div>
+      <div class="tier-row">
+        <span class="badge-ext">必考：填表 / 算体积 / 取平均</span>
+        <span class="badge-core">高频：concordant 判定 · rough 不参与平均</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="sec-data">○ 标记掌握</button>
+  </div>
+
+  <div class="subtopic">
+    <h4>4.1 空白模板（考试时照这个格式写）</h4>
+
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>读数 / cm³</th><th>rough</th><th>1</th><th>2</th><th>3</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="rowhead">最终读数 final reading</td><td class="blank">……</td><td class="blank">……</td><td class="blank">……</td><td class="blank">……</td></tr>
+          <tr><td class="rowhead">初始读数 initial reading</td><td class="blank">……</td><td class="blank">……</td><td class="blank">……</td><td class="blank">……</td></tr>
+          <tr class="highlight"><td class="rowhead">滴定体积 volume used</td><td class="blank">……</td><td class="blank">……</td><td class="blank">……</td><td class="blank">……</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="formula-card">
+      <div class="formula-main">
+        滴定体积 = 最终读数 − 初始读数　｜　平均体积 = concordant 两次（或三次）体积的平均　｜　rough 不参与平均
+      </div>
+      <p style="margin-bottom: 0;">
+        <strong>填表四条规则：</strong><br>
+        ① 所有读数写到 <strong>0.05 cm³</strong>（末尾是 0 或 5，如 22.35、22.40）；<br>
+        ② 表头必须写<strong>单位 cm³</strong>；<br>
+        ③ <strong>concordant</strong> 指两次体积相差 ≤ 0.10 cm³；<br>
+        ④ 计算平均值时<strong>只取 concordant 的那几次</strong>，rough 只是用来估体积。
+      </p>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>4.2 完整示例（含计算过程）</h4>
+
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>读数 / cm³</th><th>rough</th><th>1</th><th>2</th><th>3</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="rowhead">最终读数</td><td>22.90</td><td>22.35</td><td>22.40</td><td>22.75</td></tr>
+          <tr><td class="rowhead">初始读数</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr>
+          <tr class="highlight"><td class="rowhead">滴定体积</td><td>22.90</td><td>22.35</td><td>22.40</td><td>22.75</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="worked-example">
+      <div class="worked-title">例题 4A · 判定 concordant 并求平均体积</div>
+      <p style="margin-bottom: 0;">
+        ① 三次准确滴定：22.35、22.40、22.75 cm³。<br>
+        ② <span class="math">|22.40 − 22.35| = 0.05 ≤ 0.10</span> ⇒ 这两次 <strong>concordant ✓</strong>；<span class="math">|22.75 − 22.40| = 0.35 &gt; 0.10</span> ⇒ 第 3 次不算。<br>
+        ③ 平均体积 <span class="math">= (22.35 + 22.40) ÷ 2 = 22.375 ≈ <strong>22.38 cm³</strong></span>（保留 2 位小数）。<br>
+        ④ rough 的 22.90 <strong>不参与平均</strong>，只用来判断「大概加到 22 cm³ 附近就要放慢」。
+      </p>
+    </div>
+
+    <div class="lab-box" data-lab-type="p6_titre_table"></div>
+
+    <div class="callout examiner-tip">
+      <div class="callout-title">💡 考官提示：表格题的三个送分点</div>
+      <ul style="margin-bottom: 0;">
+        <li>表头<strong>带单位</strong>（cm³）——1 分。</li>
+        <li>体积一栏是<strong>相减</strong>得到的，不是把读数直接抄下来——1 分。</li>
+        <li>平均体积只取 concordant，且<strong>要写出算式</strong>（如 (22.35 + 22.40)/2）——1 分。</li>
+      </ul>
+    </div>
+  </div>
+</article>
+
+
+<!-- ==========================================================================
+     Paper 6 Titration · Part 3: 滴定计算步骤与常用公式
+     ========================================================================== -->
+
+<article class="topic-section sec-calc" id="sec-calc">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3><span class="chip-paper">PAPER 6</span> 5. 滴定计算步骤与常用公式（Calculation）</h3>
+      <div class="section-en-sub">n = cV · Mole Ratio · Dilution c₁V₁ = c₂V₂ · Mass Concentration · Percentage Purity · Mᵣ</div>
+      <div class="tier-row">
+        <span class="badge-ext">必考：浓度 / 质量浓度 / 纯度 / 稀释</span>
+        <span class="badge-core">铁律：cm³ ÷ 1000 → dm³</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="sec-calc">○ 标记掌握</button>
+  </div>
+
+  <div class="subtopic">
+    <h4>5.1 滴定计算五步（任何滴定题都套这五步）</h4>
+    <ol class="step-list">
+      <li><strong>算标准液物质的量</strong>：<code>n(标准液) = c × V(dm³) = c × V(cm³) ÷ 1000</code>。</li>
+      <li><strong>写方程式、找计量比</strong>：把<strong>配平的方程式</strong>写出来，读出系数比。</li>
+      <li><strong>折算未知物物质的量</strong>：<code>n(未知) = n(标准液) × (未知系数 ÷ 标准液系数)</code>。</li>
+      <li><strong>求未知液浓度</strong>：<code>c(未知) = n(未知) ÷ V(未知, dm³)</code>。</li>
+      <li><strong>按题意扩展</strong>：质量浓度 <code>c × Mᵣ</code>、容量瓶分取 ×10、纯度 %、Mᵣ 等。</li>
+    </ol>
+
+    <div class="formula-card">
+      <div class="formula-main">
+        ① n = c × V　（V 必须是 dm³）　② c = n ÷ V　③ n = m ÷ Mᵣ　④ c₁V₁ = c₂V₂（稀释）
+      </div>
+      <div class="formula-main" style="color: var(--svg-teal);">
+        ⑤ 质量浓度 (g/dm³) = c (mol/dm³) × Mᵣ　⑥ 百分比纯度 = (纯物质质量 ÷ 样品质量) × 100%
+      </div>
+      <div class="formula-main" style="color: var(--svg-purple);">
+        ⑦ 250 cm³ 容量瓶取 25.0 cm³ ⇒ 总物质的量 = 锥形瓶中的 n × 10　⑧ Mᵣ = m ÷ n
+      </div>
+      <p style="margin-bottom: 0;">
+        <strong>单位铁律：</strong><code>1 dm³ = 1000 cm³</code>。所有体积代入 <code>n = cV</code> 前<strong>必须除以 1000</strong>；<br>
+        <strong>精度铁律：</strong>浓度、物质的量一般保留 <strong>3 位有效数字</strong>（如 0.0900 mol/dm³），与题目给出的 0.100 mol/dm³ 精度一致。
+      </p>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>5.2 例题 1 · 1 : 1 求未知浓度（最基础）</h4>
+    <div class="worked-example">
+      <div class="worked-title">例题 5A · 用 0.100 mol/dm³ HCl 测 NaOH 浓度</div>
+      <p style="margin-bottom: 0;">
+        25.0 cm³ 未知 NaOH 溶液，用 0.100 mol/dm³ HCl 滴定，平均滴定体积 22.50 cm³。求 NaOH 浓度。<br>
+        <strong>Step 1</strong> <span class="math">n(HCl) = 0.100 × (22.50 ÷ 1000) = 0.100 × 0.02250 = 0.00225 mol</span>。<br>
+        <strong>Step 2</strong> <span class="math">HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)</span>　计量比 <strong>1 : 1</strong>。<br>
+        <strong>Step 3</strong> <span class="math">n(NaOH) = 0.00225 mol</span>。<br>
+        <strong>Step 4</strong> <span class="math">c(NaOH) = 0.00225 ÷ (25.0 ÷ 1000) = 0.00225 ÷ 0.0250 = <strong>0.0900 mol/dm³</strong></span>。<br>
+        <strong>Step 5</strong> 若问质量浓度：<span class="math">0.0900 × 40 = 3.60 g/dm³</span>。
+      </p>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>5.3 例题 2 · 250 cm³ 分取 + 百分比纯度（Paper 6 压轴型）</h4>
+    <div class="worked-example">
+      <div class="worked-title">例题 5B · 不纯碳酸钠的纯度</div>
+      <p style="margin-bottom: 0;">
+        1.50 g 不纯的 Na₂CO₃ 溶于水，配成 250 cm³ 溶液。取 25.0 cm³，用 0.100 mol/dm³ HCl 滴定，平均体积 22.50 cm³。求 Na₂CO₃ 的百分比纯度。<br>
+        <strong>Step 1</strong> <span class="math">n(HCl) = 0.100 × 0.02250 = 0.00225 mol</span>。<br>
+        <strong>Step 2</strong> <span class="math">Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g)</span>　计量比 <strong>1 : 2</strong>（HCl 是 Na₂CO₃ 的 2 倍）。<br>
+        <strong>Step 3</strong> <span class="math">n(Na₂CO₃, 25.0 cm³ 中) = 0.00225 ÷ 2 = 0.001125 mol</span>。<br>
+        <strong>Step 4</strong> 250 cm³ 总量 = <span class="math">0.001125 × 10 = 0.01125 mol</span>。<br>
+        <strong>Step 5</strong> 纯 Na₂CO₃ 质量 = <span class="math">0.01125 × 106 = 1.1925 g</span>。<br>
+        <strong>纯度</strong> = <span class="math">(1.1925 ÷ 1.50) × 100% = <strong>79.5%</strong></span>。
+      </p>
+    </div>
+
+    <div class="callout examiner-tip">
+      <div class="callout-title">💡 分取题的两个易错</div>
+      <ul style="margin-bottom: 0;">
+        <li><strong>「取 25.0 cm³」</strong>意味着锥形瓶里的量只是总量的 <strong>1/10</strong>，算总质量时必须 <strong>×10</strong>。</li>
+        <li>纯度 = <strong>纯物质质量 ÷ 称取的样品质量</strong>，不是 ÷ 溶液质量，也不是 ÷ 250 cm³。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>5.4 例题 3 · 稀释与 c₁V₁ = c₂V₂</h4>
+    <div class="worked-example">
+      <div class="worked-title">例题 5C · 浓酸稀释后反推原浓度</div>
+      <p style="margin-bottom: 0;">
+        25.0 cm³ 浓 HCl 用蒸馏水稀释到 250 cm³。取 25.0 cm³ 稀释液，用 0.100 mol/dm³ NaOH 滴定，平均体积 20.00 cm³。求原浓 HCl 的浓度。<br>
+        <strong>Step 1</strong> <span class="math">n(NaOH) = 0.100 × 0.02000 = 0.00200 mol</span>。<br>
+        <strong>Step 2</strong> <span class="math">HCl + NaOH → NaCl + H₂O</span>　1 : 1 ⇒ <span class="math">n(HCl, 25.0 cm³ 稀释液) = 0.00200 mol</span>。<br>
+        <strong>Step 3</strong> 稀释液浓度 <span class="math">c₂ = 0.00200 ÷ 0.0250 = 0.0800 mol/dm³</span>。<br>
+        <strong>Step 4</strong> 稀释 10 倍 ⇒ 原浓度 <span class="math">c₁ = 0.0800 × 10 = <strong>0.800 mol/dm³</strong></span>（或直接用 <span class="math">c₁V₁ = c₂V₂</span>：<span class="math">c₁ × 25.0 = 0.0800 × 250</span>）。
+      </p>
+    </div>
+
+    <div class="worked-example">
+      <div class="worked-title">例题 5D · 由滴定求未知酸的 Mᵣ</div>
+      <p style="margin-bottom: 0;">
+        2.00 g 一元酸 HA 配成 250 cm³ 溶液。取 25.0 cm³，用 0.100 mol/dm³ NaOH 滴定，平均体积 20.00 cm³。求 HA 的 <span class="math">M<sub>r</sub></span>。<br>
+        <span class="math">n(NaOH) = 0.100 × 0.02000 = 0.00200 mol</span>；<span class="math">HA + NaOH → NaA + H₂O</span>（1 : 1）⇒ 25.0 cm³ 中 <span class="math">n(HA) = 0.00200 mol</span>。<br>
+        250 cm³ 中 <span class="math">n(HA) = 0.00200 × 10 = 0.0200 mol</span>。<br>
+        <span class="math">M<sub>r</sub> = m ÷ n = 2.00 ÷ 0.0200 = <strong>100</strong></span>。
+      </p>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>5.5 交互验算：把题目数据填进去一步步看</h4>
+    <div class="lab-box" data-lab-type="p6_calc"></div>
+
+    <div class="callout common-mistake">
+      <div class="callout-title">⚠️ 计算题 5 大失分点</div>
+      <ol style="margin-bottom: 0;">
+        <li><strong>忘记 ÷ 1000</strong>：直接用 22.50 代入 <code>n = cV</code>，浓度大 1000 倍。</li>
+        <li><strong>计量比用反</strong>：H₂SO₄ + 2NaOH 中是 <code>n(NaOH) = 2 × n(H₂SO₄)</code>，不是除以 2。</li>
+        <li><strong>漏掉 ×10</strong>：容量瓶分取后忘了还原总量。</li>
+        <li><strong>纯度算错分母</strong>：应是称取的固体质量。</li>
+        <li><strong>有效数字</strong>：写 0.09 而不是 0.0900，丢精度分。</li>
+      </ol>
+    </div>
+  </div>
+</article>
+
+
+<!-- ==========================================================================
+     Paper 6 Titration · Part 4: 误差来源与改进 + 易错点与考点总结
+     ========================================================================== -->
+
+<article class="topic-section sec-err" id="sec-errors">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3><span class="chip-paper">PAPER 6</span> 6. 误差来源与改进方法（Errors &amp; Improvements）</h3>
+      <div class="section-en-sub">Sources of Error · Effect on the Calculated Concentration · Specific Improvements</div>
+      <div class="tier-row">
+        <span class="badge-ext">必考：identify a source of error + suggest an improvement</span>
+        <span class="badge-core">关键：写「human error」不给分</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="sec-errors">○ 标记掌握</button>
+  </div>
+
+  <div class="subtopic">
+    <h4>6.1 误差清单：错在哪 → 结果偏哪边 → 怎么改</h4>
+    <div class="table-wrap">
+      <table class="formula-table">
+        <thead>
+          <tr><th>误差来源</th><th>对结果的影响</th><th>改进方法</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="key">滴定管未用标准液润洗<br>（残留蒸馏水）</td>
+            <td>标准液被稀释，需要更多体积 → 算出的 <span class="math">n</span> 偏大 → <strong>未知浓度偏高</strong></td>
+            <td class="cond">装液前用<strong>标准液润洗 2–3 次</strong></td>
+          </tr>
+          <tr>
+            <td class="key">移液管未用未知液润洗</td>
+            <td>未知液被稀释，锥形瓶中实际 <span class="math">n</span> 变少 → 消耗体积偏小 → <strong>浓度偏低</strong></td>
+            <td class="cond">用<strong>未知液润洗移液管</strong></td>
+          </tr>
+          <tr>
+            <td class="key">锥形瓶用未知液润洗</td>
+            <td>瓶壁残留未知液，额外多出溶质 → 消耗体积偏大 → <strong>浓度偏高</strong></td>
+            <td class="cond">锥形瓶<strong>只用蒸馏水洗</strong></td>
+          </tr>
+          <tr>
+            <td class="key">滴定管尖嘴有气泡未排</td>
+            <td>气泡被排出时占掉读数差 → 记录体积大于实际加入量 → <strong>浓度偏高</strong></td>
+            <td class="cond">装液后<strong>打开活塞排尽气泡</strong>再调液面</td>
+          </tr>
+          <tr>
+            <td class="key">终点过冲（加过头）</td>
+            <td>体积偏大 → <strong>浓度偏高</strong></td>
+            <td class="cond">接近终点<strong>逐滴加入</strong>并不断摇匀；先做 rough 估体积</td>
+          </tr>
+          <tr>
+            <td class="key">读数视差（俯视 / 仰视）</td>
+            <td>俯视读数偏小、仰视偏大；两次读数误差叠加</td>
+            <td class="cond">视线与<strong>弯月面最低点水平</strong>，滴定管竖直夹好</td>
+          </tr>
+          <tr>
+            <td class="key">未等液面稳定就读数</td>
+            <td>液面仍在下降，读数偏大 → <strong>浓度偏高</strong></td>
+            <td class="cond">关活塞后<strong>等约 30 秒</strong>再读数</td>
+          </tr>
+          <tr>
+            <td class="key">滴定管漏液 / 活塞松动</td>
+            <td>液体从活塞渗出，体积偏大 → <strong>浓度偏高</strong></td>
+            <td class="cond">检查活塞、<strong>涂少量凡士林</strong>，滴定前先试漏</td>
+          </tr>
+          <tr>
+            <td class="key">移液管吹出最后一滴</td>
+            <td>实际移取体积大于 25.0 cm³ → 消耗体积偏大 → <strong>浓度偏高</strong></td>
+            <td class="cond">让液体<strong>自然流尽，不吹</strong></td>
+          </tr>
+          <tr>
+            <td class="key">指示剂加得太多</td>
+            <td>指示剂本身消耗少量滴定剂 → 体积略偏大 → <strong>略偏高</strong></td>
+            <td class="cond">只加 <strong>2–3 滴</strong></td>
+          </tr>
+          <tr>
+            <td class="key">指示剂选错（如 Na₂CO₃ 用酚酞）</td>
+            <td>终点提前，只中和一半 → 体积偏小 → <strong>结果偏低</strong></td>
+            <td class="cond">碳酸盐用<strong>甲基橙</strong>；弱酸 + 强碱用酚酞</td>
+          </tr>
+          <tr>
+            <td class="key">溶液未摇匀 / 温度变化</td>
+            <td>浓度不均匀，结果忽大忽小（随机误差）</td>
+            <td class="cond">容量瓶<strong>摇匀</strong>；在<strong>室温</strong>下滴定</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="svg-figure">
+      <svg viewBox="0 0 740 230" width="740" height="230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="三种常见操作误差示意图：尖嘴气泡、俯视读数、锥形瓶错误润洗">
+        <rect x="0" y="0" width="740" height="230" rx="10" fill="none" />
+        <text x="370" y="24" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-ink)">三个最常考的误差场景</text>
+
+        <rect x="20" y="40" width="220" height="170" rx="9" fill="none" stroke="var(--svg-grid)" stroke-width="1.5" />
+        <text x="130" y="60" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-ink)">① 尖嘴气泡</text>
+        <rect x="118" y="72" width="24" height="70" rx="4" fill="rgba(37,99,235,0.10)" stroke="var(--svg-blue)" stroke-width="1.6" />
+        <line x1="130" y1="142" x2="130" y2="170" stroke="var(--svg-blue)" stroke-width="2" />
+        <circle cx="130" cy="158" r="5" fill="none" stroke="var(--svg-red)" stroke-width="1.6" />
+        <text x="150" y="160" text-anchor="start" font-size="10.5" font-weight="800" fill="var(--svg-red)">气泡</text>
+        <text x="130" y="190" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-muted)">读数差 &gt; 实际加入量</text>
+        <text x="130" y="204" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--svg-red)">→ 浓度偏高</text>
+
+        <rect x="260" y="40" width="220" height="170" rx="9" fill="none" stroke="var(--svg-grid)" stroke-width="1.5" />
+        <text x="370" y="60" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-ink)">② 俯视读数</text>
+        <rect x="352" y="72" width="26" height="96" rx="4" fill="rgba(37,99,235,0.10)" stroke="var(--svg-blue)" stroke-width="1.6" />
+        <path d="M 354 104 Q 365 114 376 104" fill="rgba(13,148,136,0.30)" stroke="var(--svg-teal)" stroke-width="1.4" />
+        <line x1="320" y1="78" x2="352" y2="108" stroke="var(--svg-red)" stroke-width="1.4" stroke-dasharray="4,3" />
+        <circle cx="314" cy="74" r="7" fill="none" stroke="var(--svg-ink)" stroke-width="1.5" />
+        <text x="300" y="76" text-anchor="end" font-size="10.5" font-weight="800" fill="var(--svg-red)">眼睛太高</text>
+        <line x1="340" y1="110" x2="390" y2="110" stroke="var(--svg-teal)" stroke-width="1.2" stroke-dasharray="4,3" />
+        <text x="370" y="190" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-muted)">视线不水平</text>
+        <text x="370" y="204" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--svg-red)">→ 读数偏小</text>
+
+        <rect x="500" y="40" width="220" height="170" rx="9" fill="none" stroke="var(--svg-grid)" stroke-width="1.5" />
+        <text x="610" y="60" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-ink)">③ 锥形瓶被润洗</text>
+        <polygon points="572,170 648,170 632,112 588,112" fill="rgba(219,39,119,0.10)" stroke="var(--svg-red)" stroke-width="1.8" />
+        <line x1="592" y1="118" x2="628" y2="118" stroke="var(--svg-red)" stroke-width="2" stroke-dasharray="3,3" />
+        <text x="610" y="108" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--svg-red)">瓶壁残留未知液</text>
+        <text x="610" y="190" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--svg-muted)">多出溶质</text>
+        <text x="610" y="204" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--svg-red)">→ 浓度偏高</text>
+      </svg>
+      <div class="svg-caption">图 5 · 三个高频误差：尖嘴气泡、俯视读数、锥形瓶错误润洗</div>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>6.2 系统误差 vs 随机误差（Paper 6 概念题）</h4>
+    <div class="vs-grid">
+      <div class="vs-card vs-wrong">
+        <div class="vs-head">系统误差 systematic error</div>
+        每次都朝<strong>同一方向</strong>偏（偏高或偏低），重复实验<strong>无法消除</strong>。<br>
+        例：未润洗、气泡未排、指示剂选错、锥形瓶润洗、滴定管漏液。<br>
+        <strong>对策：改操作</strong>（润洗、排气泡、换指示剂）。
+      </div>
+      <div class="vs-card vs-right">
+        <div class="vs-head">随机误差 random error</div>
+        每次方向不定，<strong>重复并取平均</strong>可以减小。<br>
+        例：终点颜色判断的细微差别、读数估计的差异。<br>
+        <strong>对策：重复滴定至 concordant 再取平均</strong>。
+      </div>
+    </div>
+
+    <div class="callout examiner-tip">
+      <div class="callout-title">💡 考官提示：这样写才给分</div>
+      <ul style="margin-bottom: 0;">
+        <li>❌ 「human error」「not careful」「mistake」——<strong>一律不给分</strong>。</li>
+        <li>✅ 必须<strong>指明具体哪一步</strong>：例如「<strong>the burette was not rinsed with the standard solution, so the standard solution was diluted</strong>」。</li>
+        <li>✅ 改进也要<strong>具体</strong>：「rinse the burette with the standard solution before use」，而不是「be more careful」。</li>
+        <li>✅ 若问「how to improve accuracy」，最稳的答案组合是：<strong>重复滴定至 concordant + 取平均</strong>，再加一条具体操作修正。</li>
+      </ul>
+    </div>
+  </div>
+</article>
+
+<article class="topic-section sec-err" id="sec-exam">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3><span class="chip-paper">PAPER 6</span> 7. 易错点与考点总结（Exam Focus）</h3>
+      <div class="section-en-sub">Paper 6 Format (2026–2028: 40 marks, 1 hour, 20 %) · Question Types · Mark-Scheme Language</div>
+      <div class="tier-row">
+        <span class="badge-ext">必考：读图 · 填表 · 描述 · 计算 · 误差改进</span>
+        <span class="badge-core">答题语言必须具体</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="sec-exam">○ 标记掌握</button>
+  </div>
+
+  <div class="subtopic">
+    <h4>7.1 Paper 6 试卷结构（2026–2028 考纲）</h4>
+    <div class="formula-card">
+      <div class="formula-main">
+        Paper 6 · Alternative to Practical　｜　40 分　｜　1 小时　｜　占总分 20%　｜　全部题目必答
+      </div>
+      <p style="margin-bottom: 0;">
+        考查目标 <strong>AO3：实验技能与探究</strong>。虽然不实际操作，但题目会通过<strong>装置图、读数图、数据表、观察记录</strong>来考同一套实验能力。<br>
+        官方列出的实验情境包含：<strong>滴定（titrations）</strong>、气体与液体体积测量、反应速率、盐的制备、过滤与结晶、蒸馏、色谱、电解、离子与气体检验、加热/冷却曲线、溶解度、熔沸点、置换反应、生锈与腐蚀等。<br>
+        <span style="color: var(--text-muted);">（具体分值与时长请以你报考年份的官方 syllabus 为准。）</span>
+      </p>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>7.2 滴定相关六大题型与答题要点</h4>
+    <div class="table-wrap">
+      <table class="formula-table">
+        <thead>
+          <tr><th>题型</th><th>典型问法</th><th>答题要点</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="key">① 读数 / 填表</td>
+            <td class="cond">read the burette; complete the table; calculate the average titre</td>
+            <td class="cond">读凹液面最低点、精确到 0.05；体积 = 终 − 初；平均只取 concordant；表头带单位</td>
+          </tr>
+          <tr>
+            <td class="key">② 描述实验</td>
+            <td class="cond">describe how to carry out the titration</td>
+            <td class="cond">按「润洗 → 装液排气泡 → 读初读数 → 移取 → 加指示剂 → 滴定摇匀 → 读终读数 → 重复至 concordant」顺序写</td>
+          </tr>
+          <tr>
+            <td class="key">③ 画图标注</td>
+            <td class="cond">draw and label the apparatus</td>
+            <td class="cond">滴定管竖直夹在铁架台、锥形瓶在白瓷板上、标英文名称、画活塞与尖嘴</td>
+          </tr>
+          <tr>
+            <td class="key">④ 计算</td>
+            <td class="cond">calculate the concentration / mass / percentage purity</td>
+            <td class="cond">写出方程式与计量比；体积 ÷ 1000；分取 ×10；纯度 = 纯物质 ÷ 样品 × 100%</td>
+          </tr>
+          <tr>
+            <td class="key">⑤ 误差与改进</td>
+            <td class="cond">identify a source of error; suggest an improvement</td>
+            <td class="cond">写具体步骤 + 对结果的影响方向 + 具体改进；不写 human error</td>
+          </tr>
+          <tr>
+            <td class="key">⑥ 观察与推断</td>
+            <td class="cond">state the colour change; explain the observation</td>
+            <td class="cond">写清「由什么颜色变到什么颜色」；涉及 CO₂ 时写「effervescence / gas turns limewater milky」</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>7.3 考前 10 条易错清单（逐条自查）</h4>
+    <div class="callout common-mistake">
+      <div class="callout-title">⚠️ 上考场前把这 10 条默一遍</div>
+      <ol style="margin-bottom: 0;">
+        <li>锥形瓶<strong>只能用蒸馏水洗</strong>，绝不能润洗。</li>
+        <li>滴定管、移液管必须用<strong>将要装的溶液</strong>润洗。</li>
+        <li>装液后<strong>排尽尖嘴气泡</strong>，取下漏斗。</li>
+        <li>读数精确到 <strong>0.05 cm³</strong>，视线水平。</li>
+        <li>指示剂 <strong>2–3 滴</strong>，放在<strong>白瓷板</strong>上观察。</li>
+        <li>接近终点<strong>逐滴</strong>加入并摇匀。</li>
+        <li>重复至 <strong>concordant（差 ≤ 0.10 cm³）</strong>，平均<strong>不含 rough</strong>。</li>
+        <li>计算时体积 <strong>÷ 1000</strong> 换成 dm³，计量比别用反。</li>
+        <li>容量瓶分取要 <strong>×10</strong>，纯度分母是<strong>称取的样品质量</strong>。</li>
+        <li>误差题<strong>不许写 human error</strong>，要写具体操作。</li>
+      </ol>
+    </div>
+
+    <div class="script-box">
+      <div class="script-title">⏱️ 时间分配建议（40 分 / 1 小时）</div>
+      滴定题通常是 Paper 6 的<strong>大题之一（8–12 分）</strong>。建议：读图与填表 3 分钟、描述步骤 5 分钟、计算 5 分钟、误差改进 3 分钟。<br>
+      <strong>技巧：</strong>描述题按「顺序 + 动词」写（rinse / fill / remove / record / pipette / add / swirl / repeat），每写对一个动作就是 1 分；计算题即使最后答案错，<strong>写出方程式和 n = cV 也拿方法分</strong>。
+    </div>
+  </div>
+</article>
+
+
+<!-- ==========================================================================
+     Paper 6 Titration · Part 5: 练习题（MCQ + 结构化大题）+ 答案区
+     ========================================================================== -->
+
+<article class="topic-section sec-practice" id="sec-practice">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3><span class="chip-paper">PAPER 6</span> 8. 练习题（10 MCQ + 6 道结构化大题）</h3>
+      <div class="section-en-sub">MCQ Checkpoint &amp; Structured Questions with Full Mark Schemes</div>
+      <div class="tier-row">
+        <span class="badge-ext">先自己做，再展开解析</span>
+        <span class="badge-core">大题共 33 分</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="sec-practice">○ 标记掌握</button>
+  </div>
+
+  <div class="practice-block" style="margin-top: 0; padding-top: 0; border-top: none;">
+    <div class="practice-heading">⚡ 第一部分：10 道高频 MCQ（点选即判分）</div>
+
+    <div class="exam-q" data-mcq-answer="C">
+      <div class="exam-q-head"><span class="q-tag">MCQ 1 · 仪器选择</span><span class="q-marks">[1]</span></div>
+      <div class="q-stem-en">Which apparatus measures 25.0 cm³ of a solution most accurately?</div>
+      <div class="q-stem-cn">下列哪种仪器能最准确地量取 25.0 cm³ 溶液？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong></span><span>burette</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong></span><span>measuring cylinder</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong></span><span>pipette</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong></span><span>beaker</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！25.0 cm³ 移液管是校准过的固定体积仪器，误差约 ±0.06 cm³。" data-err="❌ 固定体积最准的是 pipette；burette 用于可变体积滴定，量筒和烧杯误差太大。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="B">
+      <div class="exam-q-head"><span class="q-tag">MCQ 2 · 润洗目的</span><span class="q-marks">[1]</span></div>
+      <div class="q-stem-en">Why is the burette rinsed with the standard solution before it is filled?</div>
+      <div class="q-stem-cn">滴定管装液前为什么要用标准溶液润洗？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong></span><span>to clean the burette</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong></span><span>to remove residual water that would dilute the standard solution</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong></span><span>to warm the burette</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong></span><span>to check for leaks</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！残留的蒸馏水会把标准液稀释，使滴定体积偏大。" data-err="❌ 润洗的目的是除去残留蒸馏水，避免标准液被稀释。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="A">
+      <div class="exam-q-head"><span class="q-tag">MCQ 3 · 锥形瓶</span><span class="q-marks">[1]</span></div>
+      <div class="q-stem-en">Why must the conical flask NOT be rinsed with the unknown solution?</div>
+      <div class="q-stem-cn">为什么锥形瓶不能用未知溶液润洗？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong></span><span>It would add extra solute to the flask</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong></span><span>It would dilute the unknown solution</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong></span><span>It would cool the flask</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong></span><span>It would remove the indicator</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！瓶壁残留的未知液会额外带入溶质，消耗更多标准液，测得浓度偏高。" data-err="❌ 润洗会多带入溶质（不是稀释），所以只能用蒸馏水洗。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="A">
+      <div class="exam-q-head"><span class="q-tag">MCQ 4 · concordant 平均</span><span class="q-marks">[2]</span></div>
+      <div class="q-stem-en">A student records titres of 22.35, 22.40 and 22.75 cm³ (rough titre 22.90 cm³). What value should be used in the calculation?</div>
+      <div class="q-stem-cn">三次准确滴定为 22.35、22.40、22.75 cm³（rough 为 22.90 cm³），计算时应取哪个值？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong></span><span>22.38 cm³</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong></span><span>22.50 cm³</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong></span><span>22.63 cm³</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong></span><span>22.35 cm³</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！22.35 与 22.40 相差 0.05 ≤ 0.10，是 concordant；平均 = 22.375 ≈ 22.38 cm³，rough 不计入。" data-err="❌ 只取 concordant 的 22.35 与 22.40 平均得 22.38；22.75 差太大，rough 也不参与平均。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="B">
+      <div class="exam-q-head"><span class="q-tag">MCQ 5 · 浓度计算</span><span class="q-marks">[2]</span></div>
+      <div class="q-stem-en">25.0 cm³ of NaOH solution is titrated with 0.100 mol/dm³ HCl. The average titre is 20.00 cm³. What is the concentration of the NaOH?</div>
+      <div class="q-stem-cn">25.0 cm³ NaOH 用 0.100 mol/dm³ HCl 滴定，平均体积 20.00 cm³，求 NaOH 浓度。</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong></span><span>0.00200 mol/dm³</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong></span><span>0.0800 mol/dm³</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong></span><span>0.100 mol/dm³</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong></span><span>0.125 mol/dm³</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！n(HCl) = 0.100 × 0.02000 = 0.00200 mol；1 : 1 ⇒ c(NaOH) = 0.00200 ÷ 0.0250 = 0.0800 mol/dm³。" data-err="❌ 0.00200 是摩尔数不是浓度；除以 0.0250 dm³ 才得到 0.0800 mol/dm³。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="D">
+      <div class="exam-q-head"><span class="q-tag">MCQ 6 · 指示剂</span><span class="q-marks">[1]</span></div>
+      <div class="q-stem-en">Which indicator is most suitable for titrating sodium carbonate solution with dilute hydrochloric acid?</div>
+      <div class="q-stem-cn">用稀盐酸滴定碳酸钠溶液，最合适的指示剂是？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong></span><span>phenolphthalein</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong></span><span>blue litmus</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong></span><span>universal indicator</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong></span><span>methyl orange</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！Na₂CO₃ + 2HCl 完全中和需用甲基橙；酚酞在生成 NaHCO₃ 时就变色，只中和一半。" data-err="❌ 碳酸盐必须用 methyl orange；酚酞会提前变色，石蕊和万能指示剂变色不明显。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="C">
+      <div class="exam-q-head"><span class="q-tag">MCQ 7 · 计量比</span><span class="q-marks">[2]</span></div>
+      <div class="q-stem-en">25.0 cm³ of 0.100 mol/dm³ Na₂CO₃ reacts with HCl: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. What volume of 0.100 mol/dm³ HCl is needed?</div>
+      <div class="q-stem-cn">25.0 cm³ 0.100 mol/dm³ Na₂CO₃ 与盐酸反应（1 : 2），需要 0.100 mol/dm³ HCl 多少体积？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong></span><span>12.5 cm³</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong></span><span>25.0 cm³</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong></span><span>50.0 cm³</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong></span><span>100 cm³</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！n(Na₂CO₃) = 0.0025 mol ⇒ n(HCl) = 0.0050 mol ⇒ V = 0.0050 ÷ 0.100 = 0.0500 dm³ = 50.0 cm³。" data-err="❌ 计量比是 1 : 2，所以盐酸摩尔数是碳酸钠的 2 倍，体积也是 2 倍：50.0 cm³。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="B">
+      <div class="exam-q-head"><span class="q-tag">MCQ 8 · 气泡误差</span><span class="q-marks">[2]</span></div>
+      <div class="q-stem-en">An air bubble is left in the burette tip at the start and is expelled during the titration. How does this affect the recorded volume?</div>
+      <div class="q-stem-cn">滴定管尖嘴起始时有气泡，滴定过程中被排出，对记录体积有何影响？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong></span><span>The recorded volume is smaller than the volume actually added</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong></span><span>The recorded volume is larger than the volume actually added</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong></span><span>There is no effect</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong></span><span>The volume becomes negative</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！排出气泡占掉了读数差，所以记录体积 > 实际加入体积，计算出的未知浓度偏高。" data-err="❌ 气泡被排出时液体填满尖嘴，读数差比实际加入的体积大。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="D">
+      <div class="exam-q-head"><span class="q-tag">MCQ 9 · 冲洗瓶壁</span><span class="q-marks">[1]</span></div>
+      <div class="q-stem-en">Why is distilled water used to wash down the inside of the conical flask during a titration?</div>
+      <div class="q-stem-cn">滴定中为什么用蒸馏水冲洗锥形瓶内壁？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong></span><span>to dilute the solution so the reaction is slower</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong></span><span>to increase the number of moles</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong></span><span>to cool the flask</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong></span><span>it does not change the number of moles, so it does not affect the result</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！加水只改变体积，不改变溶质的物质的量，结果不受影响。" data-err="❌ 加蒸馏水不改变溶质摩尔数，因此不影响滴定结果。"></div>
+    </div>
+
+    <div class="exam-q" data-mcq-answer="B">
+      <div class="exam-q-head"><span class="q-tag">MCQ 10 · 读数精度</span><span class="q-marks">[1]</span></div>
+      <div class="q-stem-en">Which of the following is a burette reading recorded to the correct precision?</div>
+      <div class="q-stem-cn">下列哪个滴定管读数的记录精度是正确的？</div>
+      <div class="mcq-options">
+        <button type="button" class="mcq-opt" data-opt="A"><span><strong>A.</strong></span><span>22.3 cm³</span></button>
+        <button type="button" class="mcq-opt" data-opt="B"><span><strong>B.</strong></span><span>22.35 cm³</span></button>
+        <button type="button" class="mcq-opt" data-opt="C"><span><strong>C.</strong></span><span>22.350 cm³</span></button>
+        <button type="button" class="mcq-opt" data-opt="D"><span><strong>D.</strong></span><span>22 cm³</span></button>
+      </div>
+      <div class="mcq-feedback" data-ok="✅ 正确！滴定管最小刻度 0.1 cm³，读数估读到 0.05，所以记录为 22.35。" data-err="❌ 必须写到 0.05 cm³：22.3 精度不够，22.350 多写一位。"></div>
+    </div>
+  </div>
+
+  <div class="practice-block">
+    <div class="practice-heading">📝 第二部分：6 道结构化大题（每题附完整 Mark Scheme）</div>
+
+    <div class="exam-q">
+      <div class="exam-q-head"><span class="q-tag">Q1 · 描述滴定步骤</span><span class="q-marks">[6]</span></div>
+      <div class="q-stem-en">A student has a standard solution of 0.100 mol/dm³ HCl and an unknown NaOH solution. Describe how to carry out a titration to determine the concentration of the NaOH solution.</div>
+      <div class="q-stem-cn">用 0.100 mol/dm³ 标准盐酸测定未知 NaOH 溶液的浓度，描述完整操作步骤。</div>
+      <details class="ms-details">
+        <summary>查看评分细则 (6 Marks)</summary>
+        <div class="ms-body">
+          <p><span class="ms-mark">1</span> 用<strong>标准液润洗滴定管</strong> 2–3 次，装入标准液并<strong>排尽尖嘴气泡</strong>。</p>
+          <p><span class="ms-mark">1</span> 记录<strong>初始读数</strong>，精确到 0.05 cm³。</p>
+          <p><span class="ms-mark">1</span> 用 <strong>25.0 cm³ 移液管</strong>（先用未知液润洗）把 NaOH 移入<strong>锥形瓶</strong>（锥形瓶只用蒸馏水洗）。</p>
+          <p><span class="ms-mark">1</span> 加 <strong>2–3 滴酚酞</strong>，把锥形瓶放在<strong>白瓷板</strong>上。</p>
+          <p><span class="ms-mark">1</span> 从滴定管加入盐酸，<strong>不断摇匀</strong>，直到颜色<strong>首次持久改变</strong>（无色 → 浅粉红），记录最终读数。</p>
+          <p><span class="ms-mark">1</span> <strong>重复滴定</strong>直到出现 concordant 结果（相差 ≤ 0.10 cm³），取平均。</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="exam-q">
+      <div class="exam-q-head"><span class="q-tag">Q2 · 数据表处理</span><span class="q-marks">[5]</span></div>
+      <div class="q-stem-en">
+        A student records the following burette readings (cm³): rough 0.00 → 23.10; titration 1: 0.00 → 22.40; titration 2: 0.10 → 22.50; titration 3: 0.00 → 22.85.<br>
+        (a) Calculate the volume used in each titration. [2]<br>
+        (b) State which titres are concordant and calculate the average titre. [2]<br>
+        (c) Explain why the rough titration is not used. [1]
+      </div>
+      <div class="q-stem-cn">(a) 计算每次滴定所用体积；(b) 指出哪些是 concordant 并求平均值；(c) 说明为什么不用粗滴定。</div>
+      <details class="ms-details">
+        <summary>查看评分细则 (5 Marks)</summary>
+        <div class="ms-body">
+          <p><span class="ms-mark">1</span> (a) 体积 = 最终 − 初始：rough 23.10；第 1 次 22.40；第 2 次 <strong>22.40</strong>；第 3 次 22.85 cm³。</p>
+          <p><span class="ms-mark">1</span> 全部四个体积正确（注意第 2 次初始读数不是 0.00）。</p>
+          <p><span class="ms-mark">1</span> (b) concordant：第 1 次与第 2 次（22.40 与 22.40，相差 0.00 ≤ 0.10）。</p>
+          <p><span class="ms-mark">1</span> 平均滴定体积 = (22.40 + 22.40) ÷ 2 = <strong>22.40 cm³</strong>。</p>
+          <p><span class="ms-mark">1</span> (c) rough 只是粗略估计体积，<strong>不精确</strong>，所以不参与平均。</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="exam-q">
+      <div class="exam-q-head"><span class="q-tag">Q3 · 1 : 2 计量比计算</span><span class="q-marks">[6]</span></div>
+      <div class="q-stem-en">
+        25.0 cm³ of dilute sulfuric acid is titrated with 0.100 mol/dm³ NaOH. The average titre is 20.00 cm³.<br>
+        (a) Write the balanced equation. [1]<br>
+        (b) Calculate the number of moles of NaOH used. [2]<br>
+        (c) Calculate the concentration of the sulfuric acid. [3]
+      </div>
+      <div class="q-stem-cn">(a) 写配平方程式；(b) 求 NaOH 的物质的量；(c) 求硫酸浓度。</div>
+      <details class="ms-details">
+        <summary>查看评分细则 (6 Marks)</summary>
+        <div class="ms-body">
+          <p><span class="ms-mark">1</span> (a) <span class="math">H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l)</span>（含状态符号）。</p>
+          <p><span class="ms-mark">1</span> (b) <span class="math">n = c × V = 0.100 × (20.00 ÷ 1000)</span>。</p>
+          <p><span class="ms-mark">1</span> <span class="math">n(NaOH) = 0.00200 mol</span>。</p>
+          <p><span class="ms-mark">1</span> (c) 计量比 1 : 2 ⇒ <span class="math">n(H₂SO₄) = 0.00200 ÷ 2 = 0.00100 mol</span>。</p>
+          <p><span class="ms-mark">1</span> <span class="math">c = n ÷ V = 0.00100 ÷ 0.0250</span>。</p>
+          <p><span class="ms-mark">1</span> <strong><span class="math">0.0400 mol/dm³</span></strong>。</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="exam-q">
+      <div class="exam-q-head"><span class="q-tag">Q4 · 容量瓶分取 + 百分比纯度</span><span class="q-marks">[7]</span></div>
+      <div class="q-stem-en">
+        1.50 g of impure sodium carbonate is dissolved in water and made up to 250 cm³. 25.0 cm³ of this solution is titrated with 0.100 mol/dm³ HCl. The average titre is 22.50 cm³.<br>
+        (a) Write the balanced equation for the reaction. [1]<br>
+        (b) Calculate the number of moles of Na₂CO₃ in the 25.0 cm³ sample. [2]<br>
+        (c) Calculate the mass of pure Na₂CO₃ in the original 250 cm³ solution. [2]<br>
+        (d) Calculate the percentage purity of the sample. [2]
+      </div>
+      <div class="q-stem-cn">(a) 写方程式；(b) 求 25.0 cm³ 样品中 Na₂CO₃ 的物质的量；(c) 求原 250 cm³ 溶液中纯 Na₂CO₃ 的质量；(d) 求百分比纯度。</div>
+      <details class="ms-details">
+        <summary>查看评分细则 (7 Marks)</summary>
+        <div class="ms-body">
+          <p><span class="ms-mark">1</span> (a) <span class="math">Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g)</span>。</p>
+          <p><span class="ms-mark">1</span> (b) <span class="math">n(HCl) = 0.100 × 0.02250 = 0.00225 mol</span>。</p>
+          <p><span class="ms-mark">1</span> <span class="math">n(Na₂CO₃) = 0.00225 ÷ 2 = 0.001125 mol</span>。</p>
+          <p><span class="ms-mark">1</span> (c) 250 cm³ 中 <span class="math">n = 0.001125 × 10 = 0.01125 mol</span>。</p>
+          <p><span class="ms-mark">1</span> <span class="math">m = 0.01125 × 106 = 1.1925 g</span>。</p>
+          <p><span class="ms-mark">1</span> (d) 纯度 = (1.1925 ÷ 1.50) × 100。</p>
+          <p><span class="ms-mark">1</span> <strong>79.5 %</strong>（3 s.f.）。</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="exam-q">
+      <div class="exam-q-head"><span class="q-tag">Q5 · 误差与改进</span><span class="q-marks">[4]</span></div>
+      <div class="q-stem-en">
+        A student forgets to rinse the burette with the standard solution before filling it.<br>
+        (a) Explain how this affects the calculated concentration of the unknown solution. [2]<br>
+        (b) Suggest two improvements to make the titration more accurate. [2]
+      </div>
+      <div class="q-stem-cn">(a) 说明这会如何影响计算出的未知液浓度；(b) 提出两条提高准确度的改进措施。</div>
+      <details class="ms-details">
+        <summary>查看评分细则 (4 Marks)</summary>
+        <div class="ms-body">
+          <p><span class="ms-mark">1</span> (a) 残留的蒸馏水把标准液<strong>稀释</strong>，因此需要<strong>更多体积</strong>才能中和。</p>
+          <p><span class="ms-mark">1</span> 记录的体积偏大 ⇒ 算出的 <span class="math">n</span> 偏大 ⇒ <strong>未知液浓度偏高</strong>。</p>
+          <p><span class="ms-mark">1</span> (b) 改进一：滴定管用<strong>标准液润洗 2–3 次</strong>（或：排尽尖嘴气泡 / 视线水平读数）。</p>
+          <p><span class="ms-mark">1</span> 改进二：<strong>重复滴定至 concordant 并取平均</strong>（或：接近终点逐滴加入）。</p>
+          <p style="color: var(--text-muted);">注意：写「human error」「be more careful」<strong>不给分</strong>。</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="exam-q">
+      <div class="exam-q-head"><span class="q-tag">Q6 · 由滴定求 Mᵣ</span><span class="q-marks">[5]</span></div>
+      <div class="q-stem-en">
+        2.00 g of a monobasic acid HA is dissolved in water and made up to 250 cm³. 25.0 cm³ of this solution requires 20.00 cm³ of 0.100 mol/dm³ NaOH for complete neutralisation (HA + NaOH → NaA + H₂O).<br>
+        Calculate the relative molecular mass, <span class="math">M<sub>r</sub></span>, of HA. Show your working.
+      </div>
+      <div class="q-stem-cn">2.00 g 一元酸 HA 配成 250 cm³，取 25.0 cm³ 需 20.00 cm³ 0.100 mol/dm³ NaOH 完全中和，求 HA 的相对分子质量。</div>
+      <details class="ms-details">
+        <summary>查看评分细则 (5 Marks)</summary>
+        <div class="ms-body">
+          <p><span class="ms-mark">1</span> <span class="math">n(NaOH) = 0.100 × 0.02000 = 0.00200 mol</span>。</p>
+          <p><span class="ms-mark">1</span> 计量比 1 : 1 ⇒ 25.0 cm³ 中 <span class="math">n(HA) = 0.00200 mol</span>。</p>
+          <p><span class="ms-mark">1</span> 250 cm³ 中 <span class="math">n(HA) = 0.00200 × 10 = 0.0200 mol</span>。</p>
+          <p><span class="ms-mark">1</span> <span class="math">M<sub>r</sub> = m ÷ n = 2.00 ÷ 0.0200</span>。</p>
+          <p><span class="ms-mark">1</span> <strong><span class="math">M<sub>r</sub> = 100</span></strong>。</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</article>
+
+<article class="topic-section sec-practice" id="sec-answers">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3><span class="chip-paper">PAPER 6</span> 9. 答案区（Answer Key）</h3>
+      <div class="section-en-sub">Quick-check Answers for All 10 MCQs &amp; 6 Structured Questions</div>
+      <div class="tier-row">
+        <span class="badge-core">先自己做完再核对</span>
+        <span class="badge-ext">详细评分细则见各题「查看评分细则」</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="sec-answers">○ 标记掌握</button>
+  </div>
+
+  <div class="subtopic">
+    <h4>9.1 MCQ 答案速查</h4>
+    <div class="table-wrap">
+      <table class="answer-table">
+        <thead>
+          <tr><th>题号</th><th>答案</th><th>一句话理由</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>MCQ 1</td><td class="ans">C</td><td>25.0 cm³ 固定体积最准用 pipette</td></tr>
+          <tr><td>MCQ 2</td><td class="ans">B</td><td>润洗是为了除去残留蒸馏水，避免稀释标准液</td></tr>
+          <tr><td>MCQ 3</td><td class="ans">A</td><td>锥形瓶润洗会额外带入溶质，结果偏高</td></tr>
+          <tr><td>MCQ 4</td><td class="ans">A</td><td>22.35 与 22.40 concordant，平均 22.38 cm³</td></tr>
+          <tr><td>MCQ 5</td><td class="ans">B</td><td>0.00200 ÷ 0.0250 = 0.0800 mol/dm³</td></tr>
+          <tr><td>MCQ 6</td><td class="ans">D</td><td>碳酸盐 + 强酸用甲基橙</td></tr>
+          <tr><td>MCQ 7</td><td class="ans">C</td><td>1 : 2 ⇒ 体积加倍 = 50.0 cm³</td></tr>
+          <tr><td>MCQ 8</td><td class="ans">B</td><td>气泡排出使读数差大于实际加入量</td></tr>
+          <tr><td>MCQ 9</td><td class="ans">D</td><td>加蒸馏水不改变摩尔数</td></tr>
+          <tr><td>MCQ 10</td><td class="ans">B</td><td>读数精确到 0.05 cm³</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="subtopic">
+    <h4>9.2 结构化大题最终答案</h4>
+    <div class="table-wrap">
+      <table class="answer-table">
+        <thead>
+          <tr><th>题号</th><th>关键答案</th><th>分值</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Q1</td><td class="ans">润洗 → 排气泡 → 读初读数 → 移取 25.0 cm³ → 2–3 滴指示剂 + 白瓷板 → 滴定摇匀至颜色持久改变 → 重复至 concordant</td><td>6</td></tr>
+          <tr><td>Q2</td><td class="ans">体积 23.10 / 22.40 / 22.40 / 22.85；concordant = 第 1、2 次；平均 <strong>22.40 cm³</strong>；rough 不精确故不用</td><td>5</td></tr>
+          <tr><td>Q3</td><td class="ans">H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O；n(NaOH) = 0.00200 mol；c(H₂SO₄) = <strong>0.0400 mol/dm³</strong></td><td>6</td></tr>
+          <tr><td>Q4</td><td class="ans">n(Na₂CO₃, 25 cm³) = 0.001125 mol；250 cm³ 中 0.01125 mol → 1.1925 g；纯度 <strong>79.5 %</strong></td><td>7</td></tr>
+          <tr><td>Q5</td><td class="ans">标准液被稀释 → 体积偏大 → 浓度偏高；改进：润洗滴定管 / 排气泡 / 视线水平 / 重复至 concordant 取平均</td><td>4</td></tr>
+          <tr><td>Q6</td><td class="ans">n(HA, 250 cm³) = 0.0200 mol ⇒ <strong>Mᵣ = 100</strong></td><td>5</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout examiner-tip">
+      <div class="callout-title">✅ 自评标准</div>
+      <ul style="margin-bottom: 0;">
+        <li><strong>28 分以上</strong>（MCQ 10 + 大题 33 共 43 分中）：滴定题基本拿下，重点复盘误差方向判断。</li>
+        <li><strong>20–27 分</strong>：步骤描述与计算流程需再背一遍，尤其是 ×10 与 ÷1000。</li>
+        <li><strong>20 分以下</strong>：先重读本页第 3、4、5 节，再把 6 道大题重做一遍。</li>
+      </ul>
+    </div>
+  </div>
+</article>
+
+
+<!-- ==========================================================================
+     Paper 6 Titration · Part 6: 20 张考前闪卡
+     ========================================================================== -->
+
+<article class="topic-section sec-cards" id="app-concepts">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h3><span class="chip-paper">PAPER 6</span> 10. 考前速背闪卡（20 张）</h3>
+      <div class="section-en-sub">Bilingual Flashcards · 目的原理 / 仪器 / 步骤 / 数据计算 / 误差考点</div>
+      <div class="tier-row">
+        <span class="badge-core">点击卡片看答案</span>
+        <span class="badge-ext">开启遮罩自测可全屏默写</span>
+      </div>
+    </div>
+    <button type="button" class="master-btn" data-section-id="app-concepts">○ 标记掌握</button>
+  </div>
+
+  <div class="concept-toolbar">
+    <div class="concept-filter-group" id="conceptFilterTabs">
+      <button type="button" class="tab-btn active" data-concept-part="all">全部 20 题</button>
+      <button type="button" class="tab-btn" data-concept-part="p1">目的原理 (4)</button>
+      <button type="button" class="tab-btn" data-concept-part="p2">仪器试剂 (4)</button>
+      <button type="button" class="tab-btn" data-concept-part="p3">操作步骤 (4)</button>
+      <button type="button" class="tab-btn" data-concept-part="p4">数据计算 (4)</button>
+      <button type="button" class="tab-btn" data-concept-part="p5">误差考点 (4)</button>
+    </div>
+    <div class="concept-actions">
+      <span class="concept-count-pill" id="conceptCountPill">显示 20 / 20 题</span>
+      <button type="button" class="icon-btn" id="conceptQuizToggle">🙈 开启遮罩自测</button>
+    </div>
+  </div>
+
+  <div class="concept-grid" id="conceptGrid">
+    <div class="concept-card" data-part="p1">
+      <div class="cq-head"><span class="q-tag">P6-01 · 标准溶液</span><span class="badge-ext">Principle</span></div>
+      <div class="cq-en">What is a standard solution and where is it placed in a titration?</div>
+      <div class="cq-cn">什么是标准溶液？滴定时装在哪里？</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">浓度<strong>准确已知</strong>的溶液（如 0.100 mol/dm³ HCl），装在<strong>滴定管 burette</strong> 中；未知溶液放在<strong>锥形瓶</strong>里。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p1">
+      <div class="cq-head"><span class="q-tag">P6-02 · 等当点 vs 终点</span><span class="badge-ext">Key Terms</span></div>
+      <div class="cq-en">Distinguish between equivalence point and end point.</div>
+      <div class="cq-cn">等当点与终点有什么区别？</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner"><strong>等当点</strong>：酸碱恰好完全反应的理论点（看不见）；<strong>终点</strong>：指示剂颜色首次持久改变的实验点。两者只是近似相等，差别来自指示剂本身要消耗少量滴定剂。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p1">
+      <div class="cq-head"><span class="q-tag">P6-03 · 原理与净离子</span><span class="badge-ext">Principle</span></div>
+      <div class="cq-en">State the principle of an acid–base titration and the net ionic equation.</div>
+      <div class="cq-cn">写出酸碱滴定的原理与净离子方程式。</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">用已知浓度的标准液与未知溶液反应，按<strong>配平方程式的计量比</strong>和 <span class="kw">n = cV</span> 求未知浓度。净离子：<span class="kw">H⁺(aq) + OH⁻(aq) → H₂O(l)</span>。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p1">
+      <div class="cq-head"><span class="q-tag">P6-04 · 指示剂</span><span class="badge-ext">Indicator</span></div>
+      <div class="cq-en">Which indicator is used for Na₂CO₃ + HCl, and why not phenolphthalein?</div>
+      <div class="cq-cn">碳酸钠 + 盐酸用哪种指示剂？为什么不能用酚酞？</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">用<strong>甲基橙</strong>（黄 → 橙）。酚酞在生成 NaHCO₃ 时就变色，<strong>只中和了一半</strong>，会使结果偏低。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p2">
+      <div class="cq-head"><span class="q-tag">P6-05 · 滴定管</span><span class="badge-ext">Apparatus</span></div>
+      <div class="cq-en">How is the burette prepared before use, and to what precision is it read?</div>
+      <div class="cq-cn">滴定管使用前如何处理？读数精确到多少？</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">蒸馏水洗净 → 用<strong>待装的标准液润洗 2–3 次</strong> → 装液并<strong>排尽尖嘴气泡</strong> → 竖直夹好。读数精确到 <span class="kw">0.05 cm³</span>（最小刻度 0.1）。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p2">
+      <div class="cq-head"><span class="q-tag">P6-06 · 移液管</span><span class="badge-ext">Apparatus</span></div>
+      <div class="cq-en">State three key points when using a 25.0 cm³ pipette.</div>
+      <div class="cq-cn">使用 25.0 cm³ 移液管的三个要点。</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">① 用<strong>待吸溶液润洗</strong>；② 放液时<strong>竖直</strong>、让液体自然流尽；③ <strong>不吹出最后一滴</strong>（刻度已含残留）。不可加热。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p2">
+      <div class="cq-head"><span class="q-tag">P6-07 · 锥形瓶</span><span class="badge-ext">Apparatus</span></div>
+      <div class="cq-en">Why is the conical flask rinsed with distilled water only?</div>
+      <div class="cq-cn">为什么锥形瓶只能用蒸馏水洗？</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">若用未知液润洗，瓶壁会<strong>额外残留溶质</strong>，消耗更多标准液，使计算出的浓度<strong>偏高</strong>。蒸馏水不改变溶质摩尔数，所以无害。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p2">
+      <div class="cq-head"><span class="q-tag">P6-08 · 容量瓶与白瓷板</span><span class="badge-ext">Apparatus</span></div>
+      <div class="cq-en">What is a volumetric flask used for, and what is the white tile for?</div>
+      <div class="cq-cn">容量瓶和白瓷板各有什么用途？</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">容量瓶（250 cm³）：<strong>准确配制 / 稀释</strong>溶液，<strong>不能当反应容器</strong>，加水到刻度线后摇匀。白瓷板：垫在锥形瓶下，<strong>便于看清颜色变化</strong>。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p3">
+      <div class="cq-head"><span class="q-tag">P6-09 · 八步流程</span><span class="badge-ext">Procedure</span></div>
+      <div class="cq-en">List the eight steps of a titration in order.</div>
+      <div class="cq-cn">按顺序写出滴定八步。</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">洗仪器 → 润洗 → 装液排气泡 → 读初读数 → 移取 25.0 cm³ 未知液 → 加 2–3 滴指示剂放白瓷板 → 滴定并摇匀至颜色持久改变 → 读终读数并重复至 concordant。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p3">
+      <div class="cq-head"><span class="q-tag">P6-10 · 排气泡</span><span class="badge-ext">Procedure</span></div>
+      <div class="cq-en">Why must air bubbles be removed from the burette tip?</div>
+      <div class="cq-cn">为什么必须排尽滴定管尖嘴的气泡？</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">气泡被排出时液体先填满尖嘴，<strong>读数差会大于实际加入的体积</strong>，算出的 <span class="kw">n</span> 偏大，未知浓度<strong>偏高</strong>。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p3">
+      <div class="cq-head"><span class="q-tag">P6-11 · 终点判断</span><span class="badge-ext">End Point</span></div>
+      <div class="cq-en">How do you recognise the end point, and what should you do near it?</div>
+      <div class="cq-cn">如何判断终点？接近终点时该怎么做？</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">指示剂颜色<strong>首次持久改变</strong>（摇匀后保持约 30 秒）即为终点。接近终点要<strong>逐滴加入</strong>并不断摇匀，可用洗瓶冲洗瓶壁（不影响结果）。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p3">
+      <div class="cq-head"><span class="q-tag">P6-12 · 重复滴定</span><span class="badge-ext">Procedure</span></div>
+      <div class="cq-en">Why is the titration repeated, and what is a rough titration for?</div>
+      <div class="cq-cn">为什么要重复滴定？粗滴定的作用是什么？</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">重复到出现 <strong>concordant（相差 ≤ 0.10 cm³）</strong> 的结果，再取平均以减小随机误差。rough 只是<strong>快速估体积</strong>，让正式滴定时知道何时放慢，<strong>不参与平均</strong>。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p4">
+      <div class="cq-head"><span class="q-tag">P6-13 · concordant</span><span class="badge-ext">Data</span></div>
+      <div class="cq-en">Define concordant titres and state how the average is calculated.</div>
+      <div class="cq-cn">什么是 concordant 滴定值？平均值怎么算？</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">两次滴定体积相差<strong>不超过 0.10 cm³</strong>即为 concordant。平均 = concordant 体积之和 ÷ 个数，<strong>rough 不算</strong>，结果保留 2 位小数。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p4">
+      <div class="cq-head"><span class="q-tag">P6-14 · 读数</span><span class="badge-ext">Data</span></div>
+      <div class="cq-en">State the three rules for reading a burette.</div>
+      <div class="cq-cn">滴定管读数的三条规则。</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">① 读<strong>凹液面最低点</strong>（深色溶液读上缘）；② <strong>视线水平</strong>——俯视偏小、仰视偏大；③ 记录到 <span class="kw">0.05 cm³</span>，并等液面稳定约 30 秒。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p4">
+      <div class="cq-head"><span class="q-tag">P6-15 · 计算五步</span><span class="badge-ext">Calculation</span></div>
+      <div class="cq-en">Write the five steps of a titration calculation.</div>
+      <div class="cq-cn">写出滴定计算五步。</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">① <span class="kw">n(标准液) = c × V(dm³)</span>；② 写方程式找计量比；③ 折算 <span class="kw">n(未知)</span>；④ <span class="kw">c = n ÷ V(dm³)</span>；⑤ 按题意算质量浓度 / ×10 / 纯度 / Mᵣ。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p4">
+      <div class="cq-head"><span class="q-tag">P6-16 · 分取与纯度</span><span class="badge-ext">Calculation</span></div>
+      <div class="cq-en">A 250 cm³ solution is sampled with 25.0 cm³. How do you find the total mass and the percentage purity?</div>
+      <div class="cq-cn">250 cm³ 溶液中取 25.0 cm³，如何求总质量与百分比纯度？</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">总物质的量 = 锥形瓶中的 n <span class="kw">× 10</span>；纯物质质量 = n × Mᵣ；<span class="kw">纯度 % = (纯物质质量 ÷ 称取样品质量) × 100</span>。体积代入前必须 <span class="kw">÷ 1000</span> 换成 dm³。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p5">
+      <div class="cq-head"><span class="q-tag">P6-17 · 润洗误差</span><span class="badge-ext">Errors</span></div>
+      <div class="cq-en">State the effect of (i) not rinsing the burette, (ii) rinsing the conical flask with the unknown solution.</div>
+      <div class="cq-cn">说明：① 滴定管不润洗；② 锥形瓶用未知液润洗，各对结果有什么影响。</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">① 标准液被残留水稀释 → 体积偏大 → <strong>浓度偏高</strong>；② 瓶壁多带溶质 → 体积偏大 → <strong>浓度偏高</strong>。两者改进方法都是<strong>按规则润洗 / 只用蒸馏水洗</strong>。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p5">
+      <div class="cq-head"><span class="q-tag">P6-18 · 读数与气泡</span><span class="badge-ext">Errors</span></div>
+      <div class="cq-en">What is the effect of reading the burette from above (parallax) and of an air bubble in the tip?</div>
+      <div class="cq-cn">俯视读数与尖嘴气泡各有什么影响？</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">俯视 → 读数<strong>偏小</strong>；仰视 → 偏大（改进：视线水平）。气泡 → 记录体积大于实际加入量 → <strong>浓度偏高</strong>（改进：装液后排尽气泡）。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p5">
+      <div class="cq-head"><span class="q-tag">P6-19 · 两类误差</span><span class="badge-ext">Errors</span></div>
+      <div class="cq-en">Distinguish systematic and random errors, and give one example of each in a titration.</div>
+      <div class="cq-cn">系统误差与随机误差的区别，各举一例。</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner"><strong>系统误差</strong>：方向固定、重复不能消除（如未润洗、气泡、指示剂选错）→ 改操作。<strong>随机误差</strong>：方向不定（如终点判断、读数估计）→ <strong>重复至 concordant 取平均</strong>。</div>
+      </div>
+    </div>
+
+    <div class="concept-card" data-part="p5">
+      <div class="cq-head"><span class="q-tag">P6-20 · 答题语言</span><span class="badge-ext">Exam Focus</span></div>
+      <div class="cq-en">What does the mark scheme accept as a source of error, and what is not credited?</div>
+      <div class="cq-cn">评分细则认可什么样的误差表述？什么不给分？</div>
+      <div class="cq-answer">
+        <div class="cq-mask-hint">👆 点击查看参考答案</div>
+        <div class="cq-answer-inner">必须<strong>指明具体步骤</strong>并说明影响（如「burette not rinsed with standard solution, so it was diluted」）。<strong>「human error」「not careful」一律不给分</strong>；改进也必须具体。</div>
+      </div>
+    </div>
+  </div>
+</article>
+
+
+        <nav class="chapter-pager" aria-label="延伸学习导航">
+          <div><a class="pager-btn" href="IGCSE_Chemistry_0620_Ch5_Calculations_Masterclass.html">← Ch 5 计算专项</a></div>
+          <div><a class="pager-btn primary" href="Chemistry_0620_Chapters/index.html">⚗️ 返回化学 22 章总目录</a></div>
+          <div><a class="pager-btn" href="IGCSE_Chemistry_0620_Stoichiometry_Complete_Prep.html">Stoichiometry 宝典 →</a></div>
+        </nav>
+      </div>
+    </main>
+  </div>
+
+  <button type="button" class="back-top-btn" id="backTopBtn" title="返回顶部">↑</button>
+
+  <script>
+(function () {
+  'use strict';
+
+  const THEME_KEY = 'igcse_chem0620_paper6_titration_theme';
+  const STORAGE_PREFIX = 'igcse_chem0620_paper6_titration_';
+  const htmlEl = document.documentElement;
+  const bodyEl = document.body;
+
+  let currentViewMode = localStorage.getItem(STORAGE_PREFIX + 'viewMode') || 'all';
+  let activeConceptPart = 'all';
+  let quizMasked = localStorage.getItem(STORAGE_PREFIX + 'quizMasked') === '1';
+  let allMsExpanded = false;
+  let masteredIds = [];
+  try {
+    masteredIds = JSON.parse(localStorage.getItem(STORAGE_PREFIX + 'mastered') || '[]');
+    if (!Array.isArray(masteredIds)) masteredIds = [];
+  } catch (e) {
+    masteredIds = [];
+  }
+
+  // ---------- 1. Theme ----------
+  const themeToggle = document.getElementById('themeToggle');
+  const themeIcon = document.getElementById('themeIcon');
+  function applyTheme(theme) {
+    htmlEl.setAttribute('data-theme', theme);
+    if (themeIcon) themeIcon.textContent = theme === 'dark' ? '☀️' : '🌙';
+    localStorage.setItem(THEME_KEY, theme);
+  }
+  applyTheme(localStorage.getItem(THEME_KEY) || 'light');
+  if (themeToggle) {
+    themeToggle.addEventListener('click', function () {
+      applyTheme(htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    });
+  }
+
+  // ---------- 2. View Mode Filter ----------
+  function applyViewMode(mode) {
+    currentViewMode = mode;
+    bodyEl.classList.remove('mode-theory', 'mode-method', 'mode-calc', 'mode-err', 'mode-practice', 'mode-cards');
+    if (mode !== 'all') bodyEl.classList.add('mode-' + mode);
+    document.querySelectorAll('[data-view-mode]').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-view-mode') === mode);
+    });
+    localStorage.setItem(STORAGE_PREFIX + 'viewMode', mode);
+  }
+  document.querySelectorAll('[data-view-mode]').forEach(function (btn) {
+    btn.addEventListener('click', function () { applyViewMode(btn.getAttribute('data-view-mode')); });
+  });
+  applyViewMode(currentViewMode);
+
+  // ---------- 3. Sidebar ----------
+  const sidebar = document.getElementById('sidebar');
+  const menuToggle = document.getElementById('menuToggle');
+  if (menuToggle && sidebar) {
+    menuToggle.addEventListener('click', function () { sidebar.classList.toggle('open'); });
+    sidebar.querySelectorAll('.nav-link').forEach(function (lnk) {
+      lnk.addEventListener('click', function () {
+        if (window.innerWidth <= 980) sidebar.classList.remove('open');
+      });
+    });
+  }
+  document.querySelectorAll('.nav-unit-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const unit = btn.closest('.nav-unit');
+      if (unit) unit.classList.toggle('collapsed');
+    });
+  });
+
+  // ---------- 4. Mastery Progress ----------
+  const progressText = document.getElementById('progressText');
+  const progressFill = document.getElementById('progressFill');
+  const masterBtns = Array.from(document.querySelectorAll('.master-btn'));
+  const totalSections = masterBtns.length;
+  const validIds = new Set(masterBtns.map(function (b) { return b.getAttribute('data-section-id'); }));
+
+  function renderMastery() {
+    const doneList = masteredIds.filter(function (id) { return validIds.has(id); });
+    if (progressText) progressText.textContent = doneList.length + '/' + totalSections;
+    if (progressFill && totalSections > 0) {
+      progressFill.style.width = Math.round((doneList.length / totalSections) * 100) + '%';
+    }
+    masterBtns.forEach(function (btn) {
+      const sid = btn.getAttribute('data-section-id');
+      const done = doneList.indexOf(sid) !== -1;
+      btn.classList.toggle('is-mastered', done);
+      btn.textContent = done ? '✓ 已掌握' : '○ 标记掌握';
+    });
+    document.querySelectorAll('.nav-link').forEach(function (lnk) {
+      const id = (lnk.getAttribute('href') || '').replace('#', '');
+      lnk.classList.toggle('mastered', doneList.indexOf(id) !== -1);
+    });
+  }
+  masterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const sid = btn.getAttribute('data-section-id');
+      const idx = masteredIds.indexOf(sid);
+      if (idx === -1) masteredIds.push(sid);
+      else masteredIds.splice(idx, 1);
+      localStorage.setItem(STORAGE_PREFIX + 'mastered', JSON.stringify(masteredIds));
+      renderMastery();
+    });
+  });
+  if (totalSections > 0) renderMastery();
+
+  // ---------- 5. Toggle Details & Print ----------
+  const toggleAllMs = document.getElementById('toggleAllMs');
+  if (toggleAllMs) {
+    toggleAllMs.addEventListener('click', function () {
+      allMsExpanded = !allMsExpanded;
+      document.querySelectorAll('details.ms-details').forEach(function (det) { det.open = allMsExpanded; });
+      const lbl = toggleAllMs.querySelector('.btn-label');
+      if (lbl) lbl.textContent = allMsExpanded ? '收起解析' : '展开解析';
+      toggleAllMs.classList.toggle('active', allMsExpanded);
+    });
+  }
+  const printBtn = document.getElementById('printBtn');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+  // ---------- 6. Instant Search ----------
+  const searchInput = document.getElementById('searchInput');
+  const searchClear = document.getElementById('searchClear');
+  const searchBar = document.getElementById('searchBar');
+  const searchSummary = document.getElementById('searchSummary');
+  const searchResetBtn = document.getElementById('searchResetBtn');
+  const emptySearchNotice = document.getElementById('emptySearchNotice');
+
+  function runSearch() {
+    if (!searchInput) return;
+    const raw = searchInput.value.trim().toLowerCase();
+    if (searchClear) searchClear.style.display = raw ? 'block' : 'none';
+    const sections = Array.from(document.querySelectorAll('.topic-section'));
+    if (!raw) {
+      sections.forEach(function (s) { s.classList.remove('search-dim'); });
+      if (searchBar) searchBar.classList.remove('visible');
+      if (emptySearchNotice) emptySearchNotice.style.display = 'none';
+      return;
+    }
+    let hits = 0;
+    sections.forEach(function (sec) {
+      const ok = sec.textContent.toLowerCase().indexOf(raw) !== -1;
+      sec.classList.toggle('search-dim', !ok);
+      if (ok) hits++;
+    });
+    if (searchBar) searchBar.classList.add('visible');
+    if (searchSummary) searchSummary.textContent = '关键词 “' + searchInput.value.trim() + '” 匹配 ' + hits + ' 个板块';
+    if (emptySearchNotice) emptySearchNotice.style.display = hits === 0 ? 'block' : 'none';
+  }
+  if (searchInput) searchInput.addEventListener('input', runSearch);
+  function resetSearch() { if (searchInput) searchInput.value = ''; runSearch(); }
+  if (searchClear) searchClear.addEventListener('click', resetSearch);
+  if (searchResetBtn) searchResetBtn.addEventListener('click', resetSearch);
+
+  // ---------- 7. Interactive MCQ Grading ----------
+  document.querySelectorAll('.exam-q[data-mcq-answer]').forEach(function (qBox) {
+    const ans = qBox.getAttribute('data-mcq-answer');
+    const fb = qBox.querySelector('.mcq-feedback');
+    const opts = qBox.querySelectorAll('.mcq-opt');
+    opts.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const chosen = btn.getAttribute('data-opt');
+        opts.forEach(function (o) { o.classList.remove('correct', 'wrong'); });
+        if (chosen === ans) {
+          btn.classList.add('correct');
+          if (fb) { fb.textContent = fb.getAttribute('data-ok') || '✅ 回答正确！'; fb.className = 'mcq-feedback visible ok'; }
+        } else {
+          btn.classList.add('wrong');
+          opts.forEach(function (o) { if (o.getAttribute('data-opt') === ans) o.classList.add('correct'); });
+          if (fb) { fb.textContent = fb.getAttribute('data-err') || '❌ 未选对，请对照做题思路核对步数陷阱。'; fb.className = 'mcq-feedback visible err'; }
+        }
+      });
+    });
+  });
+
+  // ---------- 8. Flashcards ----------
+  const conceptCountPill = document.getElementById('conceptCountPill');
+  const conceptQuizToggle = document.getElementById('conceptQuizToggle');
+
+  function filterConcepts() {
+    const cards = Array.from(document.querySelectorAll('#conceptGrid .concept-card'));
+    if (!cards.length) return;
+    let visible = 0;
+    cards.forEach(function (card) {
+      const part = card.getAttribute('data-part');
+      const show = activeConceptPart === 'all' || part === activeConceptPart;
+      card.classList.toggle('concept-hidden', !show);
+      if (show) visible++;
+    });
+    if (conceptCountPill) conceptCountPill.textContent = '显示 ' + visible + ' / ' + cards.length + ' 题';
+  }
+  document.querySelectorAll('#conceptFilterTabs [data-concept-part]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activeConceptPart = btn.getAttribute('data-concept-part');
+      document.querySelectorAll('#conceptFilterTabs [data-concept-part]').forEach(function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+      filterConcepts();
+    });
+  });
+  function applyQuizMask(masked) {
+    quizMasked = masked;
+    document.querySelectorAll('#conceptGrid .concept-card').forEach(function (c) { c.classList.toggle('masked', masked); });
+    if (conceptQuizToggle) {
+      conceptQuizToggle.textContent = masked ? '👁️ 显示全部答案' : '🙈 开启遮罩自测';
+      conceptQuizToggle.classList.toggle('active', masked);
+    }
+    localStorage.setItem(STORAGE_PREFIX + 'quizMasked', masked ? '1' : '0');
+  }
+  if (conceptQuizToggle) {
+    conceptQuizToggle.addEventListener('click', function () { applyQuizMask(!quizMasked); });
+  }
+  document.querySelectorAll('#conceptGrid .cq-answer').forEach(function (box) {
+    box.addEventListener('click', function () {
+      const card = box.closest('.concept-card');
+      if (card && card.classList.contains('masked')) card.classList.remove('masked');
+    });
+  });
+
+  // ---------- 9. Helpers ----------
+  function gcd(a, b) { return b === 0 ? a : gcd(b, a % b); }
+  function toSub(n) {
+    if (n <= 1) return '';
+    const map = { '0': '₀', '1': '₁', '2': '₂', '3': '₃', '4': '₄', '5': '₅', '6': '₆', '7': '₇', '8': '₈', '9': '₉' };
+    return String(n).replace(/[0-9]/g, function (d) { return map[d] || d; });
+  }
+  function fmtSci(n) {
+    if (!isFinite(n) || n === 0) return '0';
+    const exp = Math.floor(Math.log10(Math.abs(n)));
+    const mant = n / Math.pow(10, exp);
+    return mant.toFixed(2) + ' × 10' + (exp === 23 ? '²³' : '^' + exp);
+  }
+
+  // ---------- 10. Paper 6 Titration Interactive Labs ----------
+  function mountP6Lab(el) {
+    const t = el.getAttribute('data-lab-type');
+    if (!t) return;
+    const bindInputs = function (fn) {
+      el.querySelectorAll('input,select').forEach(function (inp) {
+        inp.addEventListener('input', fn);
+        inp.addEventListener('change', fn);
+      });
+      fn();
+    };
+    const num = function (sel, dflt) {
+      const node = el.querySelector(sel);
+      if (!node) return dflt || 0;
+      const v = Number(node.value);
+      return isNaN(v) ? (dflt || 0) : v;
+    };
+    const f2 = function (v) { return (Math.round(v * 100) / 100).toFixed(2); };
+    const f3 = function (v) { return (Math.round(v * 1000) / 1000).toFixed(3); };
+    const f4 = function (v) { return (Math.round(v * 10000) / 10000).toFixed(4); };
+
+    // ============ LAB 1 · 滴定数据表与 concordant 平均值 ============
+    if (t === 'p6_titre_table') {
+      el.innerHTML =
+        '<div class="lab-header"><div class="lab-title">📋 实验台 1 · 滴定数据记录表：体积自动相减、concordant 判定与平均值</div></div>' +
+        '<div class="lab-panel"><div class="lab-controls">' +
+        '<label>粗滴定 rough 初始：<input type="number" id="p6r0" value="0.00" step="0.05"></label>' +
+        '<label>rough 最终：<input type="number" id="p6r1" value="22.90" step="0.05"></label>' +
+        '<label>第 1 次 初始：<input type="number" id="p6a0" value="0.00" step="0.05"></label>' +
+        '<label>第 1 次 最终：<input type="number" id="p6a1" value="22.35" step="0.05"></label>' +
+        '<label>第 2 次 初始：<input type="number" id="p6b0" value="0.00" step="0.05"></label>' +
+        '<label>第 2 次 最终：<input type="number" id="p6b1" value="22.40" step="0.05"></label>' +
+        '<label>第 3 次 初始：<input type="number" id="p6c0" value="0.00" step="0.05"></label>' +
+        '<label>第 3 次 最终：<input type="number" id="p6c1" value="22.75" step="0.05"></label>' +
+        '</div><div class="lab-readout"><div class="readout-pill" id="p6tOut"></div></div></div>';
+
+      bindInputs(function () {
+        const rows = [
+          { lbl: 'rough', i: num('#p6r0', 0), f: num('#p6r1', 0), rough: true },
+          { lbl: '1', i: num('#p6a0', 0), f: num('#p6a1', 0) },
+          { lbl: '2', i: num('#p6b0', 0), f: num('#p6b1', 0) },
+          { lbl: '3', i: num('#p6c0', 0), f: num('#p6c1', 0) }
+        ];
+        rows.forEach(function (r) { r.v = Math.round((r.f - r.i) * 100) / 100; });
+
+        const acc = rows.filter(function (r) { return !r.rough; });
+        const concordant = acc.filter(function (r) {
+          return acc.some(function (o) { return o !== r && Math.abs(o.v - r.v) <= 0.1001; });
+        });
+        const avg = concordant.length
+          ? concordant.reduce(function (s, r) { return s + r.v; }, 0) / concordant.length
+          : NaN;
+
+        const cell = function (txt, bold) { return '<td' + (bold ? ' class="rowhead"' : '') + '>' + txt + '</td>'; };
+        let tbl = '<table class="data-table"><thead><tr><th>读数 / cm³</th><th>rough</th><th>1</th><th>2</th><th>3</th></tr></thead><tbody>';
+        tbl += '<tr>' + cell('最终读数') + rows.map(function (r) { return '<td>' + f2(r.f) + '</td>'; }).join('') + '</tr>';
+        tbl += '<tr>' + cell('初始读数') + rows.map(function (r) { return '<td>' + f2(r.i) + '</td>'; }).join('') + '</tr>';
+        tbl += '<tr>' + cell('滴定体积 V') + rows.map(function (r) {
+          const ok = concordant.indexOf(r) !== -1;
+          return '<td' + (ok ? ' style="font-weight:800;color:var(--ok-text);"' : '') + '>' + f2(r.v) + (ok ? ' ✓' : '') + '</td>';
+        }).join('') + '</tr>';
+        tbl += '</tbody></table>';
+
+        let msg;
+        if (!concordant.length) {
+          msg = '<div style="color:var(--err-text);background:var(--err-bg);padding:6px 8px;border-radius:5px;margin-bottom:6px;">⚠️ <strong>没有 concordant 滴定</strong>：三次体积两两相差都超过 0.10 cm³，必须重新滴定，直到出现至少两次相差 ≤ 0.10 cm³ 的结果。</div>';
+        } else {
+          msg = '<div style="color:var(--ok-text);background:var(--ok-bg);padding:6px 8px;border-radius:5px;margin-bottom:6px;">✅ concordant 体积：' +
+            concordant.map(function (r) { return f2(r.v); }).join('、') + ' cm³（相差 ≤ 0.10 cm³）</div>';
+        }
+        const avgTxt = isNaN(avg) ? '—' : f2(avg);
+        el.querySelector('#p6tOut').innerHTML =
+          tbl + msg +
+          '<strong>平均滴定体积（只取 concordant，<u>不含 rough</u>）：</strong><code>V = ' + avgTxt + ' cm³ = ' +
+          (isNaN(avg) ? '—' : f3(avg / 1000)) + ' dm³</code><br>' +
+          '<strong>注意：</strong>读数一律记录到 <code>0.05 cm³</code>（如 22.35、22.40），rough 只用来估计大致体积，<strong>绝不参与平均</strong>。';
+      });
+
+    // ============ LAB 2 · 滴定计算全流程验算器 ============
+    } else if (t === 'p6_calc') {
+      el.innerHTML =
+        '<div class="lab-header"><div class="lab-title">🧮 实验台 2 · 滴定计算五步验算器（浓度 → 质量浓度 → 250 cm³ 分取 → 纯度）</div></div>' +
+        '<div class="lab-panel"><div class="lab-controls">' +
+        '<label>标准液浓度 c₁ (mol/dm³)：<input type="number" id="p6c1" value="0.100" step="0.01"></label>' +
+        '<label>平均滴定体积 V₁ (cm³)：<input type="number" id="p6v1" value="22.50" step="0.05"></label>' +
+        '<label>方程式计量比：<select id="p6ratio">' +
+        '<option value="1">1 : 1（n(未知) = 1 × n(标准)，如 HCl + NaOH）</option>' +
+        '<option value="2">1 : 2（n(未知) = 2 × n(标准)，如 H₂SO₄ + 2NaOH 中的 NaOH）</option>' +
+        '<option value="0.5" selected>2 : 1（n(未知) = 0.5 × n(标准)，如 2HCl + Na₂CO₃ 中的 Na₂CO₃）</option></select></label>' +
+        '<label>移液管取样 V₂ (cm³)：<input type="number" id="p6v2" value="25.0" step="0.5"></label>' +
+        '<label>容量瓶分取倍数：<select id="p6dil"><option value="1">不分取 (×1)</option><option value="10" selected>250 cm³ 容量瓶取 25.0 cm³ (×10)</option></select></label>' +
+        '<label>未知溶质 Mᵣ：<input type="number" id="p6mr" value="106" step="any"></label>' +
+        '<label>称取样品质量 (g，0 = 不算纯度)：<input type="number" id="p6mass" value="1.50" step="0.01"></label>' +
+        '</div><div class="lab-readout"><div class="readout-pill" id="p6cOut"></div></div></div>';
+
+      bindInputs(function () {
+        const c1 = Math.max(0, num('#p6c1', 0));
+        const v1 = Math.max(0, num('#p6v1', 0));
+        const mult = Number(el.querySelector('#p6ratio').value) || 1;
+        const v2 = Math.max(0.1, num('#p6v2', 25));
+        const dil = Number(el.querySelector('#p6dil').value) || 1;
+        const mr = Math.max(1, num('#p6mr', 40));
+        const mass = Math.max(0, num('#p6mass', 0));
+
+        const nStd = c1 * (v1 / 1000);
+        const nUnk = nStd * mult;
+        const cUnk = nUnk / (v2 / 1000);
+        const gdm3 = cUnk * mr;
+        const nMother = nUnk * dil;
+        const mPure = nMother * mr;
+        const purity = mass > 0 ? (mPure / mass) * 100 : NaN;
+
+        el.querySelector('#p6cOut').innerHTML =
+          '<strong>Step 1 · 标准液摩尔数：</strong><code>n = c × V(dm³) = ' + c1.toFixed(3) + ' × ' + f3(v1 / 1000) + ' = <strong>' + f4(nStd) + ' mol</strong></code><br>' +
+          '<strong>Step 2 · 按计量比折算未知物：</strong>×' + mult + ' ⇒ <code>n(锥形瓶中) = <strong>' + f4(nUnk) + ' mol</strong></code><br>' +
+          '<strong>Step 3 · 未知液浓度：</strong><code>c = n ÷ V(dm³) = ' + f4(nUnk) + ' ÷ ' + f3(v2 / 1000) + ' = <strong>' + f3(cUnk) + ' mol/dm³</strong></code><br>' +
+          '<strong>Step 4 · 质量浓度：</strong><code>c × Mᵣ = ' + f3(cUnk) + ' × ' + mr + ' = <strong>' + f2(gdm3) + ' g/dm³</strong></code><br>' +
+          '<strong>Step 5 · 容量瓶总含量（×' + dil + '）：</strong><code>n(总) = ' + f4(nMother) + ' mol ⇒ 纯物质质量 = <strong>' + f2(mPure) + ' g</strong></code>' +
+          (mass > 0
+            ? '<br><strong>Step 6 · 百分比纯度：</strong><code>(纯物质质量 ÷ 样品质量) × 100 = (' + f2(mPure) + ' ÷ ' + mass + ') × 100 = <strong>' + f2(purity) + ' %</strong></code>'
+            : '<br><span style="color:var(--text-muted);">（样品质量填 0 时不算纯度）</span>') +
+          '<br><span style="color:var(--text-muted);">⚠️ 单位铁律：体积必须由 cm³ ÷ 1000 换成 dm³ 才能代入 n = cV。</span>';
+      });
+
+    // ============ LAB 3 · 指示剂选择器 ============
+    } else if (t === 'p6_indicator') {
+      el.innerHTML =
+        '<div class="lab-header"><div class="lab-title">🎨 实验台 3 · 酸碱组合 → 指示剂选择与终点颜色变化</div></div>' +
+        '<div class="lab-panel"><div class="lab-controls">' +
+        '<label>反应类型：<select id="p6ind">' +
+        '<option value="ss">强酸 + 强碱（如 HCl + NaOH）</option>' +
+        '<option value="ws">弱酸 + 强碱（如 CH₃COOH + NaOH）</option>' +
+        '<option value="sw">强酸 + 弱碱（如 HCl + NH₃ 溶液）</option>' +
+        '<option value="carb">强酸 + 碳酸盐（如 HCl + Na₂CO₃）</option>' +
+        '<option value="ww">弱酸 + 弱碱（如 CH₃COOH + NH₃）</option></select></label>' +
+        '</div><div class="lab-readout"><div class="readout-pill" id="p6iOut"></div></div></div>';
+
+      const data = {
+        ss: {
+          ind: '酚酞 (phenolphthalein) 或 甲基橙 (methyl orange) 均可',
+          col: '酚酞：无色 → 浅粉红（终点偏碱）；甲基橙：黄 → 橙',
+          why: '强酸强碱中和的等当点 pH ≈ 7，pH 突跃范围很宽（约 pH 4–10），两种指示剂的变色范围都落在突跃内，所以都能给出清晰终点。',
+          eq: 'HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)　（1 : 1）'
+        },
+        ws: {
+          ind: '酚酞 (phenolphthalein)',
+          col: '无色 → 浅粉红（且能保持约 30 秒不褪色）',
+          why: '弱酸 + 强碱生成的盐（如 CH₃COONa）水解显碱性，等当点 pH > 7；酚酞变色范围 8.2–10 正好落在碱性一侧，甲基橙会过早变色。',
+          eq: 'CH₃COOH(aq) + NaOH(aq) → CH₃COONa(aq) + H₂O(l)　（1 : 1）'
+        },
+        sw: {
+          ind: '甲基橙 (methyl orange)',
+          col: '黄 → 橙 / 橙红',
+          why: '强酸 + 弱碱生成的盐（如 NH₄Cl）水解显酸性，等当点 pH < 7；甲基橙变色范围 3.1–4.4 落在酸性一侧，酚酞会太晚变色。',
+          eq: 'HCl(aq) + NH₃(aq) → NH₄Cl(aq)　（1 : 1）'
+        },
+        carb: {
+          ind: '甲基橙 (methyl orange)',
+          col: '黄 → 橙 / 橙红',
+          why: 'Na₂CO₃ + 2HCl 分两步：先到 NaHCO₃（酚酞此时就变色，只完成一半），再放完 CO₂。甲基橙能指示「完全中和」，所以必须用甲基橙。',
+          eq: 'Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g)　（1 : 2）'
+        },
+        ww: {
+          ind: '没有合适的酸碱指示剂 —— 改用 pH 计 / 电位滴定',
+          col: '无明显颜色突变，终点难以判断',
+          why: '弱酸 + 弱碱的 pH 突跃极小，普通指示剂变色范围跨不过去，滴定曲线平缓，终点误差大。考试中若遇到，应写「用 pH 计测量 pH 变化」而不是硬选指示剂。',
+          eq: 'CH₃COOH(aq) + NH₃(aq) → CH₃COONH₄(aq)　（1 : 1）'
+        }
+      };
+
+      bindInputs(function () {
+        const d = data[el.querySelector('#p6ind').value] || data.ss;
+        el.querySelector('#p6iOut').innerHTML =
+          '<strong>① 推荐指示剂：</strong><code>' + d.ind + '</code><br>' +
+          '<strong>② 终点颜色变化：</strong>' + d.col + '<br>' +
+          '<strong>③ 原因：</strong>' + d.why + '<br>' +
+          '<strong>④ 对应方程式：</strong><code>' + d.eq + '</code>';
+      });
+    }
+  }
+  document.querySelectorAll('.lab-box[data-lab-type]').forEach(mountP6Lab);
+
+  // ---------- 11. ScrollSpy & Back Top ----------
+  const navLinksAll = Array.from(document.querySelectorAll('.sidebar .nav-link[href^="#"]'));
+  const observedSections = navLinksAll
+    .map(function (l) { return document.getElementById((l.getAttribute('href') || '').slice(1)); })
+    .filter(Boolean);
+
+  if ('IntersectionObserver' in window && observedSections.length) {
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          navLinksAll.forEach(function (l) {
+            l.classList.toggle('active', l.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-18% 0px -70% 0px' });
+    observedSections.forEach(function (sec) { io.observe(sec); });
+  }
+
+  const backTopBtn = document.getElementById('backTopBtn');
+  if (backTopBtn) {
+    window.addEventListener('scroll', function () {
+      backTopBtn.classList.toggle('visible', window.scrollY > 420);
+    });
+    backTopBtn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  applyQuizMask(quizMasked);
+  filterConcepts();
+})();
+
+  </script>
+</body>
+</html>
