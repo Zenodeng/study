@@ -1,0 +1,2774 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IG 中文 · 散文阅读考场答题结构手册</title>
+  <style>
+/* ==========================================================================
+   IG 中文 · 散文阅读考场答题结构手册
+   Design language: 宣纸 / 墨色 / 朱砂 / 黛青 — editorial, print-friendly
+   ========================================================================== */
+
+:root {
+  --bg-page: #F3EEE3;
+  --bg-surface: #FFFDF7;
+  --bg-elevated: #FFF9EC;
+  --bg-subtle: #EFE7D7;
+  --bg-sidebar: #FAF5EA;
+  --bg-code: #F4E6DA;
+
+  --ink: #221C15;
+  --ink-soft: #463C2F;
+  --muted: #776754;
+  --faint: #9B8B75;
+  --line: #E2D5BF;
+  --line-strong: #CCB999;
+
+  --accent: #B23A2B;
+  --accent-deep: #8B2A1E;
+  --accent-soft: #F7E2DA;
+  --accent-line: #E7B7A8;
+
+  --jade: #2F5D62;
+  --jade-soft: #DDEAE6;
+  --jade-line: #B4D2CB;
+
+  --gold: #9E763A;
+  --gold-soft: #F4E8D2;
+  --gold-line: #E2C99F;
+
+  --ok: #2E6B4F;
+  --ok-bg: #E1F0E6;
+  --ok-line: #A9CFB8;
+
+  --shadow-sm: 0 1px 2px rgba(60, 42, 20, 0.06);
+  --shadow-md: 0 6px 18px rgba(60, 42, 20, 0.08);
+  --shadow-lg: 0 16px 40px rgba(60, 42, 20, 0.12);
+
+  --sidebar-w: 274px;
+  --topbar-h: 62px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  --font-serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", Georgia, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+[data-theme="dark"] {
+  --bg-page: #131009;
+  --bg-surface: #1D1811;
+  --bg-elevated: #251F16;
+  --bg-subtle: #2A2318;
+  --bg-sidebar: #18130C;
+  --bg-code: #33271B;
+
+  --ink: #F1E8D9;
+  --ink-soft: #D9CCB7;
+  --muted: #AE9E87;
+  --faint: #86765F;
+  --line: #3A3023;
+  --line-strong: #524534;
+
+  --accent: #E27C61;
+  --accent-deep: #F29A82;
+  --accent-soft: rgba(226, 124, 97, 0.16);
+  --accent-line: rgba(226, 124, 97, 0.38);
+
+  --jade: #82B8B0;
+  --jade-soft: rgba(130, 184, 176, 0.15);
+  --jade-line: rgba(130, 184, 176, 0.36);
+
+  --gold: #D5AF72;
+  --gold-soft: rgba(213, 175, 114, 0.14);
+  --gold-line: rgba(213, 175, 114, 0.34);
+
+  --ok: #86CCA2;
+  --ok-bg: rgba(78, 160, 112, 0.18);
+  --ok-line: rgba(110, 190, 145, 0.4);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.55);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--topbar-h) + 16px); }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  line-height: 1.78;
+  color: var(--ink);
+  background-color: var(--bg-page);
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(178, 58, 43, 0.05), transparent 42%),
+    radial-gradient(circle at 88% 24%, rgba(47, 93, 98, 0.05), transparent 40%),
+    repeating-linear-gradient(0deg, rgba(120, 95, 60, 0.022) 0 1px, transparent 1px 4px);
+  -webkit-font-smoothing: antialiased;
+}
+[data-theme="dark"] body {
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(226, 124, 97, 0.06), transparent 42%),
+    radial-gradient(circle at 88% 24%, rgba(130, 184, 176, 0.05), transparent 40%);
+}
+
+h1, h2, h3, h4 { margin: 0 0 0.5em; font-family: var(--font-serif); font-weight: 700; line-height: 1.35; color: var(--ink); }
+p { margin: 0 0 0.85em; }
+ul, ol { margin: 0 0 0.9em; padding-left: 1.4em; }
+li { margin-bottom: 0.3em; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+strong { color: var(--ink); font-weight: 700; }
+em { font-style: normal; color: var(--accent); font-weight: 600; }
+code { font-family: var(--font-mono); font-size: 0.88em; background: var(--bg-code); color: var(--accent-deep); padding: 1px 6px; border-radius: 4px; }
+button { font-family: inherit; }
+
+.is-hidden { display: none !important; }
+.topic-section.is-search-empty { display: none !important; }
+
+/* ---------- View mode filters ---------- */
+body.mode-template .qt-locate,
+body.mode-template .qt-ammo,
+body.mode-template .qt-warn,
+body.mode-template .qt-example,
+body.mode-template .qt-tags,
+body.mode-template .sample-answer,
+body.mode-template .sample-q,
+body.mode-template .flow-detail { display: none !important; }
+body.mode-template .qt-card { padding-bottom: 10px; }
+body.mode-qtypes .topic-section:not(.sec-qtypes) { display: none !important; }
+body.mode-sample .topic-section:not(.sec-sample) { display: none !important; }
+
+/* ---------- Topbar ---------- */
+.topbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 90;
+  height: var(--topbar-h);
+  display: flex; align-items: center; gap: 14px;
+  padding: 0 18px;
+  background: color-mix(in srgb, var(--bg-surface) 92%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar-left { display: flex; align-items: center; gap: 10px; min-width: 0; flex-shrink: 0; }
+.brand-pill { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.brand-seal {
+  width: 34px; height: 34px; flex-shrink: 0;
+  display: grid; place-items: center;
+  background: var(--jade); color: #FFF8EE;
+  font-family: var(--font-serif); font-size: 19px; font-weight: 700;
+  border-radius: 5px;
+  box-shadow: inset 0 0 0 2px rgba(255, 248, 238, 0.28);
+  transform: rotate(-2deg);
+}
+.brand-text { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
+.brand-title { font-family: var(--font-serif); font-size: 15px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+.brand-sub { font-size: 11px; color: var(--muted); letter-spacing: 0.02em; white-space: nowrap; }
+
+.search-wrap { position: relative; flex: 1 1 260px; max-width: 380px; margin: 0 auto; }
+.search-icon { position: absolute; left: 11px; top: 50%; transform: translateY(-50%); color: var(--faint); font-size: 16px; pointer-events: none; }
+.search-input {
+  width: 100%; height: 36px; padding: 0 32px;
+  border: 1px solid var(--line-strong); border-radius: 999px;
+  background: var(--bg-elevated); color: var(--ink); font-size: 13.5px;
+  outline: none; transition: border-color 0.15s, box-shadow 0.15s;
+}
+.search-input:focus { border-color: var(--jade); box-shadow: 0 0 0 3px var(--jade-soft); }
+.search-input::placeholder { color: var(--faint); }
+.search-clear {
+  position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+  width: 22px; height: 22px; border: 0; border-radius: 50%;
+  background: transparent; color: var(--faint); cursor: pointer; font-size: 12px;
+  display: none;
+}
+.search-wrap.has-value .search-clear { display: block; }
+.search-clear:hover { background: var(--bg-subtle); color: var(--ink); }
+
+.topbar-controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.seg-group { display: flex; background: var(--bg-subtle); border-radius: 999px; padding: 3px; gap: 2px; }
+.seg-btn {
+  border: 0; background: transparent; color: var(--muted);
+  font-size: 12.5px; padding: 5px 11px; border-radius: 999px; cursor: pointer;
+  transition: background 0.15s, color 0.15s; white-space: nowrap;
+}
+.seg-btn:hover { color: var(--ink); }
+.seg-btn.active { background: var(--jade); color: #FFF8EE; font-weight: 600; }
+
+.progress-chip { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.progress-track { width: 62px; height: 6px; border-radius: 999px; background: var(--bg-subtle); overflow: hidden; }
+.progress-fill { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, var(--jade), var(--gold)); transition: width 0.3s ease; }
+
+.icon-btn {
+  display: inline-flex; align-items: center; gap: 5px;
+  height: 34px; padding: 0 10px;
+  border: 1px solid var(--line-strong); border-radius: 8px;
+  background: var(--bg-surface); color: var(--ink-soft);
+  font-size: 12.5px; cursor: pointer; white-space: nowrap;
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+.icon-btn:hover { border-color: var(--jade); color: var(--jade); background: var(--bg-elevated); }
+.icon-btn.active { background: var(--jade); border-color: var(--jade); color: #FFF8EE; }
+.menu-toggle { display: none; }
+
+.search-results-bar {
+  position: fixed; top: var(--topbar-h); left: 0; right: 0; z-index: 85;
+  display: none; align-items: center; justify-content: center; gap: 14px;
+  padding: 8px 16px; font-size: 13px;
+  background: var(--gold-soft); color: var(--ink); border-bottom: 1px solid var(--gold-line);
+}
+.search-results-bar.show { display: flex; }
+
+/* ---------- Layout ---------- */
+.app-layout { display: flex; padding-top: var(--topbar-h); }
+.sidebar {
+  position: fixed; top: var(--topbar-h); left: 0; bottom: 0; z-index: 80;
+  width: var(--sidebar-w);
+  overflow-y: auto;
+  padding: 18px 14px 28px;
+  background: var(--bg-sidebar);
+  border-right: 1px solid var(--line);
+}
+.nav-unit { margin-bottom: 12px; }
+.nav-unit-btn {
+  width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 6px;
+  padding: 7px 8px; border: 0; background: transparent; cursor: pointer;
+  font-family: var(--font-serif); font-size: 13.5px; font-weight: 700; color: var(--ink);
+  text-align: left;
+}
+.nav-unit-title { display: inline-flex; align-items: center; gap: 8px; }
+.nav-unit-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+.nav-chevron { color: var(--faint); font-size: 11px; transition: transform 0.15s; }
+.nav-unit.collapsed .nav-chevron { transform: rotate(-90deg); }
+.nav-unit.collapsed .nav-links { display: none; }
+.nav-links { list-style: none; margin: 2px 0 0; padding: 0 0 0 6px; }
+.nav-links li { margin: 0; }
+.nav-link {
+  display: flex; align-items: center; justify-content: space-between; gap: 6px;
+  padding: 5px 10px 5px 14px; margin: 1px 0;
+  border-left: 2px solid transparent; border-radius: 0 6px 6px 0;
+  font-size: 12.5px; color: var(--muted); line-height: 1.45;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.nav-link b { color: var(--accent); font-family: var(--font-serif); font-size: 11.5px; margin-right: 3px; }
+.nav-link:hover { background: var(--bg-subtle); color: var(--ink); text-decoration: none; }
+.nav-link.active { background: var(--jade-soft); color: var(--jade); border-left-color: var(--jade); font-weight: 600; }
+.nav-done-mark { font-size: 11px; color: var(--ok); opacity: 0; transition: opacity 0.15s; }
+.nav-link.is-done .nav-done-mark { opacity: 1; }
+
+.sidebar-note {
+  margin: 18px 6px 0; padding: 12px 12px 8px;
+  background: var(--bg-elevated); border: 1px dashed var(--line-strong); border-radius: var(--radius-md);
+  font-size: 12px; color: var(--muted); line-height: 1.65;
+}
+.sidebar-note-title { margin: 0 0 6px; font-family: var(--font-serif); font-weight: 700; color: var(--ink); font-size: 12.5px; }
+.sidebar-note ol { margin: 0; padding-left: 1.2em; }
+.sidebar-note li { margin-bottom: 4px; }
+
+.main-content { flex: 1; min-width: 0; margin-left: var(--sidebar-w); padding: 26px 30px 60px; }
+.content-inner { max-width: 1080px; margin: 0 auto; }
+
+/* ---------- Hero ---------- */
+.hero-card {
+  position: relative; overflow: hidden;
+  padding: 38px 40px 30px;
+  background: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+.hero-card::before {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(135deg, transparent 0 62%, var(--jade-soft) 62% 100%);
+  opacity: 0.6; pointer-events: none;
+}
+.hero-card::after {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  background: linear-gradient(90deg, var(--jade) 0 25%, var(--gold) 25% 50%, var(--accent) 50% 75%, var(--line-strong) 75% 100%);
+}
+.hero-ornament {
+  position: absolute; right: 34px; top: 26px;
+  width: 78px; height: 78px; display: grid; place-items: center;
+  font-family: var(--font-serif); font-size: 44px; font-weight: 700;
+  color: var(--jade); opacity: 0.16;
+  border: 3px solid var(--jade); border-radius: 10px;
+  transform: rotate(4deg);
+}
+.hero-eyebrow { margin: 0 0 8px; font-size: 12.5px; letter-spacing: 0.14em; color: var(--jade); font-weight: 600; }
+.hero-card h1 { position: relative; margin: 0 0 6px; font-size: clamp(27px, 3.4vw, 40px); letter-spacing: 0.03em; }
+.hero-lead { position: relative; margin: 0 0 12px; font-family: var(--font-serif); font-size: 18px; color: var(--accent-deep); font-weight: 600; }
+.hero-sub { position: relative; max-width: 880px; font-size: 14.5px; color: var(--ink-soft); margin-bottom: 16px; }
+.hero-badges { position: relative; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+.hero-pill {
+  display: inline-block; padding: 4px 12px; border-radius: 999px;
+  font-size: 12px; font-weight: 600;
+  background: var(--bg-elevated); color: var(--ink-soft);
+  border: 1px solid var(--line-strong);
+}
+.hero-pill:nth-child(1) { background: var(--jade-soft); border-color: var(--jade-line); color: var(--jade); }
+.hero-pill:nth-child(2) { background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent-deep); }
+.hero-pill:nth-child(3) { background: var(--gold-soft); border-color: var(--gold-line); color: var(--gold); }
+
+.unit-grid { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.unit-tile {
+  display: block; padding: 12px 14px;
+  background: var(--bg-elevated); border: 1px solid var(--line);
+  border-radius: var(--radius-md); color: var(--ink);
+  transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+.unit-tile:hover { transform: translateY(-2px); border-color: var(--jade); box-shadow: var(--shadow-sm); text-decoration: none; }
+.unit-tile-num { font-size: 10.5px; letter-spacing: 0.1em; color: var(--jade); font-weight: 700; }
+.unit-tile-title { font-family: var(--font-serif); font-size: 15px; font-weight: 700; margin: 2px 0 1px; }
+.unit-tile-desc { font-size: 12px; color: var(--muted); line-height: 1.5; }
+
+/* ---------- Sections ---------- */
+.topic-section { margin-top: 34px; scroll-margin-top: calc(var(--topbar-h) + 18px); }
+.section-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+.section-kicker { margin: 0 0 4px; font-size: 11.5px; letter-spacing: 0.16em; font-weight: 700; color: var(--jade); text-transform: uppercase; }
+.section-title { margin: 0 0 4px; font-size: clamp(22px, 2.6vw, 29px); letter-spacing: 0.02em; }
+.section-lead { margin: 0; font-size: 14px; color: var(--muted); max-width: 820px; }
+.section-head-actions { flex-shrink: 0; padding-top: 6px; }
+
+.master-btn {
+  display: inline-flex; align-items: center; gap: 5px;
+  height: 32px; padding: 0 11px;
+  border: 1px solid var(--line-strong); border-radius: 999px;
+  background: var(--bg-surface); color: var(--muted);
+  font-size: 12px; cursor: pointer; white-space: nowrap;
+  transition: all 0.15s;
+}
+.master-btn:hover { border-color: var(--jade); color: var(--jade); }
+.master-btn.is-mastered { background: var(--ok-bg); border-color: var(--ok-line); color: var(--ok); font-weight: 600; }
+
+/* ---------- Callouts ---------- */
+.callout {
+  margin: 14px 0; padding: 13px 16px;
+  background: var(--bg-elevated); border: 1px solid var(--line);
+  border-left: 4px solid var(--gold); border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  font-size: 14px;
+}
+.callout-title { font-family: var(--font-serif); font-weight: 700; margin-bottom: 4px; color: var(--ink); }
+.callout p:last-child, .callout ul:last-child, .callout ol:last-child { margin-bottom: 0; }
+.callout.deep-dive { border-left-color: var(--jade); background: var(--jade-soft); }
+.callout.tip { border-left-color: var(--gold); background: var(--gold-soft); }
+.callout.warn { border-left-color: var(--accent); background: var(--accent-soft); }
+.callout.example { border-left-color: var(--ok); background: var(--ok-bg); }
+
+/* ---------- Flow steps ---------- */
+.flow-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 14px 0; }
+.flow-card {
+  position: relative; padding: 14px 13px 12px;
+  background: var(--bg-surface); border: 1px solid var(--line); border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+.flow-card::before {
+  content: attr(data-step);
+  position: absolute; top: -10px; left: 12px;
+  width: 24px; height: 24px; display: grid; place-items: center;
+  border-radius: 50%; background: var(--jade); color: #FFF8EE;
+  font-family: var(--font-serif); font-size: 12.5px; font-weight: 700;
+}
+.flow-card h4 { margin: 8px 0 4px; font-size: 14.5px; }
+.flow-card p { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.62; }
+.flow-card .flow-time { display: inline-block; margin-top: 6px; font-size: 10.5px; font-weight: 700; color: var(--accent); letter-spacing: 0.04em; }
+
+.genre-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 12px 0; }
+.genre-card { padding: 12px 14px; background: var(--bg-surface); border: 1px solid var(--line); border-radius: var(--radius-md); }
+.genre-card h4 { margin: 0 0 4px; font-size: 14.5px; color: var(--jade); }
+.genre-card p { margin: 0; font-size: 13px; color: var(--ink-soft); line-height: 1.65; }
+.genre-card .genre-tags { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 5px; }
+
+/* ---------- Tables ---------- */
+.table-wrap { overflow-x: auto; margin: 12px 0 18px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--bg-surface); }
+.data-table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.6; }
+.data-table th {
+  background: var(--bg-subtle); color: var(--ink); font-weight: 700;
+  padding: 9px 10px; text-align: left; border-bottom: 1px solid var(--line-strong);
+  white-space: nowrap; font-family: var(--font-serif); font-size: 13px;
+}
+.data-table td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; color: var(--ink-soft); }
+.data-table tr:last-child td { border-bottom: 0; }
+.data-table tbody tr:hover { background: var(--bg-elevated); }
+.data-table td:first-child { font-family: var(--font-serif); font-weight: 700; color: var(--jade); white-space: nowrap; }
+.data-table td a { font-weight: 700; }
+.data-table tr.is-hidden { display: none; }
+.table-note { font-size: 12px; color: var(--faint); margin-top: -10px; }
+
+/* ---------- Qtype cards ---------- */
+.qtype-list { display: flex; flex-direction: column; gap: 18px; }
+.qt-card {
+  display: flex; flex-direction: column;
+  padding: 20px 22px 16px;
+  background: var(--bg-surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm); scroll-margin-top: calc(var(--topbar-h) + 18px);
+  break-inside: avoid;
+}
+/* Visual order: ① 审题定位 → ② 答题结构 → ③ 模板句 → ④ 术语弹药 → ⑤ 避坑 */
+.qt-card > .qt-head { order: 1; }
+.qt-card > .qt-tags { order: 2; }
+.qt-card > .qt-grid { display: contents; }
+.qt-card > .qt-grid > .qt-locate { order: 3; margin: 4px 0 8px; }
+.qt-card > .qt-grid > .qt-warn { order: 7; margin: 0 0 8px; }
+.qt-card > .qt-structure { order: 4; }
+.qt-card > .qt-template { order: 5; }
+.qt-card > .qt-block.qt-ammo { order: 6; margin: 2px 0 8px; }
+.qt-card > .qt-example { order: 8; }
+.qt-card.is-mastered { border-color: var(--ok-line); }
+.qt-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 8px; }
+.qt-num {
+  flex-shrink: 0; width: 44px; height: 44px;
+  display: grid; place-items: center;
+  font-family: var(--font-serif); font-size: 18px; font-weight: 700;
+  color: #FFF8EE; background: var(--jade);
+  border-radius: 8px 8px 8px 2px;
+  box-shadow: inset 0 0 0 2px rgba(255, 248, 238, 0.22);
+}
+.qt-card[data-cat="appreciate"] .qt-num { background: var(--accent); }
+.qt-card[data-cat="structure"] .qt-num { background: var(--gold); }
+.qt-card[data-cat="theme"] .qt-num { background: #6B4E7A; }
+.qt-card[data-cat="inquiry"] .qt-num { background: var(--ink-soft); }
+.qt-title-wrap { flex: 1; min-width: 0; }
+.qt-title-wrap h3 { margin: 0 0 2px; font-size: 21px; letter-spacing: 0.02em; }
+.qt-ask { margin: 0; font-size: 13px; color: var(--muted); }
+.qt-ask b { color: var(--accent-deep); font-weight: 600; }
+.qt-head .master-btn { flex-shrink: 0; margin-top: 4px; }
+.qt-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 10px; }
+.tag {
+  display: inline-block; padding: 2px 9px; border-radius: 999px;
+  font-size: 11.5px; font-weight: 600;
+  background: var(--jade-soft); color: var(--jade); border: 1px solid var(--jade-line);
+}
+.tag.accent { background: var(--accent-soft); color: var(--accent-deep); border-color: var(--accent-line); }
+.tag.gold { background: var(--gold-soft); color: var(--gold); border-color: var(--gold-line); }
+.tag.plain { background: var(--bg-elevated); color: var(--muted); border-color: var(--line); }
+
+.qt-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 8px 0; }
+.qt-block { padding: 11px 13px; background: var(--bg-elevated); border: 1px solid var(--line); border-radius: var(--radius-md); }
+.qt-block h4 { margin: 0 0 5px; font-size: 13.5px; color: var(--jade); letter-spacing: 0.02em; }
+.qt-block ul, .qt-block ol { margin: 0; padding-left: 1.25em; font-size: 13px; color: var(--ink-soft); line-height: 1.68; }
+.qt-block li { margin-bottom: 4px; }
+.qt-block li:last-child { margin-bottom: 0; }
+.qt-block b { color: var(--ink); }
+
+.qt-structure { margin: 8px 0; padding: 12px 14px; background: var(--bg-surface); border: 1px solid var(--jade-line); border-radius: var(--radius-md); }
+.qt-structure h4 { margin: 0 0 6px; font-size: 13.5px; color: var(--jade); }
+.qt-structure ol { margin: 0; padding-left: 0; list-style: none; counter-reset: qlayer; }
+.qt-structure li {
+  position: relative; padding: 5px 8px 5px 34px; margin-bottom: 5px;
+  font-size: 13.5px; color: var(--ink-soft); line-height: 1.65;
+  background: var(--bg-elevated); border-radius: 6px;
+}
+.qt-structure li::before {
+  counter-increment: qlayer; content: counter(qlayer);
+  position: absolute; left: 8px; top: 6px;
+  width: 20px; height: 20px; display: grid; place-items: center;
+  border-radius: 50%; background: var(--jade); color: #FFF8EE;
+  font-size: 11px; font-weight: 700; font-family: var(--font-serif);
+}
+.qt-structure li b { color: var(--ink); }
+.qt-structure li .layer-tag {
+  display: inline-block; margin-right: 5px; padding: 0 6px;
+  font-size: 10.5px; font-weight: 700; color: var(--jade);
+  background: var(--jade-soft); border-radius: 4px;
+}
+
+.qt-template {
+  margin: 8px 0 10px; padding: 12px 14px;
+  background: linear-gradient(135deg, var(--accent-soft), var(--bg-elevated));
+  border: 1px solid var(--accent-line); border-radius: var(--radius-md);
+}
+.qt-template-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 4px; }
+.qt-template h4 { margin: 0; font-size: 13.5px; color: var(--accent-deep); }
+.qt-template p { margin: 0; font-size: 13.5px; color: var(--ink); line-height: 1.78; }
+.qt-template p b { color: var(--accent-deep); }
+.copy-btn {
+  flex-shrink: 0; border: 1px solid var(--accent-line); background: var(--bg-surface); color: var(--accent-deep);
+  font-size: 11.5px; padding: 3px 10px; border-radius: 999px; cursor: pointer; transition: all 0.15s;
+}
+.copy-btn:hover { background: var(--accent); border-color: var(--accent); color: #FFF8EE; }
+.copy-btn.copied { background: var(--ok-bg); border-color: var(--ok-line); color: var(--ok); }
+
+.qt-ammo .tag-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px; }
+.qt-ammo .tag { font-size: 11.5px; }
+.qt-warn { border-color: var(--accent-line); background: var(--accent-soft); }
+.qt-warn h4 { color: var(--accent-deep); }
+
+.qt-example { margin-top: 8px; border-top: 1px dashed var(--line); padding-top: 8px; }
+.qt-example summary { cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--jade); }
+.qt-example[open] summary { margin-bottom: 6px; }
+.qt-example .ex-body { padding: 9px 12px; background: var(--bg-elevated); border-left: 3px solid var(--gold); border-radius: 0 6px 6px 0; font-size: 13px; color: var(--ink-soft); line-height: 1.72; }
+.qt-example .ex-body p { margin: 0 0 5px; }
+.qt-example .ex-body p:last-child { margin-bottom: 0; }
+.qt-example .ex-body .score { display: inline-block; margin-left: 4px; padding: 0 5px; font-size: 11px; font-weight: 700; color: var(--accent-deep); background: var(--accent-soft); border-radius: 4px; }
+
+/* ---------- Ammo / wordbank ---------- */
+.ammo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 12px 0; }
+.ammo-card { padding: 14px 16px; background: var(--bg-surface); border: 1px solid var(--line); border-radius: var(--radius-md); break-inside: avoid; }
+.ammo-card h4 { margin: 0 0 4px; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+.ammo-card .ammo-when { margin: 0 0 8px; font-size: 12px; color: var(--faint); }
+.ammo-card ul { margin: 0; padding-left: 1.2em; font-size: 13px; color: var(--ink-soft); line-height: 1.7; }
+.ammo-card li b { color: var(--jade); }
+
+.wordbank { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 14px; }
+.wordbank span {
+  padding: 3px 10px; border-radius: 6px; font-size: 12.5px;
+  background: var(--bg-elevated); border: 1px solid var(--line); color: var(--ink-soft);
+}
+.wordbank-title { margin: 12px 0 2px; font-size: 14px; color: var(--jade); }
+
+/* ---------- Sample essay ---------- */
+.sample-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; margin-top: 12px; }
+.sample-essay {
+  padding: 22px 24px; background: var(--bg-surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm); position: sticky; top: calc(var(--topbar-h) + 14px);
+  max-height: calc(100vh - var(--topbar-h) - 34px); overflow-y: auto;
+}
+.sample-essay h3 { margin: 0 0 2px; font-size: 22px; text-align: center; letter-spacing: 0.08em; }
+.sample-essay .essay-meta { text-align: center; font-size: 12px; color: var(--faint); margin-bottom: 12px; }
+.sample-essay p { font-family: var(--font-serif); font-size: 14.5px; line-height: 1.95; color: var(--ink-soft); text-indent: 2em; margin-bottom: 0.7em; }
+.sample-essay p .pnum { display: inline-block; width: 1.4em; margin-left: -1.4em; text-indent: 0; color: var(--accent); font-family: var(--font-sans); font-size: 11px; font-weight: 700; vertical-align: super; }
+.sample-qa { display: flex; flex-direction: column; gap: 14px; }
+.sample-q { padding: 14px 16px; background: var(--bg-surface); border: 1px solid var(--line); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); break-inside: avoid; }
+.sample-q .sq-head { display: flex; align-items: baseline; gap: 8px; margin-bottom: 4px; }
+.sample-q .sq-num { font-family: var(--font-serif); font-weight: 700; color: var(--accent); font-size: 14px; white-space: nowrap; }
+.sample-q .sq-stem { margin: 0; font-size: 14px; font-weight: 600; color: var(--ink); line-height: 1.65; }
+.sample-q .sq-type { display: inline-block; margin: 4px 0 6px; padding: 1px 8px; font-size: 11px; font-weight: 600; color: var(--jade); background: var(--jade-soft); border: 1px solid var(--jade-line); border-radius: 999px; }
+.sample-answer { margin-top: 6px; padding: 10px 12px; background: var(--bg-elevated); border-left: 3px solid var(--jade); border-radius: 0 6px 6px 0; font-size: 13px; color: var(--ink-soft); line-height: 1.75; }
+.sample-answer .sa-label { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: var(--jade); margin-bottom: 3px; }
+.sample-answer p { margin: 0 0 5px; }
+.sample-answer p:last-child { margin-bottom: 0; }
+.sample-answer .pt { color: var(--accent-deep); font-weight: 600; }
+.sample-answer .score { display: inline-block; margin-left: 4px; padding: 0 5px; font-size: 11px; font-weight: 700; color: var(--accent-deep); background: var(--accent-soft); border-radius: 4px; }
+
+/* ---------- Checklist ---------- */
+.check-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.check-card { padding: 14px 16px; background: var(--bg-surface); border: 1px solid var(--line); border-radius: var(--radius-md); break-inside: avoid; }
+.check-card h4 { margin: 0 0 6px; font-size: 15px; color: var(--jade); }
+.check-card ul, .check-card ol { margin: 0; padding-left: 1.2em; font-size: 13px; color: var(--ink-soft); line-height: 1.72; }
+.check-card li { margin-bottom: 4px; }
+.check-card li b { color: var(--ink); }
+.check-card.warn-card { border-color: var(--accent-line); background: var(--accent-soft); }
+.check-card.warn-card h4 { color: var(--accent-deep); }
+
+/* ---------- Pager & footer ---------- */
+.chapter-pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin: 34px 0 0; }
+.pager-btn {
+  display: inline-block; padding: 9px 16px;
+  border: 1px solid var(--line-strong); border-radius: 10px;
+  background: var(--bg-surface); color: var(--ink-soft); font-size: 13px;
+  transition: all 0.15s;
+}
+.pager-btn:hover { border-color: var(--jade); color: var(--jade); text-decoration: none; }
+.pager-btn.primary { background: var(--jade); border-color: var(--jade); color: #FFF8EE; }
+.pager-btn.primary:hover { background: var(--jade); color: #FFF8EE; }
+.page-footer { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12px; color: var(--faint); text-align: center; }
+.page-footer p { margin: 0 0 3px; }
+.footer-note { opacity: 0.85; }
+
+.back-top-btn {
+  position: fixed; right: 22px; bottom: 22px; z-index: 70;
+  width: 42px; height: 42px; border-radius: 50%;
+  border: 1px solid var(--line-strong); background: var(--bg-surface); color: var(--jade);
+  font-size: 18px; cursor: pointer; box-shadow: var(--shadow-md);
+  opacity: 0; pointer-events: none; transition: opacity 0.2s, transform 0.2s;
+}
+.back-top-btn.show { opacity: 1; pointer-events: auto; }
+.back-top-btn:hover { transform: translateY(-2px); border-color: var(--jade); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1240px) {
+  .brand-sub { display: none; }
+  .progress-chip { display: none; }
+}
+@media (max-width: 1080px) {
+  .flow-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sample-layout { grid-template-columns: 1fr; }
+  .sample-essay { position: static; max-height: none; }
+  .topbar-controls .btn-label { display: none; }
+}
+@media (max-width: 980px) {
+  .menu-toggle { display: inline-flex; }
+  .sidebar { transform: translateX(-100%); transition: transform 0.22s ease; box-shadow: var(--shadow-lg); }
+  .sidebar.open { transform: translateX(0); }
+  .main-content { margin-left: 0; padding: 18px 16px 50px; }
+  .search-wrap { max-width: none; }
+  .seg-group { display: none; }
+  .hero-card { padding: 26px 20px 20px; }
+  .hero-ornament { display: none; }
+  .unit-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .qt-grid, .genre-grid, .ammo-grid, .check-grid { grid-template-columns: 1fr; }
+  .qt-card { padding: 16px 14px 12px; }
+  .qt-head { flex-wrap: wrap; }
+  .qt-head .master-btn { margin-top: 0; }
+}
+@media (max-width: 640px) {
+  .topbar { gap: 6px; padding: 0 8px; }
+  .brand-seal { width: 30px; height: 30px; font-size: 16px; }
+  .brand-text { display: none; }
+  .search-wrap { flex: 1 1 84px; min-width: 64px; }
+  .search-input { padding: 0 26px; font-size: 12px; }
+  .search-icon { left: 8px; font-size: 14px; }
+  #toggleAllDetails, #printBtn { display: none; }
+  .unit-grid { grid-template-columns: 1fr; }
+  .flow-grid { grid-template-columns: 1fr; }
+  .section-head { flex-direction: column; }
+}
+
+/* ---------- Print ---------- */
+@media print {
+  :root { --bg-page: #FFFFFF; --bg-surface: #FFFFFF; --bg-elevated: #FFFFFF; --bg-subtle: #F2F2F2; }
+  body { background: #FFFFFF !important; font-size: 11pt; }
+  .topbar, .sidebar, .search-results-bar, .back-top-btn, .chapter-pager,
+  .master-btn, .copy-btn, .section-head-actions, .sidebar-note { display: none !important; }
+  .app-layout { display: block; padding-top: 0; }
+  .main-content { margin-left: 0; padding: 0; }
+  .content-inner { max-width: none; }
+  .hero-card { box-shadow: none; border: 1px solid #999; }
+  .topic-section { margin-top: 18pt; }
+  .qt-card, .sample-q, .ammo-card, .check-card, .flow-card, .genre-card, .sample-essay { break-inside: avoid; page-break-inside: avoid; box-shadow: none; }
+  .sample-layout { display: block; }
+  .sample-essay { max-height: none; overflow: visible; margin-bottom: 12pt; }
+  .qt-example { display: block; }
+  .qt-example > * { display: block; }
+  .qt-example .ex-body { display: block !important; }
+  a { color: inherit; text-decoration: none; }
+}
+
+/* ---------- Formula box & steps ---------- */
+.formula-box {
+  margin: 14px 0 16px; padding: 14px 18px;
+  background: linear-gradient(135deg, var(--jade-soft), var(--bg-elevated));
+  border: 1px solid var(--jade-line); border-radius: var(--radius-md);
+  font-size: 15px; color: var(--ink); line-height: 1.8;
+}
+.formula-box .formula-label { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: var(--jade); margin-bottom: 4px; }
+.formula-box b { color: var(--jade); }
+
+.steps { counter-reset: step; list-style: none; padding-left: 0; margin: 12px 0 16px; }
+.steps li {
+  position: relative; padding: 9px 13px 9px 44px; margin-bottom: 8px;
+  background: var(--bg-surface); border: 1px solid var(--line); border-radius: var(--radius-md);
+  font-size: 13.5px; color: var(--ink-soft); line-height: 1.68;
+}
+.steps li::before {
+  counter-increment: step; content: counter(step);
+  position: absolute; left: 11px; top: 10px;
+  width: 23px; height: 23px; display: grid; place-items: center;
+  border-radius: 50%; background: var(--jade); color: #FFF8EE;
+  font-size: 12px; font-weight: 700; font-family: var(--font-serif);
+}
+.steps li b { color: var(--ink); }
+
+/* ---------- Sample essay paragraph numbers ---------- */
+.sample-essay p { text-indent: 0; }
+.sample-essay p .pnum {
+  display: inline-block; margin: 0 5px 0 0; padding: 0 5px;
+  font-family: var(--font-sans); font-size: 10.5px; font-weight: 700;
+  color: var(--accent); background: var(--accent-soft); border-radius: 4px;
+  vertical-align: 2px; line-height: 1.5;
+}
+.sample-q .sq-type { text-decoration: none; }
+.sample-q .sq-type:hover { text-decoration: underline; }
+
+  </style>
+</head>
+<body data-chapter-code="IG_CHI_PROSE_EXAM">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="展开目录">☰ 目录</button>
+      <div class="brand-pill">
+        <span class="brand-seal">散</span>
+        <div class="brand-text">
+          <span class="brand-title">散文阅读 · 考场答题结构</span>
+          <span class="brand-sub">16 类题型 · 看到就会写</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <span class="search-icon">⌕</span>
+      <input type="search" id="searchInput" class="search-input" placeholder="搜题型、题干关键词、术语、模板句…" autocomplete="off" />
+      <button type="button" class="search-clear" id="searchClear" title="清空搜索">✕</button>
+    </div>
+
+    <div class="topbar-controls">
+      <div class="seg-group" role="group" aria-label="内容视图筛选">
+        <button type="button" class="seg-btn active" data-view-mode="all">全部</button>
+        <button type="button" class="seg-btn" data-view-mode="template">只背模板</button>
+        <button type="button" class="seg-btn" data-view-mode="qtypes">题型</button>
+        <button type="button" class="seg-btn" data-view-mode="sample">示范</button>
+      </div>
+
+      <div class="progress-chip" title="本手册 21 个学习单元掌握进度">
+        <span id="progressText">0/21</span>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+
+      <button type="button" class="icon-btn" id="toggleAllDetails" title="展开或收起全部示例"><span>▤</span><span class="btn-label">展开示例</span></button>
+      <button type="button" class="icon-btn" id="themeToggle" title="切换亮色/暗色主题"><span id="themeIcon">☾</span><span class="btn-label">主题</span></button>
+      <button type="button" class="icon-btn" id="printBtn" title="打印或导出 PDF"><span>⎙</span><span class="btn-label">打印</span></button>
+    </div>
+  </header>
+
+  <div class="search-results-bar" id="searchBar">
+    <span id="searchSummary">找到 0 个匹配项</span>
+    <button type="button" class="icon-btn" id="searchResetBtn">重置过滤</button>
+  </div>
+
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar" aria-label="散文答题结构导航">
+      <div class="nav-unit">
+        <button class="nav-unit-btn" type="button">
+          <span class="nav-unit-title"><span class="nav-unit-dot" style="background: var(--accent);"></span>一、读文流程与总公式</span>
+          <span class="nav-chevron">▾</span>
+        </button>
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#sec-flow"><span>散文读文 3 分钟流程</span></a></li>
+          <li><a class="nav-link" href="#sec-formula"><span>考场答题总公式</span></a></li>
+          <li><a class="nav-link" href="#sec-index"><span>16 类题型速查表</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-unit">
+        <button class="nav-unit-btn" type="button">
+          <span class="nav-unit-title"><span class="nav-unit-dot" style="background: var(--jade);"></span>二、16 类题型答题结构</span>
+          <span class="nav-chevron">▾</span>
+        </button>
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#qt-01"><span><b>01</b> 内容理解与概括</span></a></li>
+          <li><a class="nav-link" href="#qt-02"><span><b>02</b> 重要句子含义理解</span></a></li>
+          <li><a class="nav-link" href="#qt-03"><span><b>03</b> 词句赏析（修辞/手法）</span></a></li>
+          <li><a class="nav-link" href="#qt-04"><span><b>04</b> 炼字 / 替换 / 删去</span></a></li>
+          <li><a class="nav-link" href="#qt-05"><span><b>05</b> 段落作用（首/中/尾）</span></a></li>
+          <li><a class="nav-link" href="#qt-06"><span><b>06</b> 标题含义与作用</span></a></li>
+          <li><a class="nav-link" href="#qt-07"><span><b>07</b> 线索与行文思路</span></a></li>
+          <li><a class="nav-link" href="#qt-08"><span><b>08</b> 景物 / 物象描写作用</span></a></li>
+          <li><a class="nav-link" href="#qt-09"><span><b>09</b> 抒情方式 / 情感主旨</span></a></li>
+          <li><a class="nav-link" href="#qt-10"><span><b>10</b> 人物形象 / 写人作用</span></a></li>
+          <li><a class="nav-link" href="#qt-11"><span><b>11</b> 表现手法 / 艺术特色</span></a></li>
+          <li><a class="nav-link" href="#qt-12"><span><b>12</b> 语言风格 / 语言特色</span></a></li>
+          <li><a class="nav-link" href="#qt-13"><span><b>13</b> 结尾作用 / 结尾妙处</span></a></li>
+          <li><a class="nav-link" href="#qt-14"><span><b>14</b> 叙述顺序 / 详略 / 时空</span></a></li>
+          <li><a class="nav-link" href="#qt-15"><span><b>15</b> 夹叙夹议 / 议论句作用</span></a></li>
+          <li><a class="nav-link" href="#qt-16"><span><b>16</b> 探究 / 开放 / 启示</span></a></li>
+        </ul>
+      </div>
+
+      <div class="nav-unit">
+        <button class="nav-unit-btn" type="button">
+          <span class="nav-unit-title"><span class="nav-unit-dot" style="background: var(--gold);"></span>三、弹药库与整篇示范</span>
+          <span class="nav-chevron">▾</span>
+        </button>
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#sec-ammo"><span>散文术语弹药库</span></a></li>
+          <li><a class="nav-link" href="#sec-wordbank"><span>风格词 / 情感词 / 效果词</span></a></li>
+          <li><a class="nav-link" href="#sec-sample"><span>整篇示范《老屋的灯》7 题</span></a></li>
+          <li><a class="nav-link" href="#sec-checklist"><span>考前 10 分钟清单</span></a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-note">
+        <p class="sidebar-note-title">考场使用顺序</p>
+        <ol>
+          <li>读文前先看<strong>速查表</strong>，记住 16 类题型。</li>
+          <li>看到题干 → 定位<strong>题型编号</strong> → 按卡片里的「分层结构」逐层写。</li>
+          <li>模板句直接填文本内容，<strong>每层都要有原文依据</strong>。</li>
+          <li>最后用<strong>考前清单</strong>检查漏点与术语。</li>
+        </ol>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="content-inner">
+        <section class="hero-card" id="top">
+          <div class="hero-ornament" aria-hidden="true">散</div>
+          <p class="hero-eyebrow">IGCSE / IG 中文 · 散文阅读专项</p>
+          <h1>散文阅读 · 考场答题结构手册</h1>
+          <p class="hero-lead">看到题型 → 分几层 → 每层写什么 → 用哪个术语 → 直接套句</p>
+          <p class="hero-sub">
+            把《文学术语手册》散文卷 <strong>20–30</strong> 与教学主线四讲（<strong>文体 · 时间与空间 · 人物 · 情节结构</strong>）压缩成 <strong>16 类题型的「考场答题流水线」</strong>：每类题型配「题干识别 + 审题定位 + 分层结构 + 可复制模板句 + 术语弹药 + 避坑 + 微型示例」，并附原创散文《老屋的灯》的 7 题满分示范与考前 10 分钟清单。
+          </p>
+          <div class="hero-badges">
+            <span class="hero-pill">16 类题型</span>
+            <span class="hero-pill">21 个得分结构</span>
+            <span class="hero-pill">40+ 可复制模板句</span>
+            <span class="hero-pill">1 篇 7 题全解</span>
+            <span class="hero-pill">可打印</span>
+          </div>
+          <div class="unit-grid">
+            <a class="unit-tile" href="#sec-flow">
+              <div class="unit-tile-num">模块 01</div>
+              <div class="unit-tile-title">读文流程</div>
+              <div class="unit-tile-desc">3 分钟找到「神」与线索</div>
+            </a>
+            <a class="unit-tile" href="#sec-index">
+              <div class="unit-tile-num">模块 02</div>
+              <div class="unit-tile-title">题型速查</div>
+              <div class="unit-tile-desc">16 类题型一表定位</div>
+            </a>
+            <a class="unit-tile" href="#qt-01">
+              <div class="unit-tile-num">模块 03</div>
+              <div class="unit-tile-title">答题结构</div>
+              <div class="unit-tile-desc">16 张卡片 · 分层 + 模板句</div>
+            </a>
+            <a class="unit-tile" href="#sec-ammo">
+              <div class="unit-tile-num">模块 04</div>
+              <div class="unit-tile-title">术语弹药</div>
+              <div class="unit-tile-desc">5 组术语 + 易混对</div>
+            </a>
+            <a class="unit-tile" href="#sec-sample">
+              <div class="unit-tile-num">模块 05</div>
+              <div class="unit-tile-title">整篇示范</div>
+              <div class="unit-tile-desc">《老屋的灯》7 题全解</div>
+            </a>
+            <a class="unit-tile" href="#sec-checklist">
+              <div class="unit-tile-num">模块 06</div>
+              <div class="unit-tile-title">考前清单</div>
+              <div class="unit-tile-desc">10 分钟检查与时间分配</div>
+            </a>
+          </div>
+        </section>
+
+        <div id="emptySearchNotice" class="callout deep-dive" style="display: none;">
+          <div class="callout-title">未找到匹配内容</div>
+          <p style="margin-bottom: 0;">请尝试更换关键词（如「标题」「线索」「借景抒情」「作用」），或点击右上角「重置过滤」恢复显示。</p>
+        </div>
+
+      <section class="topic-section" id="sec-flow">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Part 01 · Read the Prose in 3 Minutes</p>
+            <h2 class="section-title">散文读文 3 分钟流程</h2>
+            <p class="section-lead">散文的本质是<strong>「形散神聚」</strong>：<strong>形</strong> = 景、物、人、事、细节；<strong>神</strong> = 情、志、理。考场读文不是逐字读懂，而是用 3 分钟找到「神」在哪里、哪些「形」可以出题。</p>
+          </div>
+          <div class="section-head-actions">
+            <button type="button" class="master-btn" data-master-id="sec-flow"><span>○</span><span>标记已掌握</span></button>
+          </div>
+        </div>
+
+        <div class="flow-grid">
+          <div class="flow-card" data-step="1">
+            <h4>看标题</h4>
+            <p>标题是线索、对象、情感还是悬念？圈出关键词，预判散文类型（写景 / 托物 / 写人 / 议论）。</p>
+            <span class="flow-time">约 20 秒</span>
+          </div>
+          <div class="flow-card" data-step="2">
+            <h4>标段序 · 圈线索</h4>
+            <p>给每段标号；圈出反复出现的物、景、人、情（灯、背影、雨、故乡……）——反复出现的就是线索。</p>
+            <span class="flow-time">约 40 秒</span>
+          </div>
+          <div class="flow-card" data-step="3">
+            <h4>划情语</h4>
+            <p>用横线划出抒情句、议论句、独白句、转折句。这些是「神」的直接出口，也是主旨题、作用题的答案来源。</p>
+            <span class="flow-time">约 40 秒</span>
+          </div>
+          <div class="flow-card" data-step="4">
+            <h4>定类型 · 标手法</h4>
+            <p>判断四种散文类型之一；在旁边标出明显手法：欲扬先抑、对比、衬托、象征、通感、反复、细节描写。</p>
+            <span class="flow-time">约 40 秒</span>
+          </div>
+          <div class="flow-card" data-step="5">
+            <h4>读题干 · 回文定位</h4>
+            <p>先读题，圈题干关键词，回原文找定位句；看分值决定写几层（2 分 2 点，4 分 2–3 层，6 分 3–4 层）。</p>
+            <span class="flow-time">约 40 秒</span>
+          </div>
+        </div>
+
+        <h3 style="font-family: var(--font-serif); font-size: 20px; margin: 20px 0 8px;">散文四种类型：先判类型，再调术语</h3>
+        <div class="genre-grid">
+          <div class="genre-card">
+            <h4>写景抒情散文</h4>
+            <p><strong>特征</strong>：以景为主，情景交融，景中含情。<strong>读法</strong>：抓景的特征（形、色、声、味、动静）→ 对应作者情感。<strong>答题落点</strong>：意境 + 情感 + 写景手法。</p>
+            <div class="genre-tags">
+              <span class="tag">借景抒情</span><span class="tag">写景状物</span><span class="tag">渲染烘托</span><span class="tag">衬托</span><span class="tag">通感变形</span>
+            </div>
+          </div>
+          <div class="genre-card">
+            <h4>托物言志散文</h4>
+            <p><strong>特征</strong>：一物贯穿全文，由物及志、由物及理。<strong>读法</strong>：抓「物」的特点与人的品格/哲理的相似点。<strong>答题落点</strong>：物的特征 + 象征/言志 + 主旨。</p>
+            <div class="genre-tags">
+              <span class="tag">托物言志</span><span class="tag">象征</span><span class="tag">欲扬先抑</span><span class="tag">对比</span><span class="tag">气韵生动</span>
+            </div>
+          </div>
+          <div class="genre-card">
+            <h4>写人叙事散文</h4>
+            <p><strong>特征</strong>：以人、事为主，细节传情，情感藏在叙述里。<strong>读法</strong>：抓人物言行细节 + 「我」的情感变化。<strong>答题落点</strong>：人物形象 + 细节作用 + 情感。</p>
+            <div class="genre-tags">
+              <span class="tag accent">细节描写</span><span class="tag accent">欲扬先抑</span><span class="tag accent">反语 / 双关</span><span class="tag accent">化虚为实</span><span class="tag accent">以小见大</span>
+            </div>
+          </div>
+          <div class="genre-card">
+            <h4>议论随笔散文</h4>
+            <p><strong>特征</strong>：叙议结合，以理见长，从生活小事悟出哲理。<strong>读法</strong>：抓观点句 + 叙与议的关系。<strong>答题落点</strong>：观点 + 论据 + 夹叙夹议效果。</p>
+            <div class="genre-tags">
+              <span class="tag gold">夹叙夹议</span><span class="tag gold">层递</span><span class="tag gold">对比</span><span class="tag gold">反讽</span><span class="tag gold">以小见大</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout tip">
+          <div class="callout-title">散文的「神」通常藏在这五个地方</div>
+          <p style="margin-bottom:0;"><strong>① 标题</strong>（点明对象/情感）→ <strong>② 开头与结尾</strong>（首尾呼应、卒章显志）→ <strong>③ 抒情议论句</strong>（直接说出情感/哲理）→ <strong>④ 反复出现的物、景、人</strong>（线索 + 象征）→ <strong>⑤ 转折处</strong>（「可是」「然而」「后来」「直到」——情感或认知发生变化的地方）。找到这五处，主旨题、作用题、标题题都有了依据。</p>
+        </div>
+      </section>
+
+      <section class="topic-section" id="sec-formula">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Part 02 · The Master Formula</p>
+            <h2 class="section-title">考场答题总公式</h2>
+            <p class="section-lead">所有散文赏析题，底层都是同一个公式的变形。先背总公式，再看 16 类题型怎么拆。</p>
+          </div>
+          <div class="section-head-actions">
+            <button type="button" class="master-btn" data-master-id="sec-formula"><span>○</span><span>标记已掌握</span></button>
+          </div>
+        </div>
+
+        <div class="formula-box">
+          <span class="formula-label">散文答题总公式</span>
+          <b>定手法（术语）</b> + <b>还原文本（写了什么）</b> + <b>析效果（内容 · 结构 · 人物 · 主题）</b> + <b>点情感 / 读者</b>
+        </div>
+
+        <ol class="steps">
+          <li><b>定手法（准确命名）</b>：先判断大类——修辞手法 / 表现手法 / 抒情方式 / 描写方法 / 结构手法，再写术语原名。如「通感变形」不要写成「比喻」，「衬托」不要写成「对比」，「借景抒情」不要写成「托物言志」。</li>
+          <li><b>还原文本（文本对应）</b>：引用或概括原句，说清「把什么写成什么 / 怎么安排 / 谁对谁做了什么」。这一步证明你真的读懂了，而不是背术语。</li>
+          <li><b>析效果（多维展开）</b>：<em>内容</em>上写出事物什么特征；<em>结构</em>上是否铺垫、照应、承上启下；<em>人物</em>上表现什么性格/心理；<em>主题</em>上揭示什么情感/哲理。</li>
+          <li><b>点情感 / 读者（收束升华）</b>：作者表达了什么情感/态度；读者获得什么感受（含蓄蕴藉、耐人寻味、震撼、发人深省）。</li>
+        </ol>
+
+        <h3 style="font-family: var(--font-serif); font-size: 20px; margin: 20px 0 8px;">分值决定层数：阅卷「踩点」规律</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>分值</th><th>至少写几层</th><th>推荐结构</th><th>示例题型</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>2 分</td><td>1–2 层</td><td>手法 + 效果；或内容 + 情感</td><td>概括一个画面；判断手法并说作用</td></tr>
+              <tr><td>3 分</td><td>2–3 层</td><td>手法 + 文本 + 效果</td><td>赏析一个短句；分析一个词语</td></tr>
+              <tr><td>4 分</td><td>2–3 层（每层 2 个得分点）</td><td>结构 2 点 + 内容/情感 2 点</td><td>段落作用；标题作用；句子含义</td></tr>
+              <tr><td>5–6 分</td><td>3–4 层</td><td>手法 + 文本证据 + 效果 + 情感/主题</td><td>句子赏析；表现手法分析；结尾妙处</td></tr>
+              <tr><td>8 分以上</td><td>4 层完整 + 2 处文本证据</td><td>总公式完整 + 分点标号 + 术语准确 + 联系主旨</td><td>整段赏析；探究题；比较阅读</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout warn">
+          <div class="callout-title">三条铁律（做到就比多数人多 2 分）</div>
+          <ol style="margin-bottom:0;">
+            <li><strong>分点标号</strong>：①②③ 或「内容上 / 结构上 / 情感上」，让阅卷老师一眼看到得分点。</li>
+            <li><strong>先术语，后分析</strong>：第一句就把术语写出来，再引原文、析效果；不要绕圈子。</li>
+            <li><strong>每层都要有原文依据</strong>：引用关键词（加引号），不能只写「生动形象」「表达了感情」这类空话。</li>
+          </ol>
+        </div>
+
+        <div class="callout example">
+          <div class="callout-title">万能收尾句（任何赏析题都能接在最后）</div>
+          <p style="margin-bottom:0;">……使文章<strong>形散神聚</strong>，表达了作者……的情感，深化了……的主旨，给读者留下……的印象 / 回味空间。</p>
+        </div>
+      </section>
+
+      <section class="topic-section" id="sec-index">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Quick Index · 16 Question Types</p>
+            <h2 class="section-title">16 类题型速查表</h2>
+            <p class="section-lead">考场上先看题干，在这里找到对应编号，翻到那张卡片按「分层结构」写。点击题型名可直接跳转。</p>
+          </div>
+          <div class="section-head-actions">
+            <button type="button" class="master-btn" data-master-id="sec-index"><span>○</span><span>标记已掌握</span></button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table" id="indexTable">
+            <thead>
+              <tr><th>编号</th><th>题型</th><th>题干长这样（关键词）</th><th>答题结构（几层）</th><th>首选术语</th></tr>
+            </thead>
+            <tbody>
+              <tr class="searchable-row">
+                <td>01</td>
+                <td><a href="#qt-01">内容理解与概括</a></td>
+                <td>写了哪些内容；概括……的特点 / 原因；为什么说……</td>
+                <td>定位 → 分层概括 → 提炼共同点 → 回扣题干</td>
+                <td>叙述要素、对象特征、情感变化</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>02</td>
+                <td><a href="#qt-02">重要句子含义理解</a></td>
+                <td>如何理解「……」这句话；有什么含义 / 言外之意</td>
+                <td>表层义 → 深层义 → 手法 → 情感 / 作用</td>
+                <td>双关、象征、反语、反讽、化虚为实、比喻</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>03</td>
+                <td><a href="#qt-03">词句赏析（修辞 / 手法）</a></td>
+                <td>赏析句子；画线句有什么表达效果；从修辞角度分析</td>
+                <td>定手法 → 还原文本 → 内容效果 → 情感 / 主题</td>
+                <td>通感变形、夸张变形、比喻、拟人、反复、复沓、化虚为实、超常搭配</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>04</td>
+                <td><a href="#qt-04">炼字 / 替换 / 删去</a></td>
+                <td>加点词能否换成××；删去××好不好；哪个词用得好</td>
+                <td>表态 → 释义 → 手法 → 效果 → 删换后的损失</td>
+                <td>动词、叠词、副词、超常搭配、通感、化虚为实</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>05</td>
+                <td><a href="#qt-05">段落作用（首 / 中 / 尾）</a></td>
+                <td>第×段有什么作用；开头段 / 中间段 / 结尾段有何妙处</td>
+                <td>内容 → 结构 → 手法 → 人物 / 主题 → 读者</td>
+                <td>铺垫、悬念、承上启下、照应、渲染烘托、衬托、欲扬先抑</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>06</td>
+                <td><a href="#qt-06">标题含义与作用</a></td>
+                <td>标题有什么含义 / 作用；为什么以「××」为题</td>
+                <td>表层义 → 深层义 → 线索 / 内容 → 手法 → 主题 → 读者</td>
+                <td>线索、象征、双关、反讽、托物言志、设置悬念</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>07</td>
+                <td><a href="#qt-07">线索与行文思路</a></td>
+                <td>本文的线索是什么；怎样组织材料；梳理行文思路</td>
+                <td>找线索 → 理层次（先…再…最后） → 由…到… → 作用</td>
+                <td>物线、情线、景线、明暗线、形散神聚</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>08</td>
+                <td><a href="#qt-08">景物 / 物象描写作用</a></td>
+                <td>写××景物有什么作用；多次写××物有何用意</td>
+                <td>景物特点 → 描写手法 → 作用（背景 / 氛围 / 心情 / 情节 / 象征 / 主题）</td>
+                <td>写景状物、借景抒情、渲染烘托、衬托、象征、托物言志</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>09</td>
+                <td><a href="#qt-09">抒情方式 / 情感主旨</a></td>
+                <td>表达了怎样的情感；如何抒情；主旨是什么</td>
+                <td>情感定位 → 抒情方式 → 结合文本 → 情感变化 → 主旨</td>
+                <td>借景抒情、托物言志、寓情于景、直抒胸臆、夹叙夹议</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>10</td>
+                <td><a href="#qt-10">人物形象 / 写人作用</a></td>
+                <td>××是一个怎样的人；写这个人物有什么作用</td>
+                <td>身份 → 性格（2–3 词） → 依据 → 作者态度 → 人物作用</td>
+                <td>外貌 / 语言 / 动作 / 心理 / 神态 / 细节、衬托、欲扬先抑</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>11</td>
+                <td><a href="#qt-11">表现手法 / 艺术特色</a></td>
+                <td>运用了哪些表现手法；任选一种分析；写法有何特色</td>
+                <td>点明手法 → 结合文本 → 效果 → 情感 / 主题</td>
+                <td>借景抒情、托物言志、欲扬先抑、衬托、对比、渲染烘托、象征、以小见大</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>12</td>
+                <td><a href="#qt-12">语言风格 / 语言特色</a></td>
+                <td>语言有什么特色；结合语句分析语言风格</td>
+                <td>风格词 → 文本例证 → 效果 → 与情感 / 主旨的关系</td>
+                <td>质朴自然、清新明快、含蓄蕴藉、幽默讽刺、口语化、长短句、叠词</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>13</td>
+                <td><a href="#qt-13">结尾作用 / 结尾妙处</a></td>
+                <td>结尾有什么作用；能否删去；这样结尾有什么好处</td>
+                <td>结构 → 内容 → 手法（留白 / 戛然而止 / 以景结情） → 读者</td>
+                <td>照应、卒章显志、留白、戛然而止、以景结情、升华主题</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>14</td>
+                <td><a href="#qt-14">叙述顺序 / 详略 / 时空</a></td>
+                <td>为什么用倒叙 / 插叙；为什么详写××；某段能否删去</td>
+                <td>手法判断 → 内容 / 结构效果 → 情感 / 主题</td>
+                <td>倒叙、插叙、顺叙、详略、今昔对比、移步换景、时空转换</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>15</td>
+                <td><a href="#qt-15">夹叙夹议 / 议论句作用</a></td>
+                <td>插入议论有什么作用；画线议论 / 抒情句有什么效果</td>
+                <td>内容概括 → 结构作用 → 深化主题 → 情感态度 → 读者</td>
+                <td>夹叙夹议、画龙点睛、卒章显志、借景抒情、层递</td>
+              </tr>
+              <tr class="searchable-row">
+                <td>16</td>
+                <td><a href="#qt-16">探究 / 开放 / 启示</a></td>
+                <td>结合全文谈理解；得到什么启示；联系生活谈看法</td>
+                <td>亮观点 → 文本依据 → 分析 → 联系生活 → 回扣</td>
+                <td>主旨、象征、以小见大、母题</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">提示：同一道题可能跨两种题型（如「结尾段的作用」= 05 段落作用 + 13 结尾妙处），按题干问法选主题型，另一类的术语作为补充层。</p>
+      </section>
+
+
+      <section class="topic-section sec-qtypes" id="sec-qtypes">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Part 03 · 16 Question Types, 16 Answer Machines</p>
+            <h2 class="section-title">16 类题型完整答题结构</h2>
+            <p class="section-lead">每张卡片按同一顺序编排：<strong>题干长这样 → 审题定位 → 分层结构 → 可复制模板句 → 术语弹药 → 避坑 / 加分 → 微型示例</strong>。考场上先对题型，再按「分层结构」逐层写；模板句里的「……」用试卷原文替换。</p>
+          </div>
+          <div class="section-head-actions">
+            <button type="button" class="master-btn" data-master-id="sec-qtypes"><span>○</span><span>标记已掌握</span></button>
+          </div>
+        </div>
+        <div class="callout tip">
+          <div class="callout-title">使用建议</div>
+          <p style="margin-bottom:0;">第一遍：理解每类题的「分层结构」；第二遍：点「只背模板」模式，只背「分层结构 + 模板句」；第三遍：用《老屋的灯》7 题示范，遮住答案自己写一遍再对照。每张卡片右上角可「标记掌握」，进度会保存在本机。</p>
+        </div>
+      </section>
+
+      <div class="qtype-list">
+
+        <article class="qt-card searchable" id="qt-01" data-cat="comprehension" data-keywords="内容 概括 理解 写了什么 特点 原因 为什么说">
+          <div class="qt-head">
+            <div class="qt-num">01</div>
+            <div class="qt-title-wrap">
+              <h3>内容理解与概括题</h3>
+              <p class="qt-ask">题干长这样：<b>文章写了哪些内容？请概括……的特点 / 原因。为什么说……？</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-01"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag">理解类</span><span class="tag accent">必考基础题</span><span class="tag plain">2–4 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>定区间</b>：题干问「第×段」就锁定该段；问「全文」就按段落分层。</li>
+                <li><b>定对象</b>：问「写了什么」找<b>事件/画面</b>；问「特点」找形容词、比喻句；问「原因」找「因为/所以/原来/因此」等因果句。</li>
+                <li><b>定分值</b>：4 分一般要 3–4 点；6 分要分层概括 + 提炼。</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li>用原文关键词<b>改写</b>，不要整句照抄，也不要脱离原文空谈。</li>
+                <li>分点标号，点数与分值匹配；每点都是「对象 + 特征 / 事件」。</li>
+                <li>问「为什么」要写<b>因果链</b>（因为……所以……），不能只写结果。</li>
+                <li>概括题答案要<b>回扣题干关键词</b>，让阅卷老师一眼看到对应。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">定位</span>明确答题区间：第×段—第×段 / 全文，避免答偏。</li>
+              <li><span class="layer-tag">分层</span>按时间、空间、人物或事件把区间切成 2–4 层，每层用「谁 + 做了什么 / 什么 + 怎么样」概括。</li>
+              <li><span class="layer-tag">提炼</span>把各层共同点提炼成特点 / 原因 / 情感：问特点就概括形容词，问原因就用「因为……」。</li>
+              <li><span class="layer-tag">回扣</span>用题干关键词收束：「这些内容共同表现了…… / 原因是……」。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="文章围绕「……」，先写……，接着写……，最后写……；它们共同表现了……（特点/情感/原因）。">复制</button>
+            </div>
+            <p>文章围绕「<b>……</b>」，先写<b>……</b>，接着写<b>……</b>，最后写<b>……</b>；它们共同表现了<b>……</b>（特点 / 情感 / 原因）。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag">时间顺序</span><span class="tag">空间顺序</span><span class="tag">线索</span><span class="tag">对比</span><span class="tag">铺垫</span><span class="tag">情感变化</span><span class="tag">层递</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>文章围绕「灯」写了哪些画面？请简要概括。（4 分）</p>
+              <p><b>答：</b>①母亲黄昏时在八仙桌上点亮煤油灯、拨灯芯；②「我」在灯下写作业，母亲在对面纳鞋底；③邻居路过探头问候；④「我」回老屋收拾，看到积灰的煤油灯回忆往事；⑤「我」在异乡窗前点灯，领悟灯的意义。<span class="score">每点 1 分，答出 4 点即可</span></p>
+              <p><b>思路：</b>按时间顺序切分画面，每点都是「谁 + 做什么」，最后一点落在「领悟」上，为情感主旨铺路。</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="qt-card searchable" id="qt-02" data-cat="comprehension" data-keywords="句子含义 理解句子 言外之意 含义 怎么理解 深层">
+          <div class="qt-head">
+            <div class="qt-num">02</div>
+            <div class="qt-title-wrap">
+              <h3>重要句子含义理解题</h3>
+              <p class="qt-ask">题干长这样：<b>如何理解「……」这句话？这句话有什么含义 / 言外之意？</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-02"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag">理解类</span><span class="tag accent">高频</span><span class="tag plain">3–5 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>看位置</b>：开头句（总领/点题）、中间句（过渡/转折）、结尾句（卒章显志/升华）。</li>
+                <li><b>抓关键词</b>：比喻词、象征物、反语、双关、矛盾词（如「大约……的确」「熟悉又陌生」）。</li>
+                <li><b>联上下文</b>：这句话前一句、后一句在说什么？与主旨是什么关系？</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li><b>不能只翻译字面</b>：表层义 1 句带过，重点在深层义。</li>
+                <li>句子里的<b>矛盾词 / 反常词</b>往往是深意所在，要单独拆解。</li>
+                <li>结尾的议论句要联系<b>主旨</b>答；开头句要联系<b>结构</b>答。</li>
+                <li>有修辞必须点出术语，再解释「指什么」。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">表层</span>字面上写了什么：谁 / 什么 + 怎么样。</li>
+              <li><span class="layer-tag">深层</span>结合语境指出比喻义 / 象征义 / 言外之意：指……的人、情感或哲理。</li>
+              <li><span class="layer-tag">手法</span>点明修辞或表现手法：双关、象征、反语、反讽、比喻、化虚为实、夸张变形、含混。</li>
+              <li><span class="layer-tag">作用</span>表达了……情感；结构上……（点题 / 照应 / 总结 / 铺垫），深化……主旨。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="这句话表层写……，深层指……；运用了……，含蓄/生动地表达了……，在结构上……，点明/深化了……的主旨。">复制</button>
+            </div>
+            <p>这句话表层写<b>……</b>，深层指<b>……</b>；运用了<b>……</b>（手法），含蓄 / 生动地表达了<b>……</b>，在结构上<b>……</b>（点题 / 照应 / 总结 / 铺垫），点明 / 深化了<b>……</b>的主旨。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag accent">双关</span><span class="tag accent">象征</span><span class="tag accent">反语 / 反讽</span><span class="tag">比喻</span><span class="tag">化虚为实</span><span class="tag">夸张变形</span><span class="tag">含混</span><span class="tag">卒章显志</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>如何理解结尾「那盏灯，其实一直没有灭」？（4 分）</p>
+              <p><b>答：</b>①表层指老屋的煤油灯在「我」记忆里始终亮着；②深层指母亲对「我」的守望、贫寒日子里不肯熄灭的热望一直留在「我」心中，从未消失；③运用象征（化虚为实），把抽象的母爱与希望寄托在「灯」上；④卒章显志，照应标题与开头，升华了怀念母亲、珍视守望与热望的主旨。<span class="score">4 层 / 4 分</span></p>
+            </div>
+          </details>
+        </article>
+
+        <article class="qt-card searchable" id="qt-03" data-cat="appreciate" data-keywords="赏析 句子 修辞 表达效果 画线句 手法 比喻 通感 描写">
+          <div class="qt-head">
+            <div class="qt-num">03</div>
+            <div class="qt-title-wrap">
+              <h3>词句赏析题（修辞 / 表现手法）</h3>
+              <p class="qt-ask">题干长这样：<b>赏析句子；画线句有什么表达效果；请从修辞角度分析。</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-03"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag accent">赏析类</span><span class="tag accent">核心大题</span><span class="tag plain">4–6 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>判断手法大类</b>：修辞（比喻/拟人/通感/夸张/反复/双关/反语）？描写（动作/神态/景物/细节）？抒情（借景抒情/托物言志）？结构（铺垫/照应）？</li>
+                <li><b>圈关键词</b>：动词、形容词、叠词、比喻词、感官词、反复出现的词。</li>
+                <li><b>看位置</b>：开头 / 高潮 / 结尾，决定要不要加「结构作用」。</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li><b>不要堆术语</b>：一句话抓最主要的一个手法写透，比列四个术语更得分。</li>
+                <li>「生动形象」后面必须接<b>「写出了什么」</b>，否则是空话。</li>
+                <li>句子在开头/结尾时，补一句<b>结构作用</b>（铺垫 / 照应 / 点题）。</li>
+                <li>分清「修辞」与「表现手法」：题目问修辞就答修辞，问手法可答表现手法。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">手法</span>准确命名：通感变形 / 夸张变形 / 比喻 / 拟人 / 反复 / 复沓 / 化虚为实 / 衬托 / 渲染烘托……</li>
+              <li><span class="layer-tag">文本</span>还原：把什么写成什么 / 怎么排列 / 写出了什么画面。</li>
+              <li><span class="layer-tag">效果</span>内容上突出事物……特点，营造……氛围 / 意境。</li>
+              <li><span class="layer-tag">情感</span>表达作者……情感；为下文……作铺垫 / 深化……主旨。</li>
+              <li><span class="layer-tag">读者</span>（可选）给读者……的感受 / 想象空间。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="运用了……（术语），把……写成/比作……，生动形象地写出了……的特点，营造了……的氛围/意境，表达了作者……的情感，为下文……作铺垫。">复制</button>
+            </div>
+            <p>运用了<b>……</b>（术语），把<b>……</b>写成 / 比作<b>……</b>，生动形象地写出了<b>……</b>的特点，营造了<b>……</b>的氛围 / 意境，表达了作者<b>……</b>的情感，为下文<b>……</b>作铺垫。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag accent">通感变形</span><span class="tag accent">夸张变形</span><span class="tag">比喻</span><span class="tag">拟人</span><span class="tag">排比</span><span class="tag">反复 / 复沓</span><span class="tag">双关</span><span class="tag">反语</span><span class="tag">化虚为实</span><span class="tag">超常搭配</span><span class="tag">衬托</span><span class="tag">渲染烘托</span><span class="tag">动静结合</span><span class="tag">虚实结合</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>赏析「灯光从门缝里漏出来，像一小勺温热的蜜，慢慢淌在门外的青石板上。」（6 分）</p>
+              <p><b>答：</b>①运用比喻，把门缝漏出的灯光比作「一小勺温热的蜜」（2 分）；②「漏」「淌」两个动词化静为动，写出灯光柔和、缓慢、温暖的特点（2 分）；③营造温馨宁静的氛围，表现老屋灯下的暖意与母亲守望的温情，表达「我」对那段时光的怀念（2 分）。<span class="score">手法 + 文本 + 效果 + 情感</span></p>
+            </div>
+          </details>
+        </article>
+
+        <article class="qt-card searchable" id="qt-04" data-cat="appreciate" data-keywords="炼字 词语 替换 能否换成 删去 好不好 加点词 表达效果">
+          <div class="qt-head">
+            <div class="qt-num">04</div>
+            <div class="qt-title-wrap">
+              <h3>炼字 / 替换 / 删去题</h3>
+              <p class="qt-ask">题干长这样：<b>加点词能否换成××？为什么？删去××好不好？哪个词用得最好？</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-04"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag accent">赏析类</span><span class="tag gold">易拿满分</span><span class="tag plain">3–4 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>看词性</b>：动词（画面/心理）、形容词（特征）、副词（范围/语气/程度）、叠词（音韵/程度）、数量词（对比/强调）。</li>
+                <li><b>看语境</b>：这个词在句中修饰谁、指代什么、与前后句什么关系。</li>
+                <li><b>看修辞</b>：是否用了比喻、拟人、通感、夸张、双关、超常搭配。</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li>先<b>表态</b>再分析：能否替换题第一句必须写「不能」。</li>
+                <li>叠词要答<b>音韵美 / 节奏感 / 程度加深</b>；动词要答<b>画面感 / 心理</b>。</li>
+                <li>不要只写「更生动」：要写「写出了什么情景 / 表现了什么心理」。</li>
+                <li>「删去」题要答删去后的<b>损失</b>：与事实不符 / 削弱情感 / 结构松散。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">表态</span>不能换 / 不能删（或「××用得最好」）。</li>
+              <li><span class="layer-tag">释义</span>本义 + 语境义：本义是……，在文中指……。</li>
+              <li><span class="layer-tag">手法</span>词性 / 修辞 / 表现手法：动词、叠词、副词、通感、化虚为实、超常搭配。</li>
+              <li><span class="layer-tag">效果</span>生动地写出了……的情景 / 心理，表现了……。</li>
+              <li><span class="layer-tag">对比</span>换 / 删后变成什么，损失了什么（与……不符 / 削弱……）。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="不能。「××」本义是……，在文中指……，运用了……，生动地写出了……的情景/心理，表现了……；若换成/删去「××」，就少了……的意味，表达效果大打折扣。">复制</button>
+            </div>
+            <p>不能。「<b>××</b>」本义是<b>……</b>，在文中指<b>……</b>，运用了<b>……</b>，生动地写出了<b>……</b>的情景 / 心理，表现了<b>……</b>；若换成 / 删去「<b>××</b>」，就少了<b>……</b>的意味，表达效果大打折扣。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag">动词 / 形容词</span><span class="tag">叠词</span><span class="tag">副词</span><span class="tag accent">通感变形</span><span class="tag accent">化虚为实</span><span class="tag">超常搭配</span><span class="tag">双关</span><span class="tag">夸张变形</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>「灯光从门缝里漏出来」中的「漏」字能否换成「照」？为什么？（4 分）</p>
+              <p><b>答：</b>①不能（1 分）。②「漏」本义是液体或光线从缝隙渗出，写出灯光从门缝细细流出、轻柔缓慢、遮不住的情态（1 分）；③与下文「像一小勺温热的蜜，慢慢淌」相呼应，富有画面感（1 分）；④「照」只交代光线照射，直白且力度过强，缺少「漏」的含蓄温柔，削弱了老屋灯光的暖意（1 分）。</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="qt-card searchable" id="qt-05" data-cat="structure" data-keywords="段落作用 开头 中间 结尾 作用 妙处 第几段 能否删去">
+          <div class="qt-head">
+            <div class="qt-num">05</div>
+            <div class="qt-title-wrap">
+              <h3>段落作用题（开头 / 中间 / 结尾）</h3>
+              <p class="qt-ask">题干长这样：<b>第×段在文中有什么作用？开头段 / 中间段 / 结尾段有什么妙处？</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-05"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag gold">结构类</span><span class="tag accent">必考</span><span class="tag plain">4–5 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>看位置</b>：开头（引出/点题/铺垫）、中间（过渡/照应/推动）、结尾（总结/升华/留白）。</li>
+                <li><b>看内容</b>：这段写了什么（景 / 物 / 人 / 事 / 理）？有没有抒情议论句？</li>
+                <li><b>看上下文</b>：上段写什么、下段写什么？这段与它们什么关系？</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li>开头段<b>不要写「承上启下」</b>；结尾段<b>不要只写「总结全文」</b>。</li>
+                <li>中间段答「承上启下」时，要写清<b>承什么、启什么</b>。</li>
+                <li>环境/景物段要加<b>氛围 + 心情</b>；人物段要加<b>性格 + 心理</b>。</li>
+                <li>问「能否删去」：先表态不能，再答这段的内容 + 结构 + 主题作用，最后说删去后损失。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">内容</span>写了……，交代了……，表现了……。</li>
+              <li><span class="layer-tag">结构</span>开头：总领全文 / 引出下文 / 点题 / 设置悬念 / 奠定基调 / 为下文作铺垫；中间：承上启下 / 推动情感 / 照应前文 / 为下文铺垫；结尾：总结全文 / 照应开头 / 点明主旨 / 升华主题 / 留白。</li>
+              <li><span class="layer-tag">手法</span>借景抒情 / 渲染烘托 / 衬托 / 欲扬先抑 / 对比 / 象征 / 议论点题。</li>
+              <li><span class="layer-tag">主题</span>突出人物…… / 深化……主题 / 表达……情感。</li>
+              <li><span class="layer-tag">读者</span>吸引读者 / 引发思考 / 余味无穷。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="内容上，写……，交代了……；结构上，……（总领全文/承上启下/为下文……作铺垫/照应开头）；手法上，运用……，……；主题上，深化了……；读者……。">复制</button>
+            </div>
+            <p>内容上，写<b>……</b>，交代了<b>……</b>；结构上，<b>……</b>（总领全文 / 承上启下 / 为下文……作铺垫 / 照应开头）；手法上，运用<b>……</b>，<b>……</b>；主题上，深化了<b>……</b>；读者<b>……</b>。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag">设置悬念</span><span class="tag">铺垫</span><span class="tag">照应 / 首尾呼应</span><span class="tag">承上启下</span><span class="tag accent">渲染烘托</span><span class="tag accent">衬托</span><span class="tag accent">欲扬先抑</span><span class="tag">对比</span><span class="tag">象征</span><span class="tag">以小见大</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>文章第①段写老屋的破旧、昏暗和「我」的不喜欢，有什么作用？（4 分）</p>
+              <p><b>答：</b>①内容上：交代老屋破旧、昏暗的环境，点明「我」小时候对老屋的排斥（1 分）；②手法上：与下文母亲点灯后老屋的温暖形成对比，欲扬先抑，突出「灯」带来的暖意（1 分）；③结构上：为下文写母亲点灯、灯下写作业作铺垫，引出线索「灯」（1 分）；④主题上：以老屋的暗反衬灯的亮与暖，为结尾「灯一直没有灭」的怀念与领悟蓄势（1 分）。</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="qt-card searchable" id="qt-06" data-cat="structure" data-keywords="标题 题目 含义 作用 为什么以 为题 换标题">
+          <div class="qt-head">
+            <div class="qt-num">06</div>
+            <div class="qt-title-wrap">
+              <h3>标题含义与作用题</h3>
+              <p class="qt-ask">题干长这样：<b>标题有什么含义 / 作用？为什么以「××」为题？换个标题好不好？</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-06"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag gold">结构类</span><span class="tag accent">高频</span><span class="tag plain">4 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>拆标题</b>：标题里是人、物、景、地点、时间、事件还是情感？</li>
+                <li><b>看修辞</b>：是否比喻、象征、双关、反讽、设问、对比？</li>
+                <li><b>看照应</b>：标题在文中反复出现吗？与开头、结尾什么关系？</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li><b>先含义、后作用</b>：含义题至少写表层 + 深层两层。</li>
+                <li>「标题作用」至少答 3 点：<b>线索 / 内容 / 主题</b>，再补手法与读者。</li>
+                <li>标题有修辞必须点出术语（象征 / 双关 / 反讽 / 托物言志）。</li>
+                <li>「换标题」题：先表态，再说旧标题的好处 + 新标题的不足（不全面 / 无象征 / 无线索）。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">含义</span>表层（文中指……）+ 深层（象征 / 比喻……）。</li>
+              <li><span class="layer-tag">内容</span>概括了……内容，点明写作对象。</li>
+              <li><span class="layer-tag">结构</span>是全文线索，贯穿……；与开头 / 结尾照应。</li>
+              <li><span class="layer-tag">手法</span>象征 / 双关 / 反讽 / 托物言志 / 设置悬念。</li>
+              <li><span class="layer-tag">主题</span>暗示 / 点明……主旨，奠定……感情基调。</li>
+              <li><span class="layer-tag">读者</span>吸引读者，引发思考。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="标题「××」表层指……，深层指……；它是全文的线索，围绕它写了……；运用……手法，含蓄地暗示/点明了……的主旨，设置悬念，吸引读者，奠定了……的感情基调。">复制</button>
+            </div>
+            <p>标题「<b>××</b>」表层指<b>……</b>，深层指<b>……</b>；它是全文的线索，围绕它写了<b>……</b>；运用<b>……</b>手法，含蓄地暗示 / 点明了<b>……</b>的主旨，设置悬念，吸引读者，奠定了<b>……</b>的感情基调。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag">线索</span><span class="tag accent">象征</span><span class="tag accent">双关</span><span class="tag">反讽</span><span class="tag accent">托物言志</span><span class="tag">设置悬念</span><span class="tag">首尾照应</span><span class="tag">感情基调</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>以「老屋的灯」为题，有什么作用？（4 分）</p>
+              <p><b>答：</b>①「灯」是全文线索，围绕它写了母亲点灯、灯下学习、异乡点灯等画面（1 分）；②概括文章主要内容，点明写作对象（1 分）；③「老屋的灯」既指煤油灯，又象征母亲的守望、贫寒日子里的热望，托物言志 / 象征，含蓄揭示主题（1 分）；④设置悬念，引发读者思考「老屋的灯」有什么特别，奠定温暖怀旧的感情基调（1 分）。</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="qt-card searchable" id="qt-07" data-cat="structure" data-keywords="线索 行文思路 结构 组织材料 梳理 脉络 形散神聚">
+          <div class="qt-head">
+            <div class="qt-num">07</div>
+            <div class="qt-title-wrap">
+              <h3>线索与行文思路题</h3>
+              <p class="qt-ask">题干长这样：<b>本文的线索是什么？作者是怎样组织材料的？请梳理行文思路。</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-07"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag gold">结构类</span><span class="tag">中频</span><span class="tag plain">4–6 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>找反复出现的物 / 景 / 人 / 情 / 事</b>——反复出现的就是明线。</li>
+                <li><b>找情感变化</b>（喜欢→怀念→领悟）——情感线常是暗线。</li>
+                <li><b>找路标</b>：时间词、地点词、过渡句、转折词（可是 / 后来 / 直到）。</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li>线索要<b>具体</b>：写「以『灯』为线索」，不要泛泛写「以感情为线索」。</li>
+                <li>思路题要<b>按段落顺序分点</b>，用「先……再……最后……」。</li>
+                <li>提到「形散神聚」要解释：<b>形</b>是什么（景/物/人/事），<b>神</b>是什么（情/志/理）。</li>
+                <li>答「作用」时：贯穿全文、组织材料、推动情感层层深入、点明主题。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">线索</span>本文以「××」为线索（物线 / 人线 / 情线 / 事线 / 景线）。</li>
+              <li><span class="layer-tag">层次</span>先写……，再写……，接着写……，最后写……。</li>
+              <li><span class="layer-tag">关系</span>由……到……（由景到情 / 由物到志 / 由事到理 / 由实到虚），层层递进 / 前后对比 / 首尾呼应。</li>
+              <li><span class="layer-tag">作用</span>线索贯穿全文、组织材料，使文章形散神聚、结构严谨，层层深入地表达了……。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="本文以「××」为线索：先写……，再写……，最后写……，由……到……，层层深入地表达了……；线索贯穿全文、组织材料，使文章形散神聚、结构严谨。">复制</button>
+            </div>
+            <p>本文以「<b>××</b>」为线索：先写<b>……</b>，再写<b>……</b>，最后写<b>……</b>，由<b>……</b>到<b>……</b>，层层深入地表达了<b>……</b>；线索贯穿全文、组织材料，使文章形散神聚、结构严谨。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag">线索</span><span class="tag accent">形散神聚</span><span class="tag">层层递进</span><span class="tag">对比</span><span class="tag">过渡</span><span class="tag">照应</span><span class="tag accent">层递</span><span class="tag">明暗双线</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>本文的线索是什么？作者是怎样组织材料的？（4 分）</p>
+              <p><b>答：</b>①以「灯」（老屋的煤油灯）为线索（1 分）；②先写小时候老屋昏暗、「我」不喜欢，再写母亲黄昏点灯、「我」在灯下写作业、邻居问候，接着写「我」回老屋见积灰的灯回忆往事，最后写在异乡点灯领悟灯的意义（2 分）；③由物到情到理、由实到虚，层层深入地表达了对母亲与故乡的怀念，使文章形散神聚（1 分）。</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="qt-card searchable" id="qt-08" data-cat="appreciate" data-keywords="景物 物象 描写作用 写景 状物 环境描写 多次写">
+          <div class="qt-head">
+            <div class="qt-num">08</div>
+            <div class="qt-title-wrap">
+              <h3>景物 / 物象描写作用题</h3>
+              <p class="qt-ask">题干长这样：<b>写××景物有什么作用？文中多次写××物，有何用意？</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-08"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag accent">赏析类</span><span class="tag accent">散文核心</span><span class="tag plain">4–6 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>景物特点</b>：形、色、声、味、动静、虚实。</li>
+                <li><b>出现位置与次数</b>：开头 / 中间 / 结尾；出现几次，每次情感是否变化。</li>
+                <li><b>与人物、情节、主题的关系</b>：谁在看？心情如何？推动什么？象征什么？</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li>「景物特点」1 句带过，重点在<b>作用</b>，不要写成景物介绍。</li>
+                <li>多次写某物：要答<b>线索 / 反复 / 强调 / 层层深入 / 首尾呼应</b>。</li>
+                <li>景与情要<b>对应</b>：萧索景→悲凉情；不能景物写「荒凉」情感写「喜悦」。</li>
+                <li>散文景物常是「神」的载体：最后一定落到<b>情感 / 主旨</b>。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">特点</span>抓住……的……特征（形色声味 / 动静 / 虚实）。</li>
+              <li><span class="layer-tag">手法</span>写景状物（多感官 / 动静结合 / 虚实结合 / 点面结合）+ 修辞（比喻拟人 / 通感 / 夸张）+ 抒情方式（借景抒情 / 托物言志 / 象征）。</li>
+              <li><span class="layer-tag">作用</span>交代背景 / 渲染氛围 / 烘托心情 / 推动情节 / 象征 / 深化主题。</li>
+              <li><span class="layer-tag">主旨</span>寄托……情感 / 哲理，与全文……主旨相呼应。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="作者抓住……的……特征，从……角度（多感官/动静/虚实）描写……，运用……，渲染了……的氛围，烘托了……的心情，为下文……作铺垫，寄托了……的情感/深化了……的主题。">复制</button>
+            </div>
+            <p>作者抓住<b>……</b>的<b>……</b>特征，从<b>……</b>角度（多感官 / 动静 / 虚实）描写<b>……</b>，运用<b>……</b>，渲染了<b>……</b>的氛围，烘托了<b>……</b>的心情，为下文<b>……</b>作铺垫，寄托了<b>……</b>的情感 / 深化了<b>……</b>的主题。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag accent">写景状物</span><span class="tag accent">借景抒情</span><span class="tag accent">托物言志</span><span class="tag">渲染烘托</span><span class="tag">衬托</span><span class="tag">象征</span><span class="tag">通感变形</span><span class="tag">化虚为实</span><span class="tag">动静结合</span><span class="tag">虚实结合</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>「灯光从门缝里漏出来，像一小勺温热的蜜，慢慢淌在门外的青石板上。」这一景物描写有什么作用？（5 分）</p>
+              <p><b>答：</b>①抓住灯光「暖、柔、慢」的特点（1 分）；②运用比喻、通感变形（化虚为实），把光写得可触可感，并以「漏」「淌」化静为动（1 分）；③渲染老屋温馨宁静的氛围，烘托「我」灯下读书时的安心与暖意（1 分）；④写出母亲点灯对「我」的守护，为下文写「我」离开老屋后的怀念作铺垫（1 分）；⑤寄托对母亲与老屋灯光的深情，深化怀念与守望的主题（1 分）。</p>
+            </div>
+          </details>
+        </article>
+
+
+        <article class="qt-card searchable" id="qt-09" data-cat="theme" data-keywords="抒情方式 情感 主旨 表达了什么 怎样抒发 思想感情">
+          <div class="qt-head">
+            <div class="qt-num">09</div>
+            <div class="qt-title-wrap">
+              <h3>抒情方式 / 情感主旨题</h3>
+              <p class="qt-ask">题干长这样：<b>文章表达了作者怎样的情感？如何抒发这种情感？主旨是什么？</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-09"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag">主旨类</span><span class="tag accent">必考</span><span class="tag plain">4–6 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>抓情语</b>：首尾段、抒情句、议论句、独白句、反复出现的词。</li>
+                <li><b>抓情感词</b>：怀念、愧疚、赞美、惋惜、热爱、惆怅、敬重、领悟……</li>
+                <li><b>抓载体</b>：写了什么景 / 物 / 人 / 事 → 对应什么情 / 志 / 理。</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li>情感词要<b>具体</b>：不要只写「热爱」「赞美」，要写「对……的怀念与感激」。</li>
+                <li>多情感要<b>分点</b>；有变化要写「由……到……再到……」。</li>
+                <li>主旨 = <b>内容（写了什么）+ 情感（表达了什么）+ 道理（揭示了什么）</b>。</li>
+                <li>区分「作者的情感」与「文中人物的情感」，答题写「作者 / 文中的我」。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">情感</span>抓情语，概括情感（可用「由……到……」）。</li>
+              <li><span class="layer-tag">方式</span>直接抒情（直抒胸臆）+ 间接抒情（借景抒情 / 托物言志 / 寓情于景 / 借事抒情 / 借人抒情）。</li>
+              <li><span class="layer-tag">文本</span>通过写……，抒发……；情感如何层层推进 / 前后对比。</li>
+              <li><span class="layer-tag">主旨</span>本文通过写……，表达了……，揭示了……道理 / 赞美了……精神。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="本文通过描写/记叙……，运用借景抒情/托物言志……，抒发了作者……的情感，由……到……层层推进，揭示了……的主旨。">复制</button>
+            </div>
+            <p>本文通过描写 / 记叙<b>……</b>，运用<b>……</b>（借景抒情 / 托物言志 / 寓情于景……），抒发了作者<b>……</b>的情感，由<b>……</b>到<b>……</b>层层推进，揭示了<b>……</b>的主旨。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag accent">借景抒情</span><span class="tag accent">托物言志</span><span class="tag">寓情于景</span><span class="tag">直抒胸臆</span><span class="tag">借事抒情</span><span class="tag">夹叙夹议</span><span class="tag">象征</span><span class="tag">层递</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>《老屋的灯》表达了作者怎样的情感？是如何抒发的？（5 分）</p>
+              <p><b>答：</b>①表达了作者对母亲、对老屋灯光的深切怀念，以及对「守望」与「热望」的领悟（2 分）；②运用借景抒情（灯光如蜜）、托物言志（以灯写母爱与守望）、细节描写（母亲拨灯芯、纳鞋底）来间接抒情（2 分）；③结尾以议论收束、卒章显志，由怀念上升到对亲情与希望的体悟，使情感层层深化（1 分）。</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="qt-card searchable" id="qt-10" data-cat="theme" data-keywords="人物 形象 写人 怎样的人 人物作用 性格 描写">
+          <div class="qt-head">
+            <div class="qt-num">10</div>
+            <div class="qt-title-wrap">
+              <h3>人物形象 / 写人作用题</h3>
+              <p class="qt-ask">题干长这样：<b>文中的××是一个怎样的人？写这个人物有什么作用？</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-10"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag">主旨类</span><span class="tag accent">高频</span><span class="tag plain">4–6 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>人物言行</b>：语言、动作、神态、心理、细节；他人评价；作者议论。</li>
+                <li><b>人物位置</b>：主要人物 / 次要人物 / 线索人物「我」/ 对比人物。</li>
+                <li><b>作者态度词</b>：怀念、敬重、同情、批判、讽刺、赞美。</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li>散文人物不一定是「典型」，可能只是片段；写人散文里人物是<b>情感的载体</b>。</li>
+                <li>不要只贴标签：每个性格词配<b>一处依据</b>（引用关键词）。</li>
+                <li>「我」也是人物：见证者、情感主体，常是<b>线索</b>。</li>
+                <li>问「写人作用」要答：<b>线索 / 衬托 / 对比 / 寄托情感 / 深化主题</b>。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">身份</span>××是一个……（身份 / 处境）的人。</li>
+              <li><span class="layer-tag">性格</span>他……（性格 1），从「……」可以看出；他……（性格 2），如……（事件 / 细节）。</li>
+              <li><span class="layer-tag">态度</span>作者对他……（同情 / 赞美 / 怀念 / 批判 / 讽刺）。</li>
+              <li><span class="layer-tag">作用</span>写他，是为了……（线索 / 衬托 / 对比 / 推动情感 / 寄托主旨 / 以小见大）。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="××是一个……的人：他……（依据），表现了……；作者写他，是为了……（线索/衬托/寄托情感/深化主题）。">复制</button>
+            </div>
+            <p><b>××</b>是一个<b>……</b>的人：他<b>……</b>（依据），表现了<b>……</b>；作者写他，是为了<b>……</b>（线索 / 衬托 / 寄托情感 / 深化主题）。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag">外貌 / 语言 / 动作 / 心理 / 神态</span><span class="tag accent">细节描写</span><span class="tag">侧面描写</span><span class="tag accent">欲扬先抑</span><span class="tag">衬托</span><span class="tag">对比</span><span class="tag">反语 / 双关</span><span class="tag">化虚为实</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>文中的母亲是一个怎样的人？作者写她有什么作用？（5 分）</p>
+              <p><b>答：</b>①母亲是一个勤劳、慈爱、坚韧、默默守望的人（2 分）：她黄昏时俯身拨灯芯、灯下纳鞋底，动作轻柔专注；邻居问起，她笑着应「娃儿要念书呢」，语气平和而自豪（2 分）；②作者借她寄托对母亲的怀念与感激，她点灯、守灯的身影是「灯」这一线索的核心，也象征着贫寒日子里不肯熄灭的守望与热望，深化了主旨（1 分）。</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="qt-card searchable" id="qt-11" data-cat="appreciate" data-keywords="表现手法 艺术特色 写法 手法 任选一种 分析 欲扬先抑 托物言志">
+          <div class="qt-head">
+            <div class="qt-num">11</div>
+            <div class="qt-title-wrap">
+              <h3>表现手法 / 艺术特色题</h3>
+              <p class="qt-ask">题干长这样：<b>本文运用了哪些表现手法？请任选一种分析。本文在写法上有何特色？</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-11"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag accent">赏析类</span><span class="tag accent">大题常客</span><span class="tag plain">5–6 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>通读全文</b>，先列出 2–3 个最明显的手法（抒情方式、结构手法、描写手法）。</li>
+                <li><b>找对应段落</b>：每个手法配 1–2 处文本。</li>
+                <li>看题干：<b>「任选一种」就只写一种写深</b>；「哪些」才分点列多种。</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li>不要罗列术语不分析：<b>手法 + 文本 + 效果</b>三件套。</li>
+                <li>分清「修辞手法」与「表现手法」：题干问表现手法，优先答借景抒情 / 托物言志 / 欲扬先抑 / 衬托 / 象征 / 以小见大。</li>
+                <li>「任选一种」不要贪多，写透一种比列三种更得分。</li>
+                <li>效果要落到<b>情感 / 主题</b>，不能停在「更生动」。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">手法</span>点明术语：本文运用了……（表现手法）。</li>
+              <li><span class="layer-tag">文本</span>结合文本：文中写……，通过……（怎么用）。</li>
+              <li><span class="layer-tag">效果</span>内容上突出……；结构上……；情感 / 主题上……。</li>
+              <li><span class="layer-tag">多手法</span>（问「哪些」时）分点列 2–3 种，每种「术语 + 一句分析」。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="本文运用了……（手法）。如文中写……，通过……，突出了……，表达了……，使文章……（效果）。">复制</button>
+            </div>
+            <p>本文运用了<b>……</b>（手法）。如文中写<b>……</b>，通过<b>……</b>，突出了<b>……</b>，表达了<b>……</b>，使文章<b>……</b>（效果）。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag accent">借景抒情</span><span class="tag accent">托物言志</span><span class="tag accent">欲扬先抑</span><span class="tag">衬托（正/反）</span><span class="tag">对比</span><span class="tag">渲染烘托</span><span class="tag">象征</span><span class="tag">以小见大</span><span class="tag">虚实结合</span><span class="tag">动静结合</span><span class="tag">夹叙夹议</span><span class="tag">层递</span><span class="tag">伏笔照应</span><span class="tag">详略</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>本文主要运用了托物言志（象征）的表现手法，请结合全文分析。（6 分）</p>
+              <p><b>答：</b>①作者以「老屋的灯」为物象，写灯的旧、暗、暖（1 分）；②通过母亲拨灯芯、灯下纳鞋底、邻居问候等细节，把灯与母爱、守望联系起来（2 分）；③灯在贫寒日子里照亮「我」读书，象征母亲对「我」的守望和困境中不灭的热望（2 分）；④结尾「那盏灯一直没有灭」点明主旨，使抽象情感具体可感、含蓄深沉（1 分）。</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="qt-card searchable" id="qt-12" data-cat="appreciate" data-keywords="语言风格 语言特色 用词 句式 质朴 含蓄 幽默 口语">
+          <div class="qt-head">
+            <div class="qt-num">12</div>
+            <div class="qt-title-wrap">
+              <h3>语言风格 / 语言特色题</h3>
+              <p class="qt-ask">题干长这样：<b>本文的语言有什么特色？请结合语句分析语言风格。</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-12"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag accent">赏析类</span><span class="tag">中频</span><span class="tag plain">4–5 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>用词</b>：口语 / 书面语、叠词、方言、动词形容词、色彩词。</li>
+                <li><b>句式</b>：长短句、整散句、排比、反复、设问。</li>
+                <li><b>语气与修辞</b>：幽默、讽刺、含蓄、直白、比喻、通感、白描。</li>
+                <li><b>整体一致性</b>：语言风格与作者情感 / 主旨是否契合。</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li>风格题 = <b>观点（风格词）+ 例子（引用）+ 效果</b>，缺一不可。</li>
+                <li>不能只写「优美」「生动」：要用准确的风格词（质朴自然 / 含蓄蕴藉 / 幽默讽刺……）。</li>
+                <li>风格词要与文本一致：写乡土亲情别答「辛辣犀利」。</li>
+                <li>可答「整体风格 + 局部变化」：如「整体质朴，结尾议论处转为深沉含蓄」。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">风格</span>用 2–3 个风格词概括：本文语言……。</li>
+              <li><span class="layer-tag">例证</span>引用一句，指出用词 / 句式 / 修辞特点。</li>
+              <li><span class="layer-tag">效果</span>写出了……，营造了……氛围 / 增强了……表现力。</li>
+              <li><span class="layer-tag">主旨</span>与作者……的情感 / 全文……的主旨相契合。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="本文语言……（风格词）。如「……」一句，运用……（叠词/短句/口语/比喻），……，生动地表现了……，与作者……的情感相契合。">复制</button>
+            </div>
+            <p>本文语言<b>……</b>（风格词）。如「<b>……</b>」一句，运用<b>……</b>（叠词 / 短句 / 口语 / 比喻），<b>……</b>，生动地表现了<b>……</b>，与作者<b>……</b>的情感相契合。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag">质朴自然</span><span class="tag">清新明快</span><span class="tag accent">含蓄蕴藉</span><span class="tag">典雅凝练</span><span class="tag">幽默讽刺</span><span class="tag">辛辣犀利</span><span class="tag">沉郁悲凉</span><span class="tag">口语化</span><span class="tag">长短句</span><span class="tag">叠词</span><span class="tag">反复 / 复沓</span><span class="tag">白描</span><span class="tag">工笔</span><span class="tag accent">气韵生动</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>《老屋的灯》的语言有什么特色？请结合语句分析。（5 分）</p>
+              <p><b>答：</b>①语言质朴自然、含蓄深情（2 分）；②用词上多用叠词与口语，如「斑斑驳驳」「颤颤」「滑腻腻」写出老屋与灯火的质感，「娃儿要念书呢」一句口语自然亲切（1 分）；③句式上长短句结合，叙述平缓，如「灯光从门缝里漏出来，像一小勺温热的蜜，慢慢淌在门外的青石板上」，比喻新颖，节奏舒缓（1 分）；④整体语言与怀旧、感恩的情感相契合，结尾议论转为深沉，增强了感染力（1 分）。</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="qt-card searchable" id="qt-13" data-cat="structure" data-keywords="结尾 结尾作用 妙处 好处 能否删去 最后一段 卒章显志 留白">
+          <div class="qt-head">
+            <div class="qt-num">13</div>
+            <div class="qt-title-wrap">
+              <h3>结尾作用 / 结尾妙处题</h3>
+              <p class="qt-ask">题干长这样：<b>结尾有什么作用？结尾能否删去？这样结尾有什么好处？</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-13"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag gold">结构类</span><span class="tag accent">高频</span><span class="tag plain">4–5 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>结尾写了什么</b>：景 / 事 / 议论 / 抒情 / 留白。</li>
+                <li><b>与开头、标题的关系</b>：照应？呼应？点题？</li>
+                <li><b>结尾方式</b>：卒章显志 / 首尾呼应 / 以景结情 / 留白 / 戛然而止 / 出人意料。</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li>结尾段作用<b>不能只答「总结全文」</b>：要答结构 + 内容 + 手法 + 读者。</li>
+                <li>「以景结情」= 借景抒情 + 留白；「戛然而止」= 突然收束，余味无穷。</li>
+                <li>问「能否删去」：先表态不能，再答结尾的 4 层作用 + 删去后的损失。</li>
+                <li>结尾议论句要联系<b>主旨</b>，结尾景物句要联系<b>情感与氛围</b>。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">结构</span>照应开头 / 标题，总结全文，使结构完整。</li>
+              <li><span class="layer-tag">内容</span>点明 / 升华……主旨，表达……情感。</li>
+              <li><span class="layer-tag">手法</span>卒章显志 / 以景结情 / 留白 / 戛然而止 / 首尾呼应 / 象征。</li>
+              <li><span class="layer-tag">读者</span>言有尽而意无穷，留下想象空间，余味无穷。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="结尾写……，在结构上照应开头/标题，总结全文；内容上点明/升华……的主旨；手法上以……收束，言有尽而意无穷，给读者留下想象空间。">复制</button>
+            </div>
+            <p>结尾写<b>……</b>，在结构上照应开头 / 标题，总结全文；内容上点明 / 升华<b>……</b>的主旨；手法上以<b>……</b>收束，言有尽而意无穷，给读者留下想象空间。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag">照应 / 首尾呼应</span><span class="tag accent">卒章显志</span><span class="tag accent">留白</span><span class="tag">戛然而止</span><span class="tag">以景结情</span><span class="tag">升华主题</span><span class="tag">象征</span><span class="tag">借景抒情</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>结尾「那盏灯，其实一直没有灭」有什么妙处？（5 分）</p>
+              <p><b>答：</b>①结构上：照应标题与开头，首尾呼应，使结构完整（1 分）；②内容上：由实入虚，从老屋的煤油灯升华为心中的灯，卒章显志（1 分）；③手法上：运用象征 / 议论抒情，含蓄地表达对母亲与故乡的怀念，点明灯是「守望与热望」的主旨（2 分）；④效果上：言简意赅，戛然而止，给读者留下回味与想象空间（1 分）。</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="qt-card searchable" id="qt-14" data-cat="structure" data-keywords="倒叙 插叙 顺叙 详略 时空 时间 空间 能否删去 为什么详写">
+          <div class="qt-head">
+            <div class="qt-num">14</div>
+            <div class="qt-title-wrap">
+              <h3>叙述顺序 / 详略 / 时空安排题</h3>
+              <p class="qt-ask">题干长这样：<b>为什么用倒叙 / 插叙？为什么详写××、略写××？某段能否删去？</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-14"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag gold">结构类</span><span class="tag">中频</span><span class="tag plain">4–5 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>叙述顺序</b>：顺叙 / 倒叙 / 插叙 / 补叙（倒叙是整体，插叙是局部）。</li>
+                <li><b>详略</b>：哪段详写（对话、动作、细节多）？哪段略写（概述、过渡）？</li>
+                <li><b>时空</b>：时间跨度、地点转换、今昔对比、移步换景。</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li>倒叙作用：设置悬念 / 避免平铺直叙 / 突出结局或情感 / 首尾呼应。</li>
+                <li>插叙作用：补充背景 / 丰富内容 / 推动情感 / 结构曲折 / 照应下文。</li>
+                <li>详略题要答<b>为什么详、为什么略</b>：详写处=情感最浓/主题最关键。</li>
+                <li>「能否删去」先表态，再答内容 + 结构 + 主题 + 删去后的损失。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">判断</span>运用了……（倒叙 / 插叙 / 详略 / 今昔对比 / 移步换景）。</li>
+              <li><span class="layer-tag">内容</span>补充 / 突出了……，交代了……。</li>
+              <li><span class="layer-tag">结构</span>设置悬念 / 避免平铺直叙 / 为下文作铺垫 / 照应 / 使情节曲折 / 重点突出。</li>
+              <li><span class="layer-tag">主题</span>突出……情感，深化……主旨。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="这里运用了……（倒叙/插叙/详略），补充/突出了……，使文章避免平铺直叙/重点突出，为下文……作铺垫，更好地表达了……。">复制</button>
+            </div>
+            <p>这里运用了<b>……</b>（倒叙 / 插叙 / 详略），补充 / 突出了<b>……</b>，使文章避免平铺直叙 / 重点突出，为下文<b>……</b>作铺垫，更好地表达了<b>……</b>。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag">倒叙</span><span class="tag">插叙</span><span class="tag">顺叙</span><span class="tag">详略</span><span class="tag">今昔对比</span><span class="tag">移步换景</span><span class="tag">时空转换</span><span class="tag">悬念</span><span class="tag">铺垫</span><span class="tag">照应</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>文章第⑤段写「我」回老屋收拾东西、看到积灰的煤油灯回忆往事，这一插叙有什么作用？（4 分）</p>
+              <p><b>答：</b>①内容上：交代母亲去世后老屋与灯的现状，补充「我」离开老屋后的经历（1 分）；②结构上：由眼前的灯自然引出对黄昏灯下往事的回忆，承上启下，避免平铺直叙（1 分）；③情感上：以「灯罩里的油烟」「薄薄的灰」与记忆中的暖光形成对比，突出物是人非的伤感与怀念（1 分）；④主题上：为结尾「那盏灯一直没有灭」的领悟作铺垫，深化守望与热望的主旨（1 分）。</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="qt-card searchable" id="qt-15" data-cat="structure" data-keywords="夹叙夹议 议论 抒情句 画线句 作用 表达效果 卒章显志">
+          <div class="qt-head">
+            <div class="qt-num">15</div>
+            <div class="qt-title-wrap">
+              <h3>夹叙夹议 / 议论抒情句作用题</h3>
+              <p class="qt-ask">题干长这样：<b>文中插入议论有什么作用？画线句（议论 / 抒情）有什么表达效果？</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-15"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag gold">结构类</span><span class="tag accent">高频</span><span class="tag plain">4–5 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>位置</b>：段中 / 段尾 / 结尾，决定结构作用（承上启下 / 总结 / 点题）。</li>
+                <li><b>内容</b>：这句议论概括了什么？点明了什么道理？</li>
+                <li><b>与叙事的关系</b>：先叙后议 / 先议后叙 / 边叙边议。</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li><b>叙是基础，议是深化</b>：议论句常是主旨句，要联系全文。</li>
+                <li>不要只翻译句子：要答「概括了…… + 揭示了……道理 + 深化……主题」。</li>
+                <li>点明议论方式：<b>画龙点睛 / 卒章显志 / 夹叙夹议</b>。</li>
+                <li>抒情句要答「直接抒情 / 间接抒情」及情感。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">内容</span>概括 / 点明……，把……上升到……道理。</li>
+              <li><span class="layer-tag">结构</span>承上启下 / 总结上文 / 引出下文 / 照应前文。</li>
+              <li><span class="layer-tag">主题</span>画龙点睛 / 深化主题 / 卒章显志。</li>
+              <li><span class="layer-tag">情感</span>表达作者……的态度 / 情感。</li>
+              <li><span class="layer-tag">读者</span>引发思考 / 产生共鸣。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="该句以议论收束/穿插于叙述之中，概括了……，在结构上……，画龙点睛地揭示了……的道理，深化了……的主题，引发读者思考。">复制</button>
+            </div>
+            <p>该句以议论收束 / 穿插于叙述之中，概括了<b>……</b>，在结构上<b>……</b>，画龙点睛地揭示了<b>……</b>的道理，深化了<b>……</b>的主题，引发读者思考。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag accent">夹叙夹议</span><span class="tag accent">画龙点睛</span><span class="tag accent">卒章显志</span><span class="tag">借景抒情</span><span class="tag">层递</span><span class="tag">对比</span><span class="tag">反讽</span><span class="tag">以小见大</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>文章第⑥段「老屋的灯从来不只是照亮的——它照着的是一个人对另一个人的守望，是贫寒日子里不肯熄灭的一点热望」有什么作用？（5 分）</p>
+              <p><b>答：</b>①内容上：由老屋的灯升华到「守望」与「热望」，点明灯的精神内涵（1 分）；②结构上：总结上文对母亲点灯、灯下读书等往事的叙述，引出结尾「那盏灯一直没有灭」的收束（1 分）；③手法上：运用夹叙夹议、卒章显志，使文章由事入理、由实到虚（1 分）；④主题上：画龙点睛地深化了怀念母亲、珍视亲情与希望的主旨（1 分）；⑤表达作者对母亲的感激与领悟，引发读者对「守望」的共鸣与思考（1 分）。</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="qt-card searchable" id="qt-16" data-cat="inquiry" data-keywords="探究 开放 启示 理解 看法 联系生活 谈谈">
+          <div class="qt-head">
+            <div class="qt-num">16</div>
+            <div class="qt-title-wrap">
+              <h3>探究 / 开放 / 启示题</h3>
+              <p class="qt-ask">题干长这样：<b>结合全文，谈谈你对……的理解；你从中得到什么启示；联系生活谈谈看法。</b></p>
+            </div>
+            <button type="button" class="master-btn" data-master-id="qt-16"><span>○</span><span>标记已掌握</span></button>
+          </div>
+          <div class="qt-tags"><span class="tag">探究类</span><span class="tag gold">拉开差距</span><span class="tag plain">5–8 分</span></div>
+
+          <div class="qt-grid">
+            <div class="qt-block qt-locate">
+              <h4>① 审题定位：回文找什么</h4>
+              <ul>
+                <li><b>题干核心词</b>：理解 / 启示 / 看法 / 评价 / 作用。</li>
+                <li><b>文中对应主旨句</b>：结尾议论句、标题、反复出现的句子。</li>
+                <li><b>联系生活的角度</b>：学习 / 亲情 / 成长 / 社会 / 文化。</li>
+              </ul>
+            </div>
+            <div class="qt-block qt-warn">
+              <h4>⑤ 避坑 / 加分</h4>
+              <ul>
+                <li>观点<b>不能偏题</b>：必须从文本主旨出发，不要另起炉灶。</li>
+                <li>必须有<b>文本依据</b>：引用或概括文中一处内容。</li>
+                <li>联系生活要<b>具体、简短</b>（1–2 句），不要长篇抒情。</li>
+                <li>分点作答：观点 / 依据 / 分析 / 生活 / 回扣，五步清晰。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="qt-structure">
+            <h4>② 答题结构（按层写）</h4>
+            <ol>
+              <li><span class="layer-tag">观点</span>紧扣文本主旨，1 句表明态度：我认为……。</li>
+              <li><span class="layer-tag">依据</span>文中……（引用 / 概括），说明……。</li>
+              <li><span class="layer-tag">分析</span>因为……所以……；这说明了……。</li>
+              <li><span class="layer-tag">生活</span>在生活中……（例子 / 自身体验 1–2 句）。</li>
+              <li><span class="layer-tag">回扣</span>因此，我们应当…… / 这启示我们……。</li>
+            </ol>
+          </div>
+
+          <div class="qt-template">
+            <div class="qt-template-head">
+              <h4>③ 考场模板句（直接填）</h4>
+              <button type="button" class="copy-btn" data-copy="我认为……。文中……（依据），说明……；在生活中，……；因此，我们应当……。">复制</button>
+            </div>
+            <p>我认为<b>……</b>。文中<b>……</b>（依据），说明<b>……</b>；在生活中，<b>……</b>；因此，我们应当<b>……</b>。</p>
+          </div>
+
+          <div class="qt-block qt-ammo">
+            <h4>④ 术语弹药</h4>
+            <div class="tag-row"><span class="tag">主旨</span><span class="tag accent">象征</span><span class="tag">以小见大</span><span class="tag accent">母题</span><span class="tag">卒章显志</span><span class="tag">对比</span></div>
+          </div>
+
+          <details class="qt-example">
+            <summary>微型示例</summary>
+            <div class="ex-body">
+              <p><b>问：</b>结合全文，谈谈你对「守望」的理解。（6 分）</p>
+              <p><b>答：</b>①我认为「守望」是亲人在平凡日子里默默的陪伴与期盼（2 分）；②文中母亲黄昏点灯、灯下纳鞋底、守着老屋等「我」读书，灯是她守望的化身；母亲去世后，「我」在异乡点灯才领悟这份守望（2 分）；③这种守望不轰轰烈烈，却像贫寒日子里不肯熄灭的一点热望，支撑人走过黑暗（1 分）；④在生活中，我们也应珍惜并回应父母的守望，常回家看看、好好生活（1 分）。</p>
+            </div>
+          </details>
+        </article>
+
+      </div>
+
+
+      <section class="topic-section" id="sec-ammo">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Part 04 · Terminology Arsenal</p>
+            <h2 class="section-title">散文术语弹药库</h2>
+            <p class="section-lead">散文术语按功能分五组：<strong>抒情方式、描写手法、结构手法、语言修辞、评价词</strong>。答题时先判断题目在问哪一组，再挑最准确的一个术语，不要跨组乱贴标签。</p>
+          </div>
+          <div class="section-head-actions">
+            <button type="button" class="master-btn" data-master-id="sec-ammo"><span>○</span><span>标记已掌握</span></button>
+          </div>
+        </div>
+
+        <div class="ammo-grid">
+          <div class="ammo-card">
+            <h4>一、抒情方式 <span class="tag accent">怎么抒情</span></h4>
+            <p class="ammo-when">用于：情感主旨题、写景/写物作用题、表现手法题</p>
+            <ul>
+              <li><b>借景抒情</b>：借自然景物抒发情感，写景是手段、抒情是目的，追求情景交融。</li>
+              <li><b>托物言志</b>：借某一物体寄托志向、品格、哲理；物与志要有内在相似点。</li>
+              <li><b>寓情于景</b>：把情感融进景物描写里，景中含情、不直说。</li>
+              <li><b>直抒胸臆</b>：直接抒情，不借助景/物/事，情感强烈直白。</li>
+              <li><b>借事抒情 / 借人抒情</b>：通过叙事或写人寄托情感。</li>
+              <li><b>象征</b>：用具体物象暗示抽象观念（灯→守望与热望；白杨→北方农民）。</li>
+              <li><b>卒章显志</b>：结尾点明主旨、升华情感。</li>
+            </ul>
+          </div>
+
+          <div class="ammo-card">
+            <h4>二、描写手法 <span class="tag">怎么写景 / 物 / 人</span></h4>
+            <p class="ammo-when">用于：词句赏析题、景物/物象作用题、人物题、语言风格题</p>
+            <ul>
+              <li><b>写景状物</b>：多侧面、多感官（视/听/嗅/味/触）、动静结合、虚实结合、点面结合，抓特征、形神兼备。</li>
+              <li><b>细节描写</b>：细小的动作、物件、神态，以小见大、传神。</li>
+              <li><b>白描</b>：寥寥几笔，不加渲染，抓住特征；<b>工笔</b>：精雕细刻，层层铺陈。</li>
+              <li><b>人物描写</b>：外貌、语言、动作、心理、神态、细节。</li>
+              <li><b>侧面描写</b>：他人衬托、环境烘托、他人评价、对比。</li>
+              <li><b>动静结合 / 虚实结合 / 感官结合</b>：画面更有层次；感官互通即<b>通感变形</b>。</li>
+            </ul>
+          </div>
+
+          <div class="ammo-card">
+            <h4>三、结构手法 <span class="tag gold">怎么谋篇</span></h4>
+            <p class="ammo-when">用于：段落作用题、标题题、线索题、结尾题、叙述顺序题</p>
+            <ul>
+              <li><b>线索</b>：物线、人线、情线、事线、景线、明暗双线；作用是贯穿全文、组织材料。</li>
+              <li><b>欲扬先抑</b>：先贬抑铺垫，后翻转褒扬；反差、波澜、人物更立体。</li>
+              <li><b>衬托</b>：有主有次，正衬（同向）/ 反衬（反向：以动衬静、以乐衬哀）。</li>
+              <li><b>对比</b>：双方并列、不分主次，突出差异。</li>
+              <li><b>渲染烘托</b>：反复点染环境氛围，侧面搭台，主体可以不出场。</li>
+              <li><b>以小见大</b>：小事/小物折射大主题；<b>夹叙夹议</b>：叙为基础、议为深化。</li>
+              <li><b>层递</b>：三个以上按等级逐层递升或递降；<b>伏笔 / 照应 / 悬念 / 详略 / 留白 / 倒叙 / 插叙</b>。</li>
+            </ul>
+          </div>
+
+          <div class="ammo-card">
+            <h4>四、语言修辞 <span class="tag accent">怎么用词造句</span></h4>
+            <p class="ammo-when">用于：词句赏析题、炼字题、语言风格题</p>
+            <ul>
+              <li><b>比喻 / 拟人 / 排比 / 对偶 / 引用 / 设问 / 反问（反诘）</b>：常规修辞。</li>
+              <li><b>夸张变形</b>：扩大、缩小、超前，或改变形态比例。</li>
+              <li><b>通感变形</b>：感官互通挪移（清香→歌声；光影→名曲）。</li>
+              <li><b>双关 / 反语 / 反讽</b>：言在此而意在彼；说反话；明褒暗贬。</li>
+              <li><b>反复 / 复沓 / 叠词</b>：相同词句重复；同中有变；词语重叠。</li>
+              <li><b>互文</b>：前后互补，合起来才完整；<b>超常搭配</b>：词语组合突破常规。</li>
+              <li><b>化虚为实</b>：抽象情感化为可见可触形象；<b>陌生化</b>：使熟悉变陌生。</li>
+            </ul>
+          </div>
+
+          <div class="ammo-card">
+            <h4>五、评价 / 效果词 <span class="tag gold">怎么评</span></h4>
+            <p class="ammo-when">用于：所有赏析题的「效果层」与收尾句</p>
+            <ul>
+              <li><b>写景评语</b>：情景交融、虚实相生、意境优美、形神兼备、气韵生动。</li>
+              <li><b>语言评语</b>：含蓄蕴藉、言简意丰、质朴自然、清新明快、富有张力、耐人寻味。</li>
+              <li><b>结构评语</b>：形散神聚、以小见大、层层推进、波澜起伏、首尾呼应、画龙点睛、卒章显志。</li>
+              <li><b>读者评语</b>：发人深省、余味无穷、言有尽而意无穷、引发共鸣。</li>
+            </ul>
+          </div>
+
+          <div class="ammo-card">
+            <h4>六、答题高频「术语对」<span class="tag">别用错</span></h4>
+            <p class="ammo-when">考场最易张冠李戴的 6 组，一句话辨清</p>
+            <ul>
+              <li><b>借景抒情 vs 托物言志</b>：景中见情 vs 物中见志。</li>
+              <li><b>衬托 vs 对比</b>：有主有次 vs 并列不分主次。</li>
+              <li><b>渲染烘托 vs 衬托</b>：侧面造氛围、主体可不出场 vs 两两映照、主体在场。</li>
+              <li><b>反语 vs 反讽</b>：可亲昵可讽刺 vs 只用于讽刺批判。</li>
+              <li><b>写景状物 vs 借景抒情</b>：怎么写（技法）vs 为什么写（抒情）。</li>
+              <li><b>象征 vs 比喻</b>：具体→抽象、贯穿全篇 vs 具体→具体、局部。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout tip">
+          <div class="callout-title">术语使用三条纪律</div>
+          <ol style="margin-bottom:0;">
+            <li><strong>一个得分点只用一个主术语</strong>：如「通感变形（兼比喻）」，不要写「比喻、拟人、夸张、象征」四个并列却不解释。</li>
+            <li><strong>术语后面必须跟文本</strong>：写出「把什么写成什么 / 怎么安排」，否则术语不给分。</li>
+            <li><strong>术语要配效果</strong>：内容（写出了什么）+ 情感（表达了什么）+ 结构（铺垫/照应/线索）至少答两层。</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="topic-section" id="sec-wordbank">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Word Bank · Say It Precisely</p>
+            <h2 class="section-title">风格词 / 情感词 / 效果词</h2>
+            <p class="section-lead">赏析题的语言要「准确」而不是「华丽」。下面这些词，挑最贴文本的 2–3 个用即可，不要堆砌。</p>
+          </div>
+          <div class="section-head-actions">
+            <button type="button" class="master-btn" data-master-id="sec-wordbank"><span>○</span><span>标记已掌握</span></button>
+          </div>
+        </div>
+
+        <h4 class="wordbank-title">语言风格词（问「语言有什么特色」时用）</h4>
+        <div class="wordbank">
+          <span>质朴自然</span><span>清新明快</span><span>含蓄蕴藉</span><span>典雅凝练</span><span>幽默讽刺</span><span>辛辣犀利</span><span>沉郁悲凉</span><span>口语化</span><span>方言味</span><span>长短句交错</span><span>整散结合</span><span>节奏舒缓</span><span>笔调轻灵</span><span>白描传神</span><span>工笔细腻</span><span>深沉含蓄</span><span>平实真挚</span><span>简练有力</span>
+        </div>
+
+        <h4 class="wordbank-title">情感词（问「表达了什么情感」时用）</h4>
+        <div class="wordbank">
+          <span>怀念</span><span>眷恋</span><span>感激</span><span>愧疚</span><span>自责</span><span>赞美</span><span>敬重</span><span>同情</span><span>惋惜</span><span>惆怅</span><span>孤独</span><span>悲凉</span><span>喜悦</span><span>宁静</span><span>豁达</span><span>领悟</span><span>反思</span><span>批判</span><span>讽刺</span><span>期盼</span>
+        </div>
+
+        <h4 class="wordbank-title">主旨 / 道理词（问「主旨是什么」时用）</h4>
+        <div class="wordbank">
+          <span>亲情可贵</span><span>守望与陪伴</span><span>故乡情结</span><span>传统坚守</span><span>生命哲思</span><span>平凡中的伟大</span><span>成长与领悟</span><span>人与自然</span><span>时间与记忆</span><span>小人物的大情怀</span><span>困境中的希望</span><span>文化传承</span>
+        </div>
+
+        <h4 class="wordbank-title">效果词（赏析题「效果层」与收尾句用）</h4>
+        <div class="wordbank">
+          <span>生动形象</span><span>具体可感</span><span>形神兼备</span><span>气韵生动</span><span>情景交融</span><span>虚实相生</span><span>含蓄蕴藉</span><span>言简意丰</span><span>耐人寻味</span><span>发人深省</span><span>以小见大</span><span>波澜起伏</span><span>层层推进</span><span>一唱三叹</span><span>画龙点睛</span><span>卒章显志</span><span>余味无穷</span><span>出人意料又情理之中</span><span>言有尽而意无穷</span>
+        </div>
+
+        <div class="callout example">
+          <div class="callout-title">把词库变成句子：三步拼接</div>
+          <p style="margin-bottom:0;"><strong>第一步（手法）</strong>：运用了……；<strong>第二步（文本 + 效果词）</strong>：把……写成……，生动形象地写出了……的……；<strong>第三步（情感 + 主旨词）</strong>：表达了……的怀念 / 赞美，深化了……的主旨。<br>例：运用比喻与通感变形，把门缝漏出的灯光比作「一小勺温热的蜜」，生动形象地写出灯光的柔和温暖，营造温馨宁静的氛围，表达了作者对母亲与老屋灯光的深切怀念。</p>
+        </div>
+      </section>
+
+
+      <section class="topic-section sec-sample" id="sec-sample">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Part 05 · Full Demo · One Prose, Seven Questions</p>
+            <h2 class="section-title">整篇示范：《老屋的灯》7 题全解</h2>
+            <p class="section-lead">左边是原创示范散文，右边是 7 道覆盖全部核心题型的题与<strong>分层满分答案</strong>（标出每层得分点）。先遮住答案自己写，再对照「对应题型」回看答题结构。</p>
+          </div>
+          <div class="section-head-actions">
+            <button type="button" class="master-btn" data-master-id="sec-sample"><span>○</span><span>标记已掌握</span></button>
+          </div>
+        </div>
+
+        <div class="sample-layout">
+          <div class="sample-essay">
+            <h3>老屋的灯</h3>
+            <p class="essay-meta">原创示范散文 · 约 700 字 · 借景抒情 / 托物言志 / 欲扬先抑 / 细节描写</p>
+            <p><span class="pnum">1</span>老屋是怕黑的。至少在我小时候，它总是阴沉沉地蹲在巷子尽头，像一个打盹的老人。屋顶的瓦片缺了几角，风一吹，便呜呜地响；墙根长满青苔，一脚踩上去，滑腻腻的。我不喜欢回老屋，尤其不喜欢它的夜晚——黑得像一口倒扣的锅，压得人喘不过气。</p>
+            <p><span class="pnum">2</span>可母亲偏要在这样黑的老屋里，点一盏灯。</p>
+            <p><span class="pnum">3</span>那是一盏旧煤油灯，玻璃灯罩被烟熏得发黄，灯座上的漆也掉得斑斑驳驳。每到黄昏，母亲便把它端到八仙桌上，划一根火柴，「哧」的一声，一豆火苗便颤颤地立起来。她俯下身，用针尖轻轻拨去灯芯上的焦结，火光便亮了一分，把她的影子投在墙上，忽大忽小，像一棵被风吹动的树。</p>
+            <p><span class="pnum">4</span>我趴在桌边写作业，母亲坐在对面纳鞋底。灯光只够照亮方桌这么大的一块地方，桌外便是浓稠的黑暗。可奇怪的是，只要那盏灯亮着，我便觉得整个老屋都暖了。灯光从门缝里漏出来，像一小勺温热的蜜，慢慢淌在门外的青石板上。路过的邻居总要探头问一句：「又点灯啦？」母亲便笑着应一声：「娃儿要念书呢。」</p>
+            <p><span class="pnum">5</span>后来我去了城里读中学，老屋的灯便只剩下母亲一个人守着了。再后来，母亲也走了。我回去收拾东西，那盏煤油灯还搁在八仙桌上，灯罩里的油烟早已凝成一层洗不掉的黄。我伸手去擦，指尖触到的却是一层薄薄的灰。我忽然想起那些黄昏：母亲拨灯芯的手，墙上晃动的影子，还有门缝外那一道暖黄的光。</p>
+            <p><span class="pnum">6</span>如今，我也在异乡的窗前点一盏灯。台灯很亮，亮得有些刺眼，可我总觉得少了点什么。直到有一夜停电，我点起一支蜡烛，看那小小的火苗在风里轻轻地摇，才忽然明白：老屋的灯从来不只是照亮的——它照着的是一个人对另一个人的守望，是贫寒日子里不肯熄灭的一点热望。</p>
+            <p><span class="pnum">7</span>那盏灯，其实一直没有灭。</p>
+          </div>
+
+          <div class="sample-qa">
+            <div class="sample-q">
+              <div class="sq-head"><span class="sq-num">Q1</span><p class="sq-stem">文章围绕「灯」写了哪些画面？请简要概括。（4 分）</p></div>
+              <a class="sq-type" href="#qt-01">对应题型 01 · 内容理解与概括</a>
+              <div class="sample-answer">
+                <span class="sa-label">参考答案（分层给分）</span>
+                <p>①母亲黄昏时在八仙桌上点亮煤油灯、拨灯芯；②「我」在灯下写作业，母亲在对面纳鞋底；③邻居路过探头问候；④「我」回老屋收拾，看到积灰的煤油灯回忆往事；⑤「我」在异乡窗前点灯，领悟灯的意义。<span class="pt">（每点 1 分，答出 4 点即可）</span><span class="score">4 分</span></p>
+              </div>
+            </div>
+
+            <div class="sample-q">
+              <div class="sq-head"><span class="sq-num">Q2</span><p class="sq-stem">赏析句子：「灯光从门缝里漏出来，像一小勺温热的蜜，慢慢淌在门外的青石板上。」（6 分）</p></div>
+              <a class="sq-type" href="#qt-03">对应题型 03 · 词句赏析</a>
+              <div class="sample-answer">
+                <span class="sa-label">参考答案（分层给分）</span>
+                <p>①运用比喻，把门缝漏出的灯光比作「一小勺温热的蜜」。<span class="pt">（手法 + 文本，2 分）</span></p>
+                <p>②「漏」「淌」两个动词化静为动，写出灯光柔和、缓慢、温暖的特点。<span class="pt">（炼字 + 效果，2 分）</span></p>
+                <p>③营造温馨宁静的氛围，表现老屋灯下的暖意与母亲守望的温情，表达「我」对那段时光的怀念。<span class="pt">（氛围 + 情感，2 分）</span></p>
+              </div>
+            </div>
+
+            <div class="sample-q">
+              <div class="sq-head"><span class="sq-num">Q3</span><p class="sq-stem">「灯光从门缝里漏出来」中的「漏」字能否换成「照」？为什么？（4 分）</p></div>
+              <a class="sq-type" href="#qt-04">对应题型 04 · 炼字 / 替换 / 删去</a>
+              <div class="sample-answer">
+                <span class="sa-label">参考答案（分层给分）</span>
+                <p>①不能。<span class="pt">（表态，1 分）</span></p>
+                <p>②「漏」本义是液体或光线从缝隙渗出，写出灯光从门缝细细流出、轻柔缓慢、遮不住的情态；与下文「像一小勺温热的蜜，慢慢淌」相呼应，富有画面感。<span class="pt">（释义 + 效果，2 分）</span></p>
+                <p>③「照」只交代光线照射，直白且力度过强，缺少「漏」的含蓄温柔，削弱了老屋灯光的暖意。<span class="pt">（对比损失，1 分）</span></p>
+              </div>
+            </div>
+
+            <div class="sample-q">
+              <div class="sq-head"><span class="sq-num">Q4</span><p class="sq-stem">文章第①段写老屋的破旧、昏暗和「我」的不喜欢，有什么作用？（4 分）</p></div>
+              <a class="sq-type" href="#qt-05">对应题型 05 · 段落作用（开头）</a>
+              <div class="sample-answer">
+                <span class="sa-label">参考答案（分层给分）</span>
+                <p>①内容上：交代老屋破旧、昏暗的环境，点明「我」小时候对老屋的排斥。<span class="pt">（内容，1 分）</span></p>
+                <p>②手法上：与下文母亲点灯后老屋的温暖形成对比，欲扬先抑，突出「灯」带来的暖意。<span class="pt">（手法，1 分）</span></p>
+                <p>③结构上：为下文写母亲点灯、灯下写作业作铺垫，引出线索「灯」。<span class="pt">（结构，1 分）</span></p>
+                <p>④主题上：以老屋的暗反衬灯的亮与暖，为结尾「灯一直没有灭」的怀念与领悟蓄势。<span class="pt">（主题，1 分）</span></p>
+              </div>
+            </div>
+
+            <div class="sample-q">
+              <div class="sq-head"><span class="sq-num">Q5</span><p class="sq-stem">以「老屋的灯」为题，有什么作用？（4 分）</p></div>
+              <a class="sq-type" href="#qt-06">对应题型 06 · 标题含义与作用</a>
+              <div class="sample-answer">
+                <span class="sa-label">参考答案（分层给分）</span>
+                <p>①「灯」是全文线索，围绕它写了母亲点灯、灯下学习、异乡点灯等画面。<span class="pt">（线索，1 分）</span></p>
+                <p>②概括文章主要内容，点明写作对象。<span class="pt">（内容，1 分）</span></p>
+                <p>③「老屋的灯」既指煤油灯，又象征母亲的守望、贫寒日子里的热望，托物言志 / 象征，含蓄揭示主题。<span class="pt">（含义 + 手法 + 主题，1 分）</span></p>
+                <p>④设置悬念，引发读者思考「老屋的灯」有什么特别，奠定温暖怀旧的感情基调。<span class="pt">（读者 + 基调，1 分）</span></p>
+              </div>
+            </div>
+
+            <div class="sample-q">
+              <div class="sq-head"><span class="sq-num">Q6</span><p class="sq-stem">结尾「那盏灯，其实一直没有灭」有什么妙处？（5 分）</p></div>
+              <a class="sq-type" href="#qt-13">对应题型 13 · 结尾作用 / 妙处</a>
+              <div class="sample-answer">
+                <span class="sa-label">参考答案（分层给分）</span>
+                <p>①结构上：照应标题与开头，首尾呼应，使结构完整。<span class="pt">（结构，1 分）</span></p>
+                <p>②内容上：由实入虚，从老屋的煤油灯升华为心中的灯，卒章显志。<span class="pt">（内容，1 分）</span></p>
+                <p>③手法上：运用象征 / 议论抒情，含蓄地表达对母亲与故乡的怀念，点明灯是「守望与热望」的主旨。<span class="pt">（手法 + 主题，2 分）</span></p>
+                <p>④效果上：言简意赅，戛然而止，给读者留下回味与想象空间。<span class="pt">（读者，1 分）</span></p>
+              </div>
+            </div>
+
+            <div class="sample-q">
+              <div class="sq-head"><span class="sq-num">Q7</span><p class="sq-stem">本文主要运用了托物言志（象征）的表现手法，请结合全文分析。（6 分）</p></div>
+              <a class="sq-type" href="#qt-11">对应题型 11 · 表现手法 / 艺术特色</a>
+              <div class="sample-answer">
+                <span class="sa-label">参考答案（分层给分）</span>
+                <p>①作者以「老屋的灯」为物象，写灯的旧、暗、暖。<span class="pt">（点明物象，1 分）</span></p>
+                <p>②通过母亲拨灯芯、灯下纳鞋底、邻居问候等细节，把灯与母爱、守望联系起来。<span class="pt">（文本依据，2 分）</span></p>
+                <p>③灯在贫寒日子里照亮「我」读书，象征母亲对「我」的守望和困境中不灭的热望。<span class="pt">（象征义，2 分）</span></p>
+                <p>④结尾「那盏灯一直没有灭」点明主旨，使抽象情感具体可感、含蓄深沉。<span class="pt">（主旨效果，1 分）</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout tip">
+          <div class="callout-title">从 7 题看「一篇散文的考点网」</div>
+          <p style="margin-bottom:0;">《老屋的灯》同时覆盖：<strong>概括（01）→ 句子赏析（03）→ 炼字（04）→ 开头段作用（05）→ 标题（06）→ 结尾（13）→ 表现手法（11）</strong>。复习时可以对任意一篇课堂散文做同样的事：先找线索与「神」，再自己出这 7 道题，能出题、能按结构答，就说明真的掌握了。</p>
+        </div>
+      </section>
+
+      <section class="topic-section" id="sec-checklist">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Last 10 Minutes · Exam Checklist</p>
+            <h2 class="section-title">考前 10 分钟清单</h2>
+            <p class="section-lead">进考场前只看这一页：读文、答题、检查三张清单 + 时间分配 + 最容易丢分的 10 个点。</p>
+          </div>
+          <div class="section-head-actions">
+            <button type="button" class="master-btn" data-master-id="sec-checklist"><span>○</span><span>标记已掌握</span></button>
+          </div>
+        </div>
+
+        <div class="check-grid">
+          <div class="check-card">
+            <h4>一、读文 3 分钟</h4>
+            <ul>
+              <li>看标题，圈关键词，预判散文类型。</li>
+              <li>标段序；圈出反复出现的<b>物 / 景 / 人 / 情</b>（线索）。</li>
+              <li>划出<b>抒情句、议论句、转折句</b>（神）。</li>
+              <li>判断类型：写景抒情 / 托物言志 / 写人叙事 / 议论随笔。</li>
+              <li>旁边标 2–3 个明显手法（欲扬先抑、对比、衬托、象征、通感、反复）。</li>
+            </ul>
+          </div>
+
+          <div class="check-card">
+            <h4>二、答题前</h4>
+            <ul>
+              <li>圈题干关键词：问<b>手法</b>、<b>作用</b>、<b>含义</b>、<b>情感</b>还是<b>主旨</b>？</li>
+              <li>判断题型编号（01–16），在草稿上写「题型 + 层数」。</li>
+              <li>看分值：2 分 2 点，4 分 2–3 层，6 分 3–4 层。</li>
+              <li>回文定位：找到对应段落，划出原文关键词。</li>
+            </ul>
+          </div>
+
+          <div class="check-card">
+            <h4>三、答题中</h4>
+            <ul>
+              <li>分点标号 ①②③；每层先写<b>术语 / 角度</b>，再写分析。</li>
+              <li>每层都有<b>原文依据</b>（引用关键词加引号）。</li>
+              <li>术语准确：衬托≠对比，借景抒情≠托物言志，反语≠反讽。</li>
+              <li>效果至少答两层：<b>内容 + 情感 / 结构 / 主题</b>。</li>
+              <li>最后用万能收尾句回扣<b>形散神聚 + 情感 + 主旨</b>。</li>
+            </ul>
+          </div>
+
+          <div class="check-card">
+            <h4>四、答题后检查</h4>
+            <ul>
+              <li>有没有<b>漏问</b>（双问句要分开答）？</li>
+              <li>有没有<b>错别字</b>（尤其术语：衬托、渲染、蕴藉、戛然而止）？</li>
+              <li>有没有<b>整句照抄</b>原文？改成自己的概括。</li>
+              <li>有没有<b>只答手法不答效果</b>？补上「写出了什么 / 表达了什么」。</li>
+              <li>有没有<b>回扣主旨</b>？最后一句检查。</li>
+            </ul>
+          </div>
+
+          <div class="check-card">
+            <h4>五、时间分配建议</h4>
+            <ul>
+              <li><b>3 分钟</b>：读文 + 标段 + 圈线索 + 划情语。</li>
+              <li><b>按分值分配</b>：2 分题约 2 分钟，4 分题约 4–5 分钟，6 分题约 7–8 分钟。</li>
+              <li><b>先易后难</b>：先拿概括、炼字、段落作用等结构题的分。</li>
+              <li><b>最后 3 分钟</b>：检查漏题、术语、错别字、主旨回扣。</li>
+            </ul>
+          </div>
+
+          <div class="check-card warn-card">
+            <h4>六、最容易丢分的 10 个点</h4>
+            <ol>
+              <li>堆术语不分析，一句话塞四个术语。</li>
+              <li>把「衬托」写成「对比」。</li>
+              <li>把「借景抒情」写成「托物言志」。</li>
+              <li>把「反语」写成「反讽」，或把「反诘」当设问。</li>
+              <li>「生动形象」后面不接「写出了什么」。</li>
+              <li>段落作用只答「承上启下」「总结全文」。</li>
+              <li>标题题只答含义不答作用，或只答作用不答含义。</li>
+              <li>人物题只贴标签，没有文本依据。</li>
+              <li>结尾题只答结构，不答主题与读者。</li>
+              <li>不分点、不引用原文、不回扣主旨。</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="callout example">
+          <div class="callout-title">最后背三句（进考场前默念）</div>
+          <p style="margin-bottom:0;"><strong>① 总公式：</strong>定手法 + 还原文本 + 析效果 + 点情感/读者。<br><strong>② 作用题：</strong>内容 + 结构 + 手法 + 人物/主题 + 读者。<br><strong>③ 收尾句：</strong>……使文章形散神聚，表达了……的情感，深化了……的主旨，给读者留下……的印象。</p>
+        </div>
+      </section>
+
+
+        <nav class="chapter-pager" aria-label="页内延伸导航">
+          <div><a class="pager-btn" href="#sec-index">← 回到 16 类题型速查</a></div>
+          <div><a class="pager-btn primary" href="#top">↑ 返回封面</a></div>
+          <div><a class="pager-btn" href="#sec-checklist">考前 10 分钟清单 →</a></div>
+        </nav>
+
+        <footer class="page-footer">
+          <p>依据《国际文凭大学预科项目中文 A 课程文学术语手册》（董宁编著）散文赏评常用术语 20–30 与教学主线前四讲整理 · 仅作复习使用</p>
+          <p class="footer-note">示范散文《老屋的灯》为原创教学文本，用于演示答题结构；考场请把模板中的「……」替换为试卷文本的具体内容。</p>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <button type="button" class="back-top-btn" id="backTopBtn" title="返回顶部">↑</button>
+
+  <script>
+(function () {
+  'use strict';
+
+  var THEME_KEY = 'ig_chi_prose_exam_theme';
+  var STORAGE_PREFIX = 'ig_chi_prose_exam_';
+  var htmlEl = document.documentElement;
+  var bodyEl = document.body;
+
+  var mastered = [];
+  try {
+    mastered = JSON.parse(localStorage.getItem(STORAGE_PREFIX + 'mastered') || '[]');
+    if (!Array.isArray(mastered)) mastered = [];
+  } catch (e) {
+    mastered = [];
+  }
+
+  var currentViewMode = localStorage.getItem(STORAGE_PREFIX + 'viewMode') || 'all';
+  var currentQuery = '';
+  var allDetailsOpen = false;
+
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function isMastered(id) { return mastered.indexOf(id) !== -1; }
+  function saveMastered() {
+    try { localStorage.setItem(STORAGE_PREFIX + 'mastered', JSON.stringify(mastered)); } catch (e) {}
+  }
+
+  /* ---------- 1. Theme ---------- */
+  var themeToggle = $('#themeToggle');
+  var themeIcon = $('#themeIcon');
+  function applyTheme(theme) {
+    htmlEl.setAttribute('data-theme', theme);
+    if (themeIcon) themeIcon.textContent = theme === 'dark' ? '☀' : '☾';
+    try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+  }
+  applyTheme(localStorage.getItem(THEME_KEY) || 'light');
+  if (themeToggle) {
+    themeToggle.addEventListener('click', function () {
+      applyTheme(htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    });
+  }
+
+  /* ---------- 2. Sidebar ---------- */
+  var sidebar = $('#sidebar');
+  var menuToggle = $('#menuToggle');
+  if (menuToggle && sidebar) {
+    menuToggle.addEventListener('click', function () { sidebar.classList.toggle('open'); });
+    $all('.nav-link', sidebar).forEach(function (lnk) {
+      lnk.addEventListener('click', function () {
+        if (window.innerWidth <= 980) sidebar.classList.remove('open');
+      });
+    });
+  }
+  $all('.nav-unit-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var unit = btn.closest('.nav-unit');
+      if (unit) unit.classList.toggle('collapsed');
+    });
+  });
+
+  /* ---------- 3. View mode ---------- */
+  function applyViewMode(mode) {
+    currentViewMode = mode;
+    bodyEl.classList.remove('mode-template', 'mode-qtypes', 'mode-sample');
+    if (mode !== 'all') bodyEl.classList.add('mode-' + mode);
+    $all('[data-view-mode]').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-view-mode') === mode);
+    });
+    try { localStorage.setItem(STORAGE_PREFIX + 'viewMode', mode); } catch (e) {}
+  }
+  $all('[data-view-mode]').forEach(function (btn) {
+    btn.addEventListener('click', function () { applyViewMode(btn.getAttribute('data-view-mode')); });
+  });
+  applyViewMode(currentViewMode);
+
+  /* ---------- 4. Mastery progress ---------- */
+  var progressText = $('#progressText');
+  var progressFill = $('#progressFill');
+  var masterBtns = $all('[data-master-id]');
+  var coreIds = ['sec-flow', 'sec-formula', 'sec-ammo', 'sec-sample', 'sec-checklist'];
+  for (var i = 1; i <= 16; i++) coreIds.push('qt-' + (i < 10 ? '0' + i : i));
+
+  function renderMastery() {
+    masterBtns.forEach(function (btn) {
+      var id = btn.getAttribute('data-master-id');
+      var on = isMastered(id);
+      btn.classList.toggle('is-mastered', on);
+      var spans = btn.querySelectorAll('span');
+      if (spans.length >= 2) {
+        spans[0].textContent = on ? '●' : '○';
+        spans[1].textContent = on ? '已掌握' : '标记已掌握';
+      }
+    });
+    $all('.qt-card').forEach(function (card) {
+      card.classList.toggle('is-mastered', isMastered(card.id));
+    });
+    $all('.nav-link').forEach(function (lnk) {
+      var href = lnk.getAttribute('href') || '';
+      if (href.charAt(0) === '#') lnk.classList.toggle('is-done', isMastered(href.slice(1)));
+    });
+    var done = coreIds.filter(isMastered).length;
+    if (progressText) progressText.textContent = done + '/' + coreIds.length;
+    if (progressFill) progressFill.style.width = (done / coreIds.length * 100).toFixed(1) + '%';
+  }
+
+  function toggleMaster(id) {
+    var idx = mastered.indexOf(id);
+    if (idx === -1) mastered.push(id); else mastered.splice(idx, 1);
+    saveMastered();
+    renderMastery();
+  }
+
+  masterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () { toggleMaster(btn.getAttribute('data-master-id')); });
+  });
+
+  /* ---------- 5. Search ---------- */
+  var searchInput = $('#searchInput');
+  var searchWrap = searchInput ? searchInput.closest('.search-wrap') : null;
+  var searchBar = $('#searchBar');
+  var searchSummary = $('#searchSummary');
+  var searchClear = $('#searchClear');
+  var searchResetBtn = $('#searchResetBtn');
+  var emptyNotice = $('#emptySearchNotice');
+  var searchUnits = $all('.qt-card, .searchable-row, .ammo-card, .check-card, .sample-q, .flow-card, .genre-card');
+
+  function runSearch(raw) {
+    currentQuery = (raw || '').trim().toLowerCase();
+    if (searchWrap) searchWrap.classList.toggle('has-value', !!currentQuery);
+
+    if (!currentQuery) {
+      searchUnits.forEach(function (u) { u.classList.remove('is-hidden'); });
+      $all('.topic-section').forEach(function (s) { s.classList.remove('is-search-empty'); });
+      if (searchBar) searchBar.classList.remove('show');
+      if (emptyNotice) emptyNotice.style.display = 'none';
+      return;
+    }
+
+    var hits = 0;
+    searchUnits.forEach(function (u) {
+      var hay = (u.textContent + ' ' + (u.getAttribute('data-keywords') || '')).toLowerCase();
+      var ok = hay.indexOf(currentQuery) !== -1;
+      u.classList.toggle('is-hidden', !ok);
+      if (ok) hits++;
+    });
+
+    $all('.topic-section').forEach(function (sec) {
+      var units = $all('.qt-card, .searchable-row, .ammo-card, .check-card, .sample-q, .flow-card, .genre-card', sec);
+      if (!units.length) return;
+      var visible = units.filter(function (u) { return !u.classList.contains('is-hidden'); }).length;
+      sec.classList.toggle('is-search-empty', visible === 0);
+    });
+
+    if (searchBar && searchSummary) {
+      searchSummary.textContent = '找到 ' + hits + ' 个匹配项';
+      searchBar.classList.add('show');
+    }
+    if (emptyNotice) emptyNotice.style.display = hits === 0 ? '' : 'none';
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener('input', function () { runSearch(searchInput.value); });
+    searchInput.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { searchInput.value = ''; runSearch(''); }
+    });
+  }
+  function resetSearch() {
+    if (searchInput) searchInput.value = '';
+    runSearch('');
+  }
+  if (searchClear) searchClear.addEventListener('click', resetSearch);
+  if (searchResetBtn) searchResetBtn.addEventListener('click', resetSearch);
+
+  /* ---------- 6. Copy template sentences ---------- */
+  function copyText(text, btn) {
+    function done() {
+      var old = btn.textContent;
+      btn.textContent = '已复制 ✓';
+      btn.classList.add('copied');
+      setTimeout(function () {
+        btn.textContent = old;
+        btn.classList.remove('copied');
+      }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+  function fallbackCopy(text, done) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+  $all('.copy-btn').forEach(function (btn) {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      copyText(btn.getAttribute('data-copy') || '', btn);
+    });
+  });
+
+  /* ---------- 7. Details expand / collapse ---------- */
+  var toggleAllBtn = $('#toggleAllDetails');
+  var detailsEls = $all('details');
+  function setAllDetails(open) {
+    allDetailsOpen = open;
+    detailsEls.forEach(function (d) { d.open = open; });
+    if (toggleAllBtn) {
+      var label = toggleAllBtn.querySelector('.btn-label');
+      if (label) label.textContent = open ? '收起示例' : '展开示例';
+    }
+  }
+  if (toggleAllBtn) {
+    toggleAllBtn.addEventListener('click', function () { setAllDetails(!allDetailsOpen); });
+  }
+  window.addEventListener('beforeprint', function () {
+    detailsEls.forEach(function (d) { d.open = true; });
+  });
+
+  /* ---------- 8. Back to top / print ---------- */
+  var backTopBtn = $('#backTopBtn');
+  function onScroll() {
+    if (backTopBtn) backTopBtn.classList.toggle('show', window.scrollY > 420);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  if (backTopBtn) {
+    backTopBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  }
+  var printBtn = $('#printBtn');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+  /* ---------- 9. Active nav link ---------- */
+  var navLinks = $all('.nav-link');
+  var sectionTargets = navLinks.map(function (lnk) {
+    var href = lnk.getAttribute('href') || '';
+    return href.charAt(0) === '#' ? document.getElementById(href.slice(1)) : null;
+  }).filter(Boolean);
+  function updateActiveNav() {
+    var pos = window.scrollY + 140;
+    var activeId = null;
+    sectionTargets.forEach(function (sec) {
+      if (sec.offsetTop <= pos) activeId = sec.id;
+    });
+    navLinks.forEach(function (lnk) {
+      lnk.classList.toggle('active', lnk.getAttribute('href') === '#' + activeId);
+    });
+  }
+  window.addEventListener('scroll', updateActiveNav, { passive: true });
+  updateActiveNav();
+
+  /* ---------- init ---------- */
+  renderMastery();
+})();
+
+  </script>
+</body>
+</html>
