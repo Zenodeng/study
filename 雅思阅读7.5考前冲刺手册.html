@@ -1,0 +1,1989 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>雅思阅读 7.5+ 考前突击手册 · 12月26日</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Noto+Serif+SC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root, [data-theme="paper"] {
+  --bg: #f3eee4;
+  --bg-elev: #fbf8f1;
+  --bg-tint: #eae3d5;
+  --bg-hover: #f0eadf;
+  --ink: #1d2621;
+  --ink-2: #4b554e;
+  --ink-3: #7a8078;
+  --line: #d8cfc0;
+  --line-strong: #b8ad9a;
+  --green: #1d4d3c;
+  --green-strong: #143b2d;
+  --green-soft: #dfeae2;
+  --on-green: #fbf8f1;
+  --red: #b23825;
+  --red-soft: #f7e3dd;
+  --gold: #8f6815;
+  --gold-soft: #f5ead0;
+  --shadow: 0 1px 2px rgba(29,38,33,.04), 0 8px 24px -16px rgba(29,38,33,.14);
+}
+[data-theme="night"] {
+  --bg: #111a17;
+  --bg-elev: #182420;
+  --bg-tint: #21302a;
+  --bg-hover: #1f2c27;
+  --ink: #ebe5d7;
+  --ink-2: #b7beb4;
+  --ink-3: #869188;
+  --line: #2b3b34;
+  --line-strong: #41564d;
+  --green: #8dc9ab;
+  --green-strong: #8dc9ab;
+  --green-soft: #1f382e;
+  --on-green: #111a17;
+  --red: #f08571;
+  --red-soft: #39231e;
+  --gold: #e2b75c;
+  --gold-soft: #322916;
+  --shadow: 0 1px 2px rgba(0,0,0,.2), 0 12px 28px -18px rgba(0,0,0,.5);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  font-size: 15.5px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+.serif, h1, h2, h3, .en { font-family: "Newsreader", Georgia, "Noto Serif SC", "Songti SC", "STSong", serif; }
+.zh-serif { font-family: "Noto Serif SC", "Songti SC", "STSong", serif; }
+a { color: var(--green); text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+::selection { background: var(--green-soft); color: var(--ink); }
+
+/* Reading progress + top bar */
+#read-progress { position: fixed; top: 0; left: 0; height: 3px; width: 0%; background: var(--green); z-index: 120; transition: width .08s linear; }
+.topbar {
+  position: sticky; top: 0; z-index: 100;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+.topbar-inner { max-width: 1360px; margin: 0 auto; padding: 10px 24px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.brand { font-size: 13px; letter-spacing: .12em; font-weight: 700; color: var(--green); text-transform: uppercase; display: flex; align-items: center; gap: 10px; margin-right: auto; }
+.brand-dot { width: 8px; height: 8px; background: var(--red); display: inline-block; border-radius: 50%; }
+.top-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.btn {
+  border: 1px solid var(--line-strong); background: var(--bg-elev); color: var(--ink);
+  padding: 6px 12px; font-size: 13px; border-radius: 3px; line-height: 1.5;
+  display: inline-flex; align-items: center; gap: 6px; transition: background .15s, color .15s, border-color .15s;
+}
+.btn:hover { background: var(--bg-tint); }
+.btn-primary { background: var(--green); color: var(--on-green); border-color: var(--green); }
+[data-theme="night"] .btn-primary { background: #8dc9ab; color: #111a17; border-color: #8dc9ab; }
+.btn-primary:hover { background: var(--green-strong); }
+[data-theme="night"] .btn-primary:hover { background: #a5d8bf; }
+
+.layout { max-width: 1360px; margin: 0 auto; display: grid; grid-template-columns: 236px minmax(0, 1fr); gap: 44px; padding: 0 24px 100px; }
+.sidebar { position: sticky; top: 74px; align-self: start; padding-top: 36px; max-height: calc(100vh - 90px); overflow-y: auto; }
+.sidebar-title { font-size: 11px; letter-spacing: .16em; color: var(--ink-3); text-transform: uppercase; margin: 0 0 12px; font-weight: 600; }
+.nav-list { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line); }
+.nav-list li a { display: flex; gap: 10px; padding: 8px 12px; color: var(--ink-2); font-size: 13.5px; border-left: 2px solid transparent; margin-left: -1px; transition: all .15s; }
+.nav-list li a .num { font-family: "Newsreader", Georgia, serif; color: var(--ink-3); min-width: 20px; }
+.nav-list li a:hover { color: var(--ink); background: var(--bg-hover); }
+.nav-list li a.active { color: var(--green); border-left-color: var(--green); font-weight: 600; background: var(--bg-hover); }
+.nav-list li a.active .num { color: var(--green); }
+.side-note { margin-top: 28px; padding: 14px; border: 1px dashed var(--line-strong); font-size: 12.5px; color: var(--ink-2); background: var(--bg-elev); }
+.side-note strong { display: block; color: var(--ink); margin-bottom: 4px; font-size: 13px; }
+
+main { min-width: 0; }
+
+/* Cover / Hero */
+.cover { padding: 42px 0 34px; border-bottom: 2px solid var(--ink); margin-bottom: 10px; }
+.kicker { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--red); font-weight: 700; margin-bottom: 14px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.kicker .sep { color: var(--line-strong); }
+h1.cover-title { font-family: "Noto Serif SC", "Newsreader", Georgia, serif; font-weight: 900; font-size: clamp(32px, 4.8vw, 54px); line-height: 1.16; letter-spacing: -.01em; margin: 0 0 16px; }
+h1 .en-accent { font-family: "Newsreader", Georgia, serif; font-style: italic; font-weight: 500; color: var(--green); }
+.cover-lead { font-size: 16px; color: var(--ink-2); max-width: 780px; margin: 0 0 28px; }
+
+.hero-grid { display: grid; grid-template-columns: 1.05fr 1.35fr; gap: 18px; margin-top: 24px; }
+.panel { background: var(--bg-elev); border: 1px solid var(--line); box-shadow: var(--shadow); border-radius: 4px; }
+.countdown-panel { padding: 24px 26px; display: flex; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden; border-top: 4px solid var(--red); }
+.cd-label { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+.cd-digits { font-family: "Newsreader", Georgia, serif; font-size: clamp(38px, 5vw, 58px); font-weight: 500; line-height: 1.1; color: var(--ink); margin: 10px 0 6px; font-variant-numeric: tabular-nums; }
+.cd-digits small { font-size: 20px; font-family: inherit; color: var(--ink-2); margin: 0 14px 0 5px; font-style: normal; }
+.cd-sub { font-size: 13.5px; color: var(--ink-2); }
+.cd-edit { margin-top: 18px; display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-3); flex-wrap: wrap; }
+.cd-edit input { background: var(--bg); color: var(--ink); border: 1px solid var(--line); padding: 4px 8px; font-size: 12px; border-radius: 3px; font-family: inherit; }
+
+.score-panel { padding: 24px 26px; border-top: 4px solid var(--green); }
+.score-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+.score-big { font-family: "Newsreader", Georgia, serif; font-size: 30px; font-weight: 600; color: var(--green); }
+.score-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13.5px; }
+.score-table td { padding: 6px 0; border-bottom: 1px dashed var(--line); }
+.score-table td:last-child { text-align: right; font-weight: 600; color: var(--ink); }
+.meter { height: 8px; background: var(--bg-tint); margin-top: 12px; display: flex; overflow: hidden; border-radius: 2px; }
+.meter span { display: block; height: 100%; }
+
+/* Sections */
+section.chapter { padding-top: 58px; margin-top: 10px; }
+.ch-head { border-bottom: 2px solid var(--ink); padding-bottom: 14px; margin-bottom: 26px; display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; }
+.ch-num { font-family: "Newsreader", Georgia, serif; font-size: 38px; font-weight: 400; font-style: italic; color: var(--red); line-height: 1; }
+.ch-title { font-family: "Noto Serif SC", "Newsreader", Georgia, serif; font-size: clamp(23px, 3vw, 30px); font-weight: 900; margin: 0; letter-spacing: .01em; }
+.ch-sub { margin-left: auto; font-size: 12.5px; color: var(--ink-3); letter-spacing: .06em; }
+h3.sec-title { font-size: 20px; font-weight: 700; margin: 34px 0 12px; display: flex; align-items: center; gap: 10px; }
+h3.sec-title .tag-mark { font-family: "Newsreader", Georgia, serif; font-style: italic; font-weight: 500; color: var(--red); font-size: 18px; }
+h4 { font-size: 16px; margin: 20px 0 8px; }
+p { margin: 8px 0; }
+.muted { color: var(--ink-2); font-size: 14px; }
+.small { font-size: 13px; color: var(--ink-3); }
+
+/* Callouts & Grids */
+.callout { border-left: 3px solid var(--green); background: var(--bg-elev); padding: 14px 18px; margin: 16px 0; border-top: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.callout.red { border-left-color: var(--red); }
+.callout.gold { border-left-color: var(--gold); }
+.callout-title { font-weight: 700; font-size: 14px; margin-bottom: 4px; display: block; }
+.callout.red .callout-title { color: var(--red); }
+.callout.gold .callout-title { color: var(--gold); }
+.callout.green .callout-title { color: var(--green); }
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+@media (max-width: 980px) {
+  .layout { grid-template-columns: 1fr; gap: 0; }
+  .sidebar { position: static; max-height: none; padding: 16px 0 0; }
+  .sidebar-title, .side-note { display: none; }
+  .nav-list { display: flex; overflow-x: auto; border-left: none; border-bottom: 1px solid var(--line); padding-bottom: 4px; gap: 2px; }
+  .nav-list li { flex-shrink: 0; }
+  .nav-list li a { border-left: none; border-bottom: 2px solid transparent; margin-left: 0; padding: 6px 10px; }
+  .nav-list li a.active { border-bottom-color: var(--green); background: transparent; }
+  .hero-grid, .grid-2, .grid-3 { grid-template-columns: 1fr; }
+}
+
+/* Tables */
+.tbl-wrap { overflow-x: auto; margin: 14px 0; border: 1px solid var(--line); background: var(--bg-elev); }
+table.tbl { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 560px; }
+table.tbl th { background: var(--bg-tint); text-align: left; padding: 10px 14px; font-weight: 700; font-size: 13px; color: var(--ink); border-bottom: 1px solid var(--line-strong); white-space: nowrap; }
+table.tbl td { padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.6; }
+table.tbl tr:last-child td { border-bottom: none; }
+table.tbl tr:hover td { background: var(--bg-hover); }
+.en { font-size: 1.06em; }
+
+/* Badges */
+.badge { display: inline-block; font-size: 11.5px; font-weight: 600; padding: 1px 7px; border-radius: 2px; background: var(--bg-tint); color: var(--ink-2); line-height: 1.6; vertical-align: middle; margin-right: 4px; white-space: nowrap; }
+.badge.red { background: var(--red-soft); color: var(--red); }
+.badge.green { background: var(--green-soft); color: var(--green); }
+[data-theme="night"] .badge.green { color: #9ad7b8; }
+.badge.gold { background: var(--gold-soft); color: var(--gold); }
+.badge.outline { background: transparent; border: 1px solid var(--line-strong); }
+
+/* Type cards (题型 SOP) */
+.type-card { background: var(--bg-elev); border: 1px solid var(--line); margin-bottom: 20px; border-radius: 4px; box-shadow: var(--shadow); }
+.type-head { padding: 18px 22px 14px; border-bottom: 1px solid var(--line); display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; background: linear-gradient(to right, var(--bg-tint), transparent 60%); }
+.type-title { font-size: 19px; font-weight: 700; margin: 0; }
+.type-title .en-sub { font-family: "Newsreader", Georgia, serif; font-weight: 500; font-style: italic; color: var(--green); font-size: 17px; margin-left: 8px; }
+.type-meta { display: flex; gap: 6px; flex-wrap: wrap; }
+.type-body { padding: 16px 22px 20px; }
+.sop-steps { list-style: none; padding: 0; margin: 8px 0 14px; counter-reset: step; }
+.sop-steps li { counter-increment: step; position: relative; padding: 5px 0 5px 34px; font-size: 14.5px; }
+.sop-steps li::before { content: counter(step, decimal-leading-zero); position: absolute; left: 0; top: 6px; font-family: "Newsreader", Georgia, serif; font-weight: 700; color: var(--green); font-size: 15px; }
+.trap-box { background: var(--red-soft); border-left: 3px solid var(--red); padding: 10px 14px; margin-top: 12px; font-size: 13.8px; border-radius: 0 3px 3px 0; }
+.trap-box strong { color: var(--red); }
+.tip-line { font-size: 13.8px; color: var(--ink-2); margin-top: 8px; }
+.tip-line strong { color: var(--green); }
+
+/* Toolbar for vocab & replacements */
+.toolbar { background: var(--bg-elev); border: 1px solid var(--line); padding: 14px 16px; border-radius: 4px; margin: 14px 0 18px; position: sticky; top: 56px; z-index: 40; box-shadow: var(--shadow); }
+.tb-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.tb-row + .tb-row { margin-top: 10px; }
+.tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+.tab-btn { border: 1px solid transparent; background: transparent; color: var(--ink-2); padding: 6px 12px; font-size: 13.5px; border-radius: 3px; font-weight: 500; }
+.tab-btn:hover { background: var(--bg-tint); }
+.tab-btn.active { background: var(--green); color: var(--on-green); font-weight: 600; }
+[data-theme="night"] .tab-btn.active { background: #8dc9ab; color: #111a17; }
+.chip { border: 1px solid var(--line); background: var(--bg); color: var(--ink-2); padding: 3px 10px; font-size: 12.5px; border-radius: 20px; }
+.chip:hover { border-color: var(--line-strong); color: var(--ink); }
+.chip.active { background: var(--green-soft); color: var(--green); border-color: var(--green); font-weight: 600; }
+[data-theme="night"] .chip.active { color: #9ad7b8; }
+.search-input { flex: 1; min-width: 200px; background: var(--bg); border: 1px solid var(--line-strong); color: var(--ink); padding: 7px 12px; font-size: 13.5px; border-radius: 3px; font-family: inherit; }
+.search-input:focus { outline: 2px solid var(--green-soft); border-color: var(--green); }
+.tb-select { background: var(--bg); color: var(--ink); border: 1px solid var(--line-strong); padding: 5px 8px; font-size: 12.5px; border-radius: 3px; }
+.tb-label { font-size: 12.5px; color: var(--ink-2); display: inline-flex; align-items: center; gap: 5px; cursor: pointer; user-select: none; }
+.stat-line { font-size: 12.5px; color: var(--ink-3); margin-left: auto; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.mini-bar { width: 90px; height: 5px; background: var(--bg-tint); display: inline-block; vertical-align: middle; border-radius: 3px; overflow: hidden; }
+.mini-bar i { display: block; height: 100%; background: var(--green); }
+
+/* Vocab cards */
+.vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 12px; }
+.vocab-card { background: var(--bg-elev); border: 1px solid var(--line); padding: 14px 16px 12px; border-radius: 3px; position: relative; transition: border-color .15s, background .15s; display: flex; flex-direction: column; break-inside: avoid; }
+.vocab-card:hover { border-color: var(--line-strong); }
+.vocab-card.mastered { background: color-mix(in srgb, var(--green-soft) 40%, var(--bg-elev)); border-color: color-mix(in srgb, var(--green) 35%, var(--line)); }
+.vc-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.vc-en { font-family: "Newsreader", Georgia, serif; font-size: 21px; font-weight: 600; color: var(--ink); line-height: 1.25; cursor: pointer; word-break: break-word; }
+.vc-pos { font-family: "Newsreader", Georgia, serif; font-style: italic; color: var(--ink-3); font-size: 13.5px; margin-left: 6px; }
+.mstar { background: none; border: 1px solid var(--line); color: var(--ink-3); width: 24px; height: 24px; border-radius: 50%; font-size: 13px; line-height: 1; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; padding: 0; }
+.mstar:hover { border-color: var(--green); color: var(--green); }
+.vocab-card.mastered .mstar { background: var(--green); border-color: var(--green); color: var(--on-green); }
+[data-theme="night"] .vocab-card.mastered .mstar { color: #111a17; }
+.vc-zh { margin-top: 6px; font-size: 14px; color: var(--ink); font-weight: 500; cursor: pointer; }
+.vc-coll { margin-top: 7px; font-size: 12.5px; color: var(--ink-2); line-height: 1.55; border-top: 1px dashed var(--line); padding-top: 6px; }
+.vc-coll .lbl { color: var(--ink-3); font-size: 11px; letter-spacing: .04em; margin-right: 4px; }
+.vc-syn { color: var(--green); font-family: "Newsreader", Georgia, serif; font-style: italic; }
+.hidden-word { display: inline-block; background: var(--bg-tint); color: transparent; border-radius: 2px; user-select: none; position: relative; }
+.reveal-hint { font-size: 11px; color: var(--red); font-style: normal; margin-left: 6px; font-family: inherit; }
+.masked-text { background: var(--bg-tint); color: var(--ink-3); font-size: 12px; padding: 1px 8px; border-radius: 2px; cursor: pointer; user-select: none; display: inline-block; border-bottom: 1px dashed var(--line-strong); }
+.vocab-cat-head { grid-column: 1 / -1; font-family: "Noto Serif SC", Georgia, serif; font-size: 16px; font-weight: 700; margin: 20px 0 2px; padding-bottom: 6px; border-bottom: 1px solid var(--line-strong); display: flex; align-items: baseline; justify-content: space-between; }
+.vocab-cat-head span.cnt { font-family: "Newsreader", Georgia, serif; font-size: 13px; font-weight: 400; color: var(--ink-3); }
+.empty-state { grid-column: 1 / -1; text-align: center; padding: 40px 20px; color: var(--ink-3); border: 1px dashed var(--line-strong); }
+
+/* Replacement cards */
+.repl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.repl-card { background: var(--bg-elev); border: 1px solid var(--line); padding: 14px 16px; border-radius: 3px; position: relative; }
+.repl-card.trap { border-left: 3px solid var(--red); background: color-mix(in srgb, var(--red-soft) 32%, var(--bg-elev)); }
+.repl-meta { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 8px; flex-wrap: wrap; }
+.repl-src { font-size: 11.5px; color: var(--ink-3); }
+.repl-pair { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-family: "Newsreader", Georgia, serif; font-size: 19px; font-weight: 600; cursor: pointer; }
+.repl-pair .arrow { color: var(--ink-3); font-weight: 400; font-size: 16px; }
+.repl-orig { color: var(--green); }
+.repl-note { margin-top: 6px; font-size: 12.5px; color: var(--red); font-weight: 500; }
+
+/* Checklist */
+.check-list { list-style: none; padding: 0; margin: 10px 0; }
+.check-list li { border-bottom: 1px solid var(--line); }
+.check-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 4px; cursor: pointer; transition: opacity .15s; }
+.check-item:hover { background: var(--bg-hover); }
+.check-item input { margin-top: 5px; width: 16px; height: 16px; accent-color: var(--green); flex-shrink: 0; cursor: pointer; }
+.check-text strong { color: var(--ink); }
+.check-item input:checked + .check-text { opacity: .55; text-decoration: line-through; text-decoration-color: var(--line-strong); }
+.check-group { background: var(--bg-elev); border: 1px solid var(--line); padding: 18px 22px; margin-bottom: 16px; border-radius: 4px; }
+
+/* Timeline (冲刺计划) */
+.timeline { position: relative; padding-left: 28px; margin: 20px 0; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: var(--line-strong); }
+.tl-block { position: relative; margin-bottom: 24px; background: var(--bg-elev); border: 1px solid var(--line); padding: 18px 22px; border-radius: 4px; }
+.tl-block::before { content: ""; position: absolute; left: -26px; top: 24px; width: 12px; height: 12px; background: var(--bg); border: 2px solid var(--green); border-radius: 50%; }
+.tl-block.exam-day { border-top: 4px solid var(--red); }
+.tl-time { font-size: 12.5px; letter-spacing: .08em; color: var(--red); font-weight: 700; text-transform: uppercase; }
+.tl-title { font-size: 19px; font-weight: 700; margin: 2px 0 8px; }
+.tl-block ul, .prose ul { margin: 6px 0; padding-left: 20px; }
+.tl-block li, .prose li { margin: 4px 0; font-size: 14.5px; }
+
+/* Contrast pair */
+.versus { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--line); margin: 12px 0; background: var(--bg-elev); }
+.versus > div { padding: 12px 16px; font-size: 14px; }
+.versus > div:first-child { border-right: 1px solid var(--line); background: color-mix(in srgb, var(--red-soft) 28%, var(--bg-elev)); }
+.versus .v-lbl { font-size: 11.5px; font-weight: 700; letter-spacing: .08em; display: block; margin-bottom: 4px; }
+.versus > div:first-child .v-lbl { color: var(--red); }
+.versus > div:last-child .v-lbl { color: var(--green); }
+@media (max-width: 680px) { .versus { grid-template-columns: 1fr; } .versus > div:first-child { border-right: none; border-bottom: 1px solid var(--line); } }
+
+/* Quick cheat sheet dialog */
+#cheat-dialog { width: min(920px, 94vw); max-height: 88vh; border: 1px solid var(--line-strong); background: var(--bg); color: var(--ink); padding: 0; border-radius: 5px; box-shadow: 0 24px 80px rgba(0,0,0,.35); }
+#cheat-dialog::backdrop { background: rgba(15, 22, 19, .62); backdrop-filter: blur(3px); }
+.cheat-head { position: sticky; top: 0; background: var(--green); color: #fbf8f1; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; z-index: 5; }
+[data-theme="night"] .cheat-head { background: #1c3b2f; color: #ebe5d7; }
+.cheat-head h3 { margin: 0; font-family: "Noto Serif SC", serif; font-size: 20px; }
+.cheat-body { padding: 20px 24px 32px; }
+.cheat-body h4 { margin: 16px 0 6px; color: var(--red); font-size: 15px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+.cheat-body ul { margin: 4px 0; padding-left: 18px; font-size: 13.8px; }
+
+footer { margin-top: 70px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-3); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+@media print {
+  :root, [data-theme="paper"], [data-theme="night"] { --bg: #fff; --bg-elev: #fff; --bg-tint: #f4f4f4; --ink: #000; --ink-2: #222; --ink-3: #444; --line: #ccc; --green: #000; --red: #8a1c0c; }
+  body { font-size: 11.5px; background: #fff !important; }
+  .topbar, .sidebar, .toolbar, .mstar, #read-progress, .cd-edit, .no-print { display: none !important; }
+  .layout { display: block; padding: 0; max-width: none; }
+  section.chapter { page-break-before: auto; padding-top: 22px; }
+  .type-card, .vocab-card, .repl-card, .tl-block, .check-group { break-inside: avoid; box-shadow: none; }
+  .hidden-word { background: none; color: inherit !important; }
+  .masked-text { background: none; color: inherit !important; border: none; padding: 0; font-size: inherit; }
+  .reveal-hint { display: none !important; }
+}
+</style>
+</head>
+<body>
+<div id="read-progress"></div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><span class="brand-dot"></span> IELTS READING · 7.5+ FIELD MANUAL</div>
+    <div class="top-actions">
+      <button class="btn btn-primary" id="open-cheat">⚡ 考前5分钟一页速览</button>
+      <button class="btn" id="theme-toggle" title="切换纸张浅色 / 夜间墨绿">◐ 切换夜间</button>
+      <button class="btn" onclick="window.print()" title="打印前会自动展开所有自测遮挡">⎙ 打印背诵版</button>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <p class="sidebar-title">目录 · Contents</p>
+    <ul class="nav-list" id="nav-list">
+      <li><a href="#sec-0"><span class="num">00</span>目标拆解与个人诊断</a></li>
+      <li><a href="#sec-1"><span class="num">01</span>60分钟全局作战法</a></li>
+      <li><a href="#sec-2"><span class="num">02</span>全题型特点与解题SOP</a></li>
+      <li><a href="#sec-3"><span class="num">03</span>同义替换与逻辑信号词</a></li>
+      <li><a href="#sec-4"><span class="num">04</span>高频词库 &amp; 小众高分难词</a></li>
+      <li><a href="#sec-5"><span class="num">05</span>易错点避坑清单</a></li>
+      <li><a href="#sec-6"><span class="num">06</span>考前48小时冲刺计划</a></li>
+    </ul>
+    <div class="side-note">
+      <strong>用法提示</strong>
+      词库支持「看英想中 / 看中想英」自测，点击词条翻面。星号圆点标记「已掌握」，进度自动保存在本机浏览器。
+    </div>
+  </aside>
+
+  <main>
+    <!-- Cover -->
+    <div class="cover">
+      <div class="kicker"><span>PERSONAL EDITION · 泽诺桑专属</span><span class="sep">|</span><span>EXAM DAY · SAT 26 DEC 2026</span></div>
+      <h1 class="cover-title">雅思阅读 <span class="en-accent">7.5+</span> <span style="white-space:nowrap;">考前突击手册</span></h1>
+      <p class="cover-lead">两天，把最容易抢回来的分数先装进口袋。本手册已合并你 <strong>10月个人诊断手册</strong>（理解型失分 70–80% 为主）与 <strong>6 篇真题生词本</strong>（55 组题干替换 + 120 个真题语境生词），重点放在 <strong>C 替换型</strong>与 <strong>D 逻辑型</strong>失分的临门一脚。</p>
+    </div>
+
+    <!-- Section 00 -->
+    <section class="chapter" id="sec-0" style="padding-top:30px;">
+      <div class="hero-grid">
+        <div class="panel countdown-panel">
+          <div>
+            <div class="cd-label">COUNTDOWN · 距 2026年12月26日 09:00 开考</div>
+            <div class="cd-digits" id="cd-display">--<small>天</small>--<small>时</small>--<small>分</small></div>
+            <div class="cd-sub" id="cd-sub">正在计算剩余时间…</div>
+          </div>
+          <div class="cd-edit">
+            <label for="exam-date-input">调整考试时间：</label>
+            <input type="datetime-local" id="exam-date-input" value="2026-12-26T09:00">
+            <span>（自动保存）</span>
+          </div>
+        </div>
+
+        <div class="panel score-panel">
+          <div class="score-head">
+            <div><span class="cd-label">7.5 目标量化 · A类学术类阅读</span><div class="score-big">33 – 34 / 40 题</div></div>
+            <span class="badge green">只允许错 6–7 题</span>
+          </div>
+          <table class="score-table">
+            <tr><td>Passage 1（基础题，填空+判断为主）</td><td>目标 12–13 / 13 · 容错 ≤1</td></tr>
+            <tr><td>Passage 2（段落匹配高发区）</td><td>目标 11–12 / 13 · 容错 1–2</td></tr>
+            <tr><td>Passage 3（长难句+抽象观点）</td><td>目标 10–11 / 14 · 容错 3–4</td></tr>
+          </table>
+          <div class="meter" title="容错额度分布：P1 0–1题 / P2 1–2题 / P3 3–4题">
+            <span style="width:10%;background:var(--green);"></span><span style="width:20%;background:var(--gold);"></span><span style="width:55%;background:var(--red);"></span>
+          </div>
+          <p class="small" style="margin-top:8px;">平时模考按 <strong>35–36 题</strong>要求自己，考场才有缓冲。G类培训类 7.5 通常需约 <strong>36 题</strong>；9.0≈39–40、8.5≈37–38、8.0≈35–36、7.0≈30–32。各场次换算略有浮动，以官方为准。每题 1 分，<strong>P3 怪题不比 P1 填空值钱</strong>。</p>
+        </div>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">0.1</span>你的个人错因模型：别把最后两天花在错误的地方</h3>
+      <div class="callout gold">
+        <span class="callout-title">来自你 10 月《8分冲刺手册》的核心诊断（依然适用于 7.5+ 冲刺）</span>
+        你的主要瓶颈是<strong>「句子级理解精度」而非「阅读速度」</strong>：定位到了句子，但长难句没读透（A）、词不认识（B）、同义替换没认出（C）、逻辑方向搞反（D）。其中 <strong>C 和 D 是 7 分和 7.5 分真正的分水岭</strong>，也是最后 48 小时投入产出比最高的地方。剩余约 20–30% 是定位失败（E），用「乱序题 SOP」解决。
+      </div>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>错因代号</th><th>考场上的典型症状</th><th>最后两天怎么急救（按优先级）</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge red">C 替换型 · 最优先</span></td><td>原文每个字都见过，但不知道和题干是一个意思；看完答案才恍然大悟</td><td>狂刷第 03 节「你的 55 组真题替换」+ 核心替换表，做题强制写「题干词 ↔ 原文词」对齐</td></tr>
+            <tr><td><span class="badge red">D 逻辑型 · 最优先</span></td><td>因果倒置、方向弄反、漏看 <span class="en">not / few / instead of / only</span>、修饰对象张冠李戴</td><td>背熟 03 节「逻辑信号词」；定位句先圈信号词再判断 TFNG</td></tr>
+            <tr><td><span class="badge gold">E 定位失败 · 次优先</span></td><td>拿普通动词形容词当定位词，被同义替换后以为段落里没有；乱序题按顺序死找</td><td>每题抓 2 个定位词（含 1 个硬定位：人名/数字/术语）；乱序题带 2–3 题扫读</td></tr>
+            <tr><td><span class="badge outline">A 句法型</span></td><td>长句读完不知道谁干了什么，主干被定语从句和插入语淹没</td><td>用「三步剥离法」每天拆 5 句旧题错题，不钻全新偏难学术长句</td></tr>
+            <tr><td><span class="badge outline">B 词汇型</span></td><td>定位句里卡住 2 个以上生词，尤其态度词、逻辑动词</td><td>只背本页「态度立场词」「逻辑论证词」「熟词僻义」+ 你的真题生词，放弃低频怪词</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- Section 01 -->
+    <section class="chapter" id="sec-1">
+      <div class="ch-head">
+        <span class="ch-num">01</span>
+        <h2 class="ch-title">60 分钟全局作战法</h2>
+        <span class="ch-sub">纸笔与机考均为 60 分钟总包 · 没有额外誊写时间</span>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">1.1</span>时间与容错分配：先保住该拿的分</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>阶段</th><th>建议用时</th><th>累计时点（开考 9:00 或听力结束后计时）</th><th>执行要点</th></tr></thead>
+          <tbody>
+            <tr><td><strong>开局扫视</strong></td><td>1 min</td><td>+01:00</td><td>只看三篇标题、副标题、配图与题型组合，不读正文；若 P1 就考 Matching 而 P2 是填空+判断，可先吃软柿子</td></tr>
+            <tr><td><strong>Passage 1</strong></td><td>14–15 min</td><td>+16:00</td><td>题目直白、顺序为主，是抢分粮仓；遇到生词不慌，名词看不懂不影响抓主干</td></tr>
+            <tr><td><strong>Passage 2</strong></td><td>19–20 min</td><td>+36:00</td><td>Heading / Matching 高发，预留弹性；单题卡壳超 2 分钟立即标记跳</td></tr>
+            <tr><td><strong>Passage 3</strong></td><td>21–22 min</td><td>+58:00</td><td>先做里面的填空、判断、简答等顺手的题，再啃 YNNG 和抽象观点匹配</td></tr>
+            <tr><td><strong>收尾检查</strong></td><td>2–3 min</td><td>+60:00</td><td>补所有空题、核对字数限制与拼写、检查题号串行（纸笔考至少留最后 5 分钟先填完答题卡！）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout red">
+        <span class="callout-title">两条考场铁律（比任何技巧都提分）</span>
+        ① <strong>2 分钟止损铁律</strong>：一道题超过 2 分钟还没在原文定位到，立刻在题号旁做记号跳过，做完后面所有题再回来。找不到不等于做不出，死磕 4 分钟会连累后面 3 道送分题。<br>
+        ② <strong>绝不空题</strong>：答错不倒扣分。交卷前所有判断题、选择题、填空题必须全部有答案。机考跳题后留意题号导航栏的「未作答」提示。
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <h4>顺序题（可一题接一题往下找，答案基本按原文行文推进）</h4>
+          <p class="small" style="color:var(--ink-2);font-size:13.5px;">判断题（TFNG / YNNG 多数按顺序）· 摘要填空 Summary · 句子填空 Sentence · 笔记/表格/流程图填空 Note / Table / Flow-chart · 图表标签 Diagram Label · 简答题 Short-answer · 单选 Multiple Choice（多数）· 句子结尾匹配（题干基本按原文顺序）。</p>
+          <p class="small" style="font-size:12.5px;color:var(--ink-3);">技巧：用「夹逼定位法」——第 3 题在第 2 题与第 4 题定位句之间。若第 3 题找不到，先做第 4 题，回头在两题之间精读锁定。</p>
+        </div>
+        <div>
+          <h4>乱序题（严禁做一题找一题，必须先读题再通扫）</h4>
+          <p class="small" style="color:var(--ink-2);font-size:13.5px;">List of Headings 段落标题配对 · Matching Information 段落信息匹配 · Matching Features 人名观点/事物特征匹配 · Classification 分类匹配。</p>
+          <p class="small" style="font-size:12.5px;color:var(--ink-3);">技巧：一次性读完所有题干并划定位词 → 带着 2–3 题为一组扫段落 → 命中后立刻在题号旁记下段落字母并划掉该题。</p>
+        </div>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">1.2</span>定位词选择 &amp; 三遍读句法（治 E 与 C/D）</h3>
+      <div class="grid-2">
+        <div class="panel" style="padding:16px 18px;">
+          <h4 style="margin-top:0;color:var(--green);">✓ 好定位词（不容易被替换）</h4>
+          <ul style="padding-left:18px;margin:6px 0;font-size:14px;">
+            <li><strong>专有名词</strong>：人名、地名、机构、物种拉丁名（<span class="en">Arabidopsis</span>，注意复现多次时要配合观点动词找具体那次）</li>
+            <li><strong>数字年份、百分比、度量单位</strong>（<span class="en">1841 / 9.5% / metres</span>，注意英文数字改写如 <span class="en">two months</span> 与 <span class="en">60 days</span>）</li>
+            <li><strong>引号词、连字符复合词、专业术语</strong>（<span class="en">phytochrome / mortar / mortise and tenon</span>）</li>
+          </ul>
+        </div>
+        <div class="panel" style="padding:16px 18px;">
+          <h4 style="margin-top:0;color:var(--red);">✗ 坏定位词（几乎必被替换，别拿它去扫原文）</h4>
+          <ul style="padding-left:18px;margin:6px 0;font-size:14px;">
+            <li><strong>万能泛名词</strong>：<span class="en">people, method, change, study, result, problem, information</span></li>
+            <li><strong>普通动词/形容词</strong>：<span class="en">increase, difficult, important, gather</span>——原文大概率写成 <span class="en">surge / daunting / crucial / congregate</span></li>
+          </ul>
+          <p class="small" style="margin-top:6px;">操作规则：<strong>每道细节题抓 2–3 个定位词，至少有 1 个硬定位词</strong>；同时预判普通词的替换形式（带着「意思」找，而不是只带着「单词拼写」找）。</p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <span class="callout-title">定位句到手后：30 秒「三遍读句法」+ 长难句「三步剥离法」</span>
+        <strong>三遍读句</strong>：① 抓主干（谁 + 干了什么）→ ② 圈逻辑（转折 / 因果 / 否定 / 比较）→ ③ 做对齐（题干词 ↔ 原文词逐一对应，警惕多出来的词）。<br>
+        <strong>三步剥离</strong>：先括掉介词短语（<span class="en">of/in/with/for...</span>）、定语从句（<span class="en">which/that/who...</span>）、插入语（两个逗号或破折号之间）和非谓语分词（<span class="en">-ing / -ed</span> 修饰），剩下的主谓宾就是命门，修饰成分往往藏着限定条件（范围/时间/程度）。
+      </div>
+      <div class="panel prose" style="padding:16px 20px;">
+        <div class="small">实战拆解 · 剑16 T3 P3（你真题本里的原句，Q32 考点就藏在 Instead of 里）</div>
+        <p class="en" style="font-size:17px;margin:8px 0;line-height:1.6;">Instead of a rapid deactivation following sundown, the molecules gradually change from their active to inactive state.</p>
+        <p class="small" style="margin-bottom:0;">① 抓主干：<span class="en"><strong>the molecules change</strong></span>（分子发生变化）→ ② 剥修饰：<span class="en">Instead of a rapid deactivation following sundown</span>（对比状语：并不是日落后迅速失活）＋ <span class="en">gradually</span>（方式：逐渐地）→ ③ 重组：分子<strong>不是日落后迅速失活</strong>，而是<strong>逐渐</strong>从活跃态转为非活跃态。题干若说「变化是瞬间完成的」或「与日落快慢无关」，直接 FALSE。</p>
+      </div>
+    </section>
+
+    <!-- Section 02 -->
+    <section class="chapter" id="sec-2">
+      <div class="ch-head">
+        <span class="ch-num">02</span>
+        <h2 class="ch-title">全题型特点与解题 SOP</h2>
+        <span class="ch-sub">先识别题型属性，再决定用顺序还是乱序打法</span>
+      </div>
+
+      <!-- TFNG -->
+      <div class="type-card">
+        <div class="type-head">
+          <h3 class="type-title">2.1 判断题 <span class="en-sub">TRUE / FALSE / NOT GIVEN · YES / NO / NOT GIVEN</span></h3>
+          <div class="type-meta"><span class="badge green">顺序为主</span><span class="badge">P1–P3 必考大户</span><span class="badge red">7.5+ 第一大失分源</span></div>
+        </div>
+        <div class="type-body">
+          <p><strong>题型特点</strong>：TFNG 判断的是<strong>事实陈述</strong>是否与原文一致；YNNG 判断的是<strong>作者的观点、主张、态度</strong>（留意 <span class="en">the writer believes / suggests / claims</span>）。两者做题逻辑完全相通，但答题纸上千万别串写（TFNG 题写 YES 可能判错）。</p>
+          <div class="tbl-wrap">
+            <table class="tbl">
+              <thead><tr><th style="width:90px;">选项</th><th>严格判定标准</th><th>一句话自检口诀</th></tr></thead>
+              <tbody>
+                <tr><td><strong class="en" style="color:var(--green);">TRUE / YES</strong></td><td>题干是原文的<strong>同义改写或上位概括</strong>，意思完全一致（允许换词、换句式、具体例 ↔ 概括）</td><td>「原文明确说了，意思没变」</td></tr>
+                <tr><td><strong class="en" style="color:var(--red);">FALSE / NO</strong></td><td>题干与原文<strong>直接矛盾、不可能同时成立</strong>：反义/方向相反、因果倒置、比较方向或对象偷换、明确否定、范围/数字直接冲突</td><td>「原文明确说了，但意思正好相反」</td></tr>
+                <tr><td><strong class="en" style="color:var(--gold);">NOT GIVEN</strong></td><td>原文<strong>信息不足以判定</strong>：题干多出了原文没提的比较对象、情感态度、原因、目的、频率或程度；或者只说「可能/未证实」，题干当成定论</td><td>「原文没说全，既不能证实也不能证伪」</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="versus">
+            <div><span class="v-lbl">NOT GIVEN 经典场景（最常见误判成 F）</span>原文只说 <span class="en">Potter was educated at home</span>（波特在家受教育），题干说 <span class="en">Potter performed better academically than her brother</span>（她学业比弟弟好）→ 原文没拿两人成绩比较，二者完全可能同时成立 → <strong>NG</strong>。</div>
+            <div><span class="v-lbl">FALSE 经典场景（方向反，不可能同真）</span>原文 <span class="en">Romans learned to build ships from the Greeks</span>（罗马人向希腊人学习造船），题干 <span class="en">Romans' skills were passed on to the Greeks</span>（传给希腊人）→ 主客体方向完全颠倒 → <strong>FALSE</strong>（你生词本第 3 篇 Q1 原题）。</div>
+          </div>
+          <h4 style="margin-top:16px;">标准解题 SOP（三要素拆解法）</h4>
+          <ol class="sop-steps">
+            <li>读题干，拆成三要素：<strong>主体（谁）</strong>＋ <strong>核心关系（做了什么/是什么关系）</strong>＋ <strong>限定修饰（时间/地点/程度/范围/频率/比较/否定）</strong>。</li>
+            <li>圈出 2 个定位词（优先硬定位），回原文定位对应句，同时留意上下文前后各一句（答案句可能跨句，注意 <span class="en">this / such / these</span> 指代）。</li>
+            <li><strong>先圈逻辑信号词再判断</strong>：转折（but/instead of/rather than）、否定（few/little/rarely/fail to）、比较（more than/compared with）、情态（may/might vs must/will）。</li>
+            <li>用「能否同时为真」终审：不确定且原文未给比较/原因/数据时，警惕选 NG；只有抓到<strong>明确冲突证据</strong>才选 F。</li>
+          </ol>
+          <div class="trap-box">
+            <strong>六大致命陷阱：</strong>① 用常识/自己的知识做题（原文没写的一律不脑补）；② 原词复现诱惑——题干和原文都有同一个词，不代表意思一样（可能主语换了）；③ 修饰对象偷换（你真题本原题：原文「遮阴时长得更快 grow faster in shade」，题干改成「阳光下长得更快 grow faster in sunlight」→ F）；④ 比较级偷换或<strong>原文无比较、题干硬加比较 → 大概率 NG</strong>；⑤ 绝对词篡改（原文 <span class="en">some/may</span>，题干 <span class="en">all/must</span> → 常考 F，若原文只讨论部分、题干扩张成全体且无冲突空间也判 F 倾向，但稳妥做法仍是看能否同真）；⑥ 过度推理——原文说「A 影响了 B」推不出「A 完全决定了 B」。
+          </div>
+        </div>
+      </div>
+
+      <!-- Headings -->
+      <div class="type-card">
+        <div class="type-head">
+          <h3 class="type-title">2.2 段落标题配对 <span class="en-sub">List of Headings</span></h3>
+          <div class="type-meta"><span class="badge gold">乱序</span><span class="badge">选项多于段落（干扰项 2–3 个）</span><span class="badge red">忌选细节例子</span></div>
+        </div>
+        <div class="type-body">
+          <p><strong>题型特点</strong>：给文章部分段落（通常从 II/ii 段开始，第一段做示例）选小标题。选项是名词短语或动名词短语，考的是<strong>段落主旨</strong>而非某一句话细节。题目放在文章最前面，但建议<strong>放在本篇填空/判断之后做</strong>——做完细节题你对文章结构已经熟了一半，做 Headings 等于降维打击。</p>
+          <ol class="sop-steps">
+            <li><strong>先读全部 Headings 选项</strong>，划出每个选项的「核心名词/概念」并顺手标上中文缩写（如 ① 成本上涨 ② 新技术的阻力 ③ 早期实验失败）。</li>
+            <li>读目标段落：精读<strong>首两句 + 末句</strong>，快速扫中间句；特别盯紧转折词（<span class="en">however / but / yet / in fact</span>）——<strong>转折后的内容往往是作者真正想说的主旨</strong>。</li>
+            <li>给段落写一句 5–8 字的「中文摘要」（这段到底在讲原因、结果、历史变化、还是解决方案？），再回选项里找对应，比拿选项去套段落更不容易被干扰项带跑。</li>
+            <li>每选定一个，立刻<strong>划掉该选项</strong>（缩小后续选择范围）；已经作为示例用过的选项一般不再使用。</li>
+          </ol>
+          <div class="tip-line"><strong>二选一纠结时的裁判标准</strong>：把候选标题盖住，问自己「这一段删掉中间两句例子，剩下的骨架是什么？」——选<strong>概括层级高、能罩住全段</strong>的；只对应某两句具体例子的，不选。同时警惕「原词复现干扰项」：选项里出现了段落里的原词，但核心逻辑词（如 success / failure, increase / decline）方向相反。</div>
+          <div class="trap-box"><strong>易错点</strong>：被首句骗（首句是承上启下或铺垫旧观点）；把例子当主旨（段落讲「植物如何感知温度」，举了拟南芥和水仙花，选项「水仙花的培育史」直接排除）；干扰项别硬塞，剩 2–3 个没人选是完全正常的。</div>
+        </div>
+      </div>
+
+      <!-- Matching Info -->
+      <div class="type-card">
+        <div class="type-head">
+          <h3 class="type-title">2.3 段落信息匹配 <span class="en-sub">Matching Information (Which paragraph contains...)</span></h3>
+          <div class="type-meta"><span class="badge gold">完全乱序</span><span class="badge red">务必看 NB 提示</span><span class="badge">细节定位题</span></div>
+        </div>
+        <div class="type-body">
+          <p><strong>题型特点</strong>：问「哪一段包含以下信息」，题干多是具体细节：<span class="en">an example of...</span>（例子）、<span class="en">a reason why...</span>（原因）、<span class="en">a comparison...</span>（比较）、<span class="en">a reference to...</span>（提及）、<span class="en">a description of...</span>（描述）。段落跨度大、完全乱序，且高度考概括 ↔ 具体替换。</p>
+          <ol class="sop-steps">
+            <li><strong>第一眼看 instructions 里有没有 NB</strong>（<span class="en">NB You may use any letter more than once</span>）。<strong>有 NB = 允许一段被选两次甚至三次</strong>！你真题本剑16 T3 P3 的 Q33 和 Q40 就同时落在最后 H 段，很多解析漏掉最后一段就是在这里翻车。</li>
+            <li>把 4–6 道题干一次性读完，每题划出核心名词，并预判它可能对应的<strong>具体表现</strong>（如题干写 <span class="en">physical difficulties</span>，原文很可能写成 <span class="en">hiking with all our equipment, camping on permafrost</span>——这正是你剑16 T3 P2 的原题）。</li>
+            <li>带着 2–3 道题的定位方向通扫全文：每段读完用 3 个字概括「这段干了啥」。命中某题立即在题干后写段落字母，并在原文该句旁标上<strong>题号</strong>（机考直接在段落里 Highlight 题号，方便检查）。</li>
+            <li>第一轮没匹配上的 1–2 道难题，第二轮专攻<strong>还没出过答案的段落</strong>和<strong>每段后半部分</strong>（出题人偏爱段落后半的转折和补充细节）。</li>
+          </ol>
+          <div class="tip-line"><strong>题干信号词 → 原文去向</strong>：<span class="en">a reason / cause</span> → 找 because / due to / stem from；<span class="en">an example</span> → 找具体专有名词、for instance / such as；<span class="en">future prediction / expectation</span> → 找 future / next decade / potential / hope；<span class="en">comparison between A and B</span> → 找 whereas / compared with / unlike / 比较级。</div>
+          <div class="trap-box"><strong>易错点</strong>：看到 NB 还坚持一段只用一次；忽略最后一段（真题统计最后一段命中率极高）；题干太长逐字死背——只记核心名词和考点类型即可。</div>
+        </div>
+      </div>
+
+      <!-- Matching Features -->
+      <div class="type-card">
+        <div class="type-head">
+          <h3 class="type-title">2.4 人名观点 / 特征 / 分类匹配 <span class="en-sub">Matching Features &amp; Classification</span></h3>
+          <div class="type-meta"><span class="badge gold">基本乱序</span><span class="badge red">张冠李戴重灾区</span><span class="badge">P2/P3 常客</span></div>
+        </div>
+        <div class="type-body">
+          <p><strong>题型特点</strong>：把题干里的理论、发现、评价或例子归给特定的人（研究者）、机构、时间段或国家类别。选项池通常<strong>小于或等于</strong>题数（人名常少于题目数，此时每个人名必用多次；若人名数 ≥ 题数，注意复选规则 NB）。</p>
+          <ol class="sop-steps">
+            <li><strong>先回原文把所有目标人名一次性圈出来</strong>（大写字母最好找，同时记下姓氏缩写，如 <span class="en">Dr. Sarah Jones</span> 后文会简写成 <span class="en">Jones</span> 或代词 <span class="en">she / her team</span>）。</li>
+            <li>沿着人名往后读，找<strong>观点归属动词</strong>：<span class="en">argues, claims, suggests, maintains, contends, believes, points out, proposes, concludes, refutes, agrees</span>。注意引号、宾语从句（<span class="en">that...</span>）的结束边界——从句结束，观点可能就不再是他的了。</li>
+            <li>把每个人名下的「观点核心词」标在旁边（如 Jones ①: 成本太高；②: 需政策支持），再拿题干意思来配对，而不是拿着题干去乱撞人名。</li>
+            <li><strong>留意跨段观点延续</strong>：下一段开头若是 <span class="en">He also argues... / In addition, her study... / These researchers go further...</span>，说的仍是上一个人！</li>
+          </ol>
+          <div class="trap-box"><strong>易错点（你真题本已验证）</strong>：同一段里出现 2–3 个研究者时极易张冠李戴——必须按<strong>观点动词</strong>把句子归属切干净；原文转述「大众普遍认为」<span class="en">It is widely believed...</span> 不能算作某位学者的个人观点；题目常把人名和「观点中的关键词」拆开（人名在第 3 行，观点结论在第 6 行用 <span class="en">therefore / thus</span> 引出）。</div>
+        </div>
+      </div>
+
+      <!-- MCQ -->
+      <div class="type-card">
+        <div class="type-head">
+          <h3 class="type-title">2.5 选择题 <span class="en-sub">Multiple Choice（单选 &amp; Choose TWO / THREE）</span></h3>
+          <div class="type-meta"><span class="badge green">顺序为主</span><span class="badge">单题耗时长 · 性价比一般</span><span class="badge red">原词拼凑干扰</span></div>
+        </div>
+        <div class="type-body">
+          <p><strong>题型特点</strong>：四选一（A–D）考细节或段落主旨/作者态度，多选（如 Choose TWO letters A–E）通常考并列的两点原因/特征。干扰项都是「看上去很面熟」的句子。</p>
+          <ol class="sop-steps">
+            <li><strong>先只读题干，不急着精读四个选项</strong>（读太多错误选项容易被洗脑先入为主）。划题干定位词回原文找到出处。</li>
+            <li>读懂定位句后，<strong>先自己用一句话说出答案意思</strong>，再去比对四个选项，看哪个最贴近你的「心中答案」。</li>
+            <li>逐个选项回原文找证据排除：找不到出处的、或虽有原词但逻辑不通的，果断划掉。最后不确定时，用排除法在剩余 2 个中选更贴合原文范围的那一个。</li>
+          </ol>
+          <div class="tip-line"><strong>四大干扰项模板（认全了就透明了）</strong>：① <strong>原词拼凑</strong>（单词全出自原文同一句，但主谓宾关系拼错）——最常见，专门骗只扫单词不读句子的人；② <strong>范围/程度偷换</strong>（原文部分原因 → 选项唯一原因 <span class="en">the main reason</span>）；③ <strong>答非所问</strong>（句子本身符合原文，但回答的是另一个问题，比如题干问「作者为什么用比喻」，选项解释「比喻是什么意思」）；④ <strong>未提及/常识正确</strong>。</div>
+          <div class="trap-box"><strong>易错点</strong>：含 <span class="en">all / never / only / completely</span> 的绝对化选项要优先回原文核查其极端程度是否有依据（不是 100% 必错，但杀伤力大）；多选题 Choose TWO 的<strong>两个字母顺序可互换</strong>，但两个空必须分别对应正确题号（通常两个题号各计 1 分，<strong>务必两个都选满，绝不空着一个</strong>）；切勿超时——单道单选若 2 分钟没头绪，先排除 1–2 个明显错误项，剩下的留着最后蒙。</div>
+        </div>
+      </div>
+
+      <!-- Summary & Completion -->
+      <div class="type-card">
+        <div class="type-head">
+          <h3 class="type-title">2.6 填空题家族 <span class="en-sub">Summary · Sentence · Note · Table · Flow-chart · Diagram</span></h3>
+          <div class="type-meta"><span class="badge green">顺序为主</span><span class="badge green">最好提分 · 必须保住</span><span class="badge">直接照抄原词</span></div>
+        </div>
+        <div class="type-body">
+          <p><strong>两类 Summary 的本质区别</strong>（开做前先看有没有给词库 A–I）：</p>
+          <ul style="padding-left:20px;font-size:14.5px;">
+            <li><strong>从原文摘词型（无词库）</strong>：答案必须是原文里的<strong>原词</strong>，不能自己变词性、改拼写、加冠词或改单复数（原文是复数 <span class="en">surfaces</span> 就抄复数，即使你觉得单数更通顺——<strong>照抄第一</strong>，除非原文单复数在语法上确实与原文句子一致；铁律是原词照抄）。</li>
+            <li><strong>有词库选词型（带 A–I 选项框）</strong>：考对原文段意的理解与同义转换，从词库里挑词（可能是原文原词，也可能是同义词）。先做<strong>词性排除</strong>（空格要名词就把动词/形容词划掉），再结合语义选。</li>
+          </ul>
+          <ol class="sop-steps">
+            <li><strong>圈字数指令</strong>：<span class="en">ONE WORD ONLY</span> ／ <span class="en">NO MORE THAN TWO WORDS</span> ／ <span class="en">AND/OR A NUMBER</span>。连字符词（<span class="en">state-of-the-art</span>）算一个词。</li>
+            <li><strong>审空格语法</strong>：预判词性（冠词 <span class="en">a/an/the</span> 或形容词后多接名词；<span class="en">be / become</span> 后接形容词或名词；<span class="en">can / will</span> 后接动词原形）＋ 单复数/可数性 ＋ 介词搭配。</li>
+            <li><strong>用摘要首尾句定位原文范围</strong>：无词库 Summary 通常改写连续的一到几段。先拿摘要第一句的 2 个关键词回原文定位起点，再往下顺藤摸瓜。利用<strong>并列结构</strong>（如空格在 <span class="en">and</span> 前，与空格后的名词并列，答案词性必与其一致）。</li>
+            <li>锁定原词后，检查它填回去读是否与题干句意完全通顺、有没有把空格后面已给出的词重复抄进去。</li>
+          </ol>
+          <div class="trap-box">
+            <strong>真实血泪坑（你真题本里的例子）</strong>：题干 <span class="en">in response to ___ weather</span>，原文是 <span class="en">during a warm winter</span>——空后已经有名词 <span class="en">weather</span>，所以只填形容词 <strong>warm</strong>，写 <span class="en">warm winter</span> 就错了！同理，Flow-chart 注意箭头方向的介词（<span class="en">into / through / by</span>）与因果顺序；Diagram Label 利用图上已印出的文字当定位锚点，去原文对应段找相对位置词（<span class="en">top / base / beneath / above</span>）。另外：表格/笔记题里<strong>已给 Example 示例的那一行不要重复当答案填</strong>（你做的 Beatrix Potter 篇示例对应原文，正好能当后面题目的定位起点）。
+          </div>
+        </div>
+      </div>
+
+      <!-- Short answer & Sentence endings -->
+      <div class="type-card">
+        <div class="type-head">
+          <h3 class="type-title">2.7 简答题 &amp; 句子结尾匹配 <span class="en-sub">Short-answer Questions · Matching Sentence Endings</span></h3>
+          <div class="type-meta"><span class="badge green">题干基本按原文顺序</span><span class="badge">小分值 · 稳拿</span></div>
+        </div>
+        <div class="type-body">
+          <div class="grid-2">
+            <div>
+              <h4 style="margin-top:0;">简答题 SOP</h4>
+              <ol class="sop-steps">
+                <li>先看疑问词定答案方向：<span class="en">Who</span>→人/机构；<span class="en">What</span>→事物名词；<span class="en">When</span>→时间（年份/世纪）；<span class="en">Where</span>→地点；<span class="en">Why</span>→原因短语（注意字数限制，不用写完整 because 句子）；<span class="en">How many / much</span>→数字；<span class="en">How</span>→方式（常带 <span class="en">by</span>）。</li>
+                <li>按顺序定位原文，<strong>原词照抄</strong>答案部分，严格控制在字数内，删掉多余的修饰和冠词（如 <span class="en">NO MORE THAN TWO WORDS</span> 下写 <span class="en">the ancient Greek</span> 超了，精简为 <span class="en">ancient Greek</span> 或 <span class="en">Greek</span>，以语法和题意为准）。</li>
+              </ol>
+            </div>
+            <div>
+              <h4 style="margin-top:0;">句子结尾匹配 SOP</h4>
+              <ol class="sop-steps">
+                <li>先读左侧 5–7 个<strong>句子前半截</strong>（题干），划出主语和核心动词，按顺序回原文定位（题干通常按原文顺序排列，选项列表是乱序的）。</li>
+                <li>读懂原文对应句的意思后，<strong>回选项池找意思相符的结尾</strong>。不要只凭语法（时态、单复数、介词搭配）排除——官方刻意避免纯语法送分，<strong>语义一致才是判据</strong>。</li>
+                <li>选完划掉已用选项，缩小剩余题干的选择池。</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout green">
+        <span class="callout-title">★ 一页速查：全题型 SOP 总表（考前 1 小时看这表就够）</span>
+        <div class="tbl-wrap" style="margin:8px 0 0;border-color:transparent;">
+          <table class="tbl">
+            <thead><tr><th>题型</th><th>顺序/乱序</th><th>核心动作一句话</th><th>头号陷阱</th></tr></thead>
+            <tbody>
+              <tr><td>TFNG / YNNG</td><td>顺序</td><td>拆三要素 + 圈逻辑信号词 + 「能否同真」</td><td>把 NG 当 F；用常识脑补</td></tr>
+              <tr><td>List of Headings</td><td>乱序</td><td>先读选项划核心词；读首两句+末句+转折后；选完划掉</td><td>把具体例子当主旨；被原词骗</td></tr>
+              <tr><td>Matching Information</td><td>乱序</td><td>先看 NB；带 2–3 题扫段落；查最后一段</td><td>忽略一段多题（NB）</td></tr>
+              <tr><td>Matching Features</td><td>乱序</td><td>先圈所有人名；按观点动词切分归属；查代词延续</td><td>同段多人张冠李戴</td></tr>
+              <tr><td>Single / Multi Choice</td><td>顺序</td><td>先读题干定位→自己先想答案→比对排除选项</td><td>原词拼凑干扰；用常识选</td></tr>
+              <tr><td>Summary / Sentence / Note</td><td>顺序</td><td>看字数 → 判词性/单复数 → 原词照抄 → 检查空后已有词</td><td>自己改词形；超字数</td></tr>
+              <tr><td>Diagram / Flow-chart</td><td>顺序</td><td>借图内文字/箭头介词定位，抓方位词和步骤动词</td><td>漏看图上已有文字提示</td></tr>
+              <tr><td>Short Answer</td><td>顺序</td><td>疑问词定词性，照抄核心词，去掉多余冠词</td><td>超字数；多抄修饰语</td></tr>
+              <tr><td>Sentence Endings</td><td>题干顺序</td><td>先定位前半句理解意思，再回乱序选项池配语义</td><td>只靠语法排除不看意思</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    <!-- Section 03 -->
+    <section class="chapter" id="sec-3">
+      <div class="ch-head">
+        <span class="ch-num">03</span>
+        <h2 class="ch-title">同义替换与逻辑信号词</h2>
+        <span class="ch-sub">你的头号失分类型 C 替换型 + D 逻辑型 · 主战场</span>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">3.1</span>逻辑信号词：FALSE 与 NOT GIVEN 都藏在里面</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>逻辑类别</th><th>信号词（原文 &amp; 题干）</th><th>考场判断要点（必看）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>转折 / 让步</strong></td><td><span class="en">but, however, yet, nevertheless, although, despite, in spite of, whereas, while, instead of, rather than, contrary to</span></td><td><strong>转折后是重心</strong>；题干常截取 but 前半句设 FALSE。<span class="en">instead of / rather than</span> 意为「而不是」，前后二者是对立关系，别滑过去</td></tr>
+            <tr><td><strong>因果方向</strong></td><td><span class="en">because of, due to, owing to, stem from, result from, derive from, be attributable to</span>（后接<strong>原因</strong>）<br><span class="en">lead to, result in, give rise to, bring about, trigger, cause</span>（后接<strong>结果</strong>）</td><td>把 <span class="en">from</span>（追溯因）和 <span class="en">in / to</span>（导致果）记牢，<strong>因果倒置是经典 FALSE</strong>；<span class="en">contribute to</span> 是「促成因素之一」，不等于唯一原因</td></tr>
+            <tr><td><strong>否定与半否定</strong></td><td><span class="en">not, never, without, fail to, lack, contrary to, far from</span><br><span class="en">few, little</span>（几乎没有，否定）vs <span class="en">a few, a little</span>（有一些，肯定）<br><span class="en">hardly, barely, rarely, seldom</span>（几乎不）</td><td><span class="en">few / a few</span> 差一个冠词意思全反，考 FALSE 高频点；<span class="en">not only... but also...</span> 是否定重点在前还是后要看清</td></tr>
+            <tr><td><strong>比较与对比</strong></td><td><span class="en">more than, -er than, less...than, exceed, surpass, outnumber, outweigh, compared with, in contrast to, similar to, comparable</span></td><td>查三件事：① 比较对象对不对 ② 方向（谁大谁小）对不对 ③ 原文到底有没有做这个比较（没比较 → 常是 NG）</td></tr>
+            <tr><td><strong>程度与范围</strong></td><td><span class="en">some / partly / to some extent</span>（部分）vs <span class="en">all / entirely / completely</span>（全部）<br><span class="en">slightly / marginally</span>（轻微）vs <span class="en">dramatically / substantially / markedly</span>（显著）<br><span class="en">only / solely / exclusively</span>（唯一）</td><td>程度词升级（部分→全部、轻微→剧烈）在原文明确给出温和限定词时，题干绝对化通常判 <strong>FALSE</strong></td></tr>
+            <tr><td><strong>频率与时间</strong></td><td><span class="en">often / frequently</span> vs <span class="en">occasionally / sporadically</span>；<span class="en">currently / nowadays</span> vs <span class="en">previously / formerly / in years to come</span>；<span class="en">since / until / by</span></td><td>时态与截止时间：<span class="en">until 2020</span>（到 2020 为止，之后未必）和 <span class="en">by 2020</span>（在 2020 前已完成）极易设坑</td></tr>
+            <tr><td><strong>情态与推测</strong></td><td><span class="en">may, might, can, could, speculate, suggest</span>（推测可能）vs <span class="en">will, must, inevitably, certainly</span>（确定必然）</td><td>原文「作者推测」≠「已证实事实」。若题干把「可能」写成「必然」且与原文确定语气冲突，多判 F；若原文只描述实验现象、根本没谈是否会成为事实，倾向 NG</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">3.2</span>核心同义替换表（动词 / 形容词 / 名词 · 扫读定位的词典）</h3>
+      <div class="grid-2">
+        <div>
+          <h4 style="margin-top:0;">高频动词替换（左边题干常见词 → 右边原文替换群）</h4>
+          <div class="tbl-wrap">
+            <table class="tbl">
+              <tbody>
+                <tr><td class="en"><strong>increase</strong></td><td class="en">rise, surge, soar, escalate, augment, multiply</td></tr>
+                <tr><td class="en"><strong>decrease</strong></td><td class="en">decline, drop, diminish, plummet, contract, dwindle</td></tr>
+                <tr><td class="en"><strong>show / indicate</strong></td><td class="en">demonstrate, reveal, illustrate, reflect, suggest</td></tr>
+                <tr><td class="en"><strong>think / claim</strong></td><td class="en">argue, contend, maintain, propose, assert, speculate</td></tr>
+                <tr><td class="en"><strong>cause</strong></td><td class="en">trigger, spark, provoke, give rise to, bring about</td></tr>
+                <tr><td class="en"><strong>prevent / stop</strong></td><td class="en">hinder, impede, inhibit, deter, obstruct, curb</td></tr>
+                <tr><td class="en"><strong>reduce harm</strong></td><td class="en">mitigate, alleviate, relieve, ease <em>（减轻≠根除 eliminate！）</em></td></tr>
+                <tr><td class="en"><strong>change</strong></td><td class="en">alter, modify, transform, shift, convert, switch</td></tr>
+                <tr><td class="en"><strong>need</strong></td><td class="en">require, demand, call for, necessitate</td></tr>
+                <tr><td class="en"><strong>keep / protect</strong></td><td class="en">preserve, conserve, retain, maintain, safeguard</td></tr>
+                <tr><td class="en"><strong>use</strong></td><td class="en">utilise, employ, exploit, harness, apply, tap</td></tr>
+                <tr><td class="en"><strong>gather / collect</strong></td><td class="en">congregate, assemble, accumulate, amass</td></tr>
+                <tr><td class="en"><strong>destroy / end</strong></td><td class="en">demolish, devastate, wipe out, eradicate, abolish</td></tr>
+                <tr><td class="en"><strong>support / prove</strong></td><td class="en">substantiate, corroborate, verify, endorse, back</td></tr>
+                <tr><td class="en"><strong>refute / weaken</strong></td><td class="en">contradict, undermine, invalidate, dispute, challenge</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <h4 style="margin-top:0;">高频形容词 / 名词 / 短语替换</h4>
+          <div class="tbl-wrap">
+            <table class="tbl">
+              <tbody>
+                <tr><td class="en"><strong>important</strong></td><td class="en">crucial, vital, pivotal, paramount, significant</td></tr>
+                <tr><td class="en"><strong>common</strong></td><td class="en">prevalent, widespread, pervasive, ubiquitous, rife</td></tr>
+                <tr><td class="en"><strong>difficult</strong></td><td class="en">daunting, arduous, demanding, formidable, tough</td></tr>
+                <tr><td class="en"><strong>fast / quick</strong></td><td class="en">rapid, swift, prompt, speedy, accelerated</td></tr>
+                <tr><td class="en"><strong>enough</strong></td><td class="en">sufficient, adequate, ample</td></tr>
+                <tr><td class="en"><strong>main / main factor</strong></td><td class="en">primary, principal, predominant, chief</td></tr>
+                <tr><td class="en"><strong>initial</strong></td><td class="en">preliminary, original, early, incipient</td></tr>
+                <tr><td class="en"><strong>method / way</strong></td><td class="en">approach, technique, means, mode, strategy</td></tr>
+                <tr><td class="en"><strong>view / opinion</strong></td><td class="en">perspective, perception, outlook, notion, stance</td></tr>
+                <tr><td class="en"><strong>result / effect</strong></td><td class="en">outcome, consequence, repercussion, implication</td></tr>
+                <tr><td class="en"><strong>shortage / lack</strong></td><td class="en">deficit, scarcity, dearth, insufficiency</td></tr>
+                <tr><td class="en"><strong>excess</strong></td><td class="en">surplus <em>（过剩；abundance 是“丰富”，别混）</em></td></tr>
+                <tr><td class="en"><strong>be composed of</strong></td><td class="en">consist of, comprise, be made up of, constitute</td></tr>
+                <tr><td class="en"><strong>be due to</strong></td><td class="en">stem from, arise from, result from, owe...to</td></tr>
+                <tr><td class="en"><strong>in the future</strong></td><td class="en">in years to come, prospective, forthcoming</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small" style="margin-top:6px;">⚠ 警惕「假同义替换」：题目选项里出现原文原词（如 <span class="en">acquired</span>）而原文意思是「遗传来的（inherited）」，<span class="en">acquired</span> 在遗传学语境反而指「后天获得的」——遇到多义词优先看搭配语境，不凭第一印象。</p>
+        </div>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">3.3</span>你的真题替换库 · 55 组（全部来自你 6 篇错题/精读整理）</h3>
+      <p class="muted">这些替换对是你自己在剑16 T3（冰川文物、植物温度计、罗马造船）与机经（左撇子、Images and Places、Building a New Future）里整理出来的<strong>真考点</strong>，其中标红的是考 FALSE 的<strong>反义/方向陷阱</strong>。切换「自测：遮住原文用词」即可自测回忆。</p>
+
+      <div class="toolbar" id="repl-toolbar">
+        <div class="tb-row">
+          <div class="tabs" id="repl-mode-tabs">
+            <button class="tab-btn active" data-rmode="learn">学习模式</button>
+            <button class="tab-btn" data-rmode="hide-orig">自测：看题干想原文</button>
+            <button class="tab-btn" data-rmode="hide-q">自测：看原文想题干</button>
+          </div>
+          <div class="stat-line"><span id="repl-count"></span><button class="btn" id="repl-reveal-all" style="padding:3px 9px;font-size:12px;">全部揭示</button></div>
+        </div>
+        <div class="tb-row">
+          <input type="text" class="search-input" id="repl-search" placeholder="搜索题干词、原文词或中文关键词…">
+          <select class="tb-select" id="repl-source">
+            <option value="all">全部篇目（6篇）</option>
+            <option value="冰川文物">剑16 T3 P2 · 冰川文物</option>
+            <option value="植物温度计">剑16 T3 P3 · 植物温度计</option>
+            <option value="罗马造船">剑16 T3 P1 · 罗马造船</option>
+            <option value="左撇子">机经 · 左撇子</option>
+            <option value="Images and Places">机经 · Images and Places</option>
+            <option value="Building a New Future">机经 · Building a New Future</option>
+          </select>
+          <select class="tb-select" id="repl-type">
+            <option value="all">全部替换类型</option>
+            <option value="trap">仅看 反义/易错陷阱</option>
+            <option value="gs">仅看 概括 ↔ 具体</option>
+          </select>
+        </div>
+      </div>
+      <div class="repl-grid" id="repl-grid"></div>
+    </section>
+
+    <!-- Section 04 -->
+    <section class="chapter" id="sec-4">
+      <div class="ch-head">
+        <span class="ch-num">04</span>
+        <h2 class="ch-title">高频词库 &amp; 小众高分难词</h2>
+        <span class="ch-sub">约 400 词 · 阅读词汇只求「3秒内识别」，不求默写</span>
+      </div>
+      <p class="muted">背单词优先级：① <strong>态度立场</strong>与<strong>逻辑论证</strong>类难词（直接决定 YNNG 和主旨题对错，多数考生不认识）→ ② <strong>熟词僻义</strong>（看着都认识，放进句子意思全错）→ ③ <strong>你的真题生词</strong>（带真实语境短语，唤醒做过的题）→ ④ 按个人薄弱话题补<strong>高频话题词</strong>。每个词条底部附了<strong>常见搭配</strong>与<strong>考场同义替换联想</strong>，记搭配比记孤立中文释义有效得多。</p>
+
+      <div class="toolbar" id="vocab-toolbar">
+        <div class="tb-row">
+          <div class="tabs" id="vocab-lib-tabs">
+            <button class="tab-btn active" data-lib="niche">小众高分难词 <small>(~120)</small></button>
+            <button class="tab-btn" data-lib="freq">高频话题常考词 <small>(~145)</small></button>
+            <button class="tab-btn" data-lib="polysemy">熟词僻义（极易坑） <small>(24)</small></button>
+            <button class="tab-btn" data-lib="mine">你的真题生词本 <small>(~120)</small></button>
+          </div>
+        </div>
+        <div class="tb-row">
+          <div class="tabs" id="vocab-mode-tabs">
+            <button class="tab-btn active" data-vmode="learn">学习模式</button>
+            <button class="tab-btn" data-vmode="en2zh">看英想中（点击翻面）</button>
+            <button class="tab-btn" data-vmode="zh2en">看中想英（点击翻面）</button>
+          </div>
+          <label class="tb-label"><input type="checkbox" id="vocab-unmastered-only"> 只看未掌握</label>
+          <div class="stat-line" id="vocab-stats"></div>
+        </div>
+        <div class="tb-row">
+          <input type="text" class="search-input" id="vocab-search" placeholder="全局搜索所有词库：输入英文、中文、搭配或替换词（如 precipitation / 怀疑 / 减轻）…">
+          <button class="chip" id="vocab-search-all" title="点击后跨四个词库一起搜，清空分类限制">跨库搜索</button>
+        </div>
+        <div class="tb-row" id="vocab-cat-chips" style="gap:5px;"></div>
+      </div>
+      <div class="vocab-grid" id="vocab-grid"></div>
+    </section>
+
+    <!-- Section 05 -->
+    <section class="chapter" id="sec-5">
+      <div class="ch-head">
+        <span class="ch-num">05</span>
+        <h2 class="ch-title">易错点避坑清单</h2>
+        <span class="ch-sub">逐项打勾排查 · 自动保存进度</span>
+      </div>
+
+      <div class="callout" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>把每一条当成考前「体检项」——如果你也曾犯过这条，看完对策后在方框里打勾确认自己记住了。</div>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <strong id="check-progress-text" style="color:var(--green);">0 / 0 已排查</strong>
+          <div class="mini-bar"><i id="check-progress-bar" style="width:0%"></i></div>
+          <button class="btn no-print" id="reset-checks" style="font-size:12px;padding:3px 8px;">重置勾选</button>
+        </div>
+      </div>
+
+      <div id="checklist-container"></div>
+
+      <div class="callout red">
+        <span class="callout-title">考场高频拼错词 · 填空照抄也别忘了检查这几个（尤其手误）</span>
+        <div class="en" style="font-size:15px;line-height:1.9;">
+          environment（中间有 n）· government（中间有 n）· separate（不是 seperate）· necessary（一个 c 两个 s）· accommodation（双 c 双 m）· maintenance（不是 maintenence）· occurrence · entrepreneur（两个 r 都在前半段：entre-pre-neur）· hierarchy · millennium（双 l 双 n）· Mediterranean · archaeological / archaeology
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 06 -->
+    <section class="chapter" id="sec-6">
+      <div class="ch-head">
+        <span class="ch-num">06</span>
+        <h2 class="ch-title">考前 48 小时冲刺计划</h2>
+        <span class="ch-sub">12.24 晚 → 12.25 全天 → 12.26 考试日 · 按生物钟对齐</span>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-block">
+          <div class="tl-time">今晚 · 12月24日（周四）｜建议 19:30 – 22:30，23:00 前洗漱上床</div>
+          <div class="tl-title">Day -2 晚上：不刷新题搞心态，集中打通「替换 + 逻辑」</div>
+          <ul>
+            <li><strong>40 min · 替换与信号词</strong>：过一遍本页 3.1 逻辑信号词表（重点 few/a few、instead of、因果方向词），再把 3.3「你的真题替换库」切到「看题干想原文」自测模式过一遍，红框反义陷阱重点看。</li>
+            <li><strong>40 min · 半新题找手感</strong>：选一套你<strong>没精读过解析</strong>的剑雅 P1 + P2 限时 32 分钟做完（今晚不碰 P3 魔鬼篇，避免挫败感）。做完立刻填错因：标 A / B / C / D / E，统计哪类最多，明天下午就专攻哪类。</li>
+            <li><strong>25 min · 难词破冰</strong>：本页第 04 节「小众高分难词」只刷<strong>①态度与立场</strong>和<strong>③逻辑与论证</strong>两类（约 35 词），用「看英想中」自测，点星号筛出完全不认识的 15 个反复看。</li>
+            <li><strong>20 min · 定作文/口语或听力收尾？不，睡前只做一件轻松事</strong>：快速翻一遍「熟词僻义」表当休闲阅读，23:00 前放下屏幕。睡眠对词汇提取速度的提升远高于熬夜多刷 20 道题。</li>
+          </ul>
+        </div>
+
+        <div class="tl-block">
+          <div class="tl-time">明天 · 12月25日（周五）｜主战场日 · 总学习时长 5.5 小时封顶</div>
+          <div class="tl-title">Day -1：上午全真限时模拟 + 下午错题定向歼灭 + 晚上只看清单</div>
+          <ul>
+            <li><strong>09:45 – 11:00 模拟考试窗口（非常重要）</strong>：雅思笔试上午先考听力，阅读通常在 <strong>10:00 – 11:00</strong> 开考。请在 10:00 准时开始，<strong>严格 60 分钟</strong>完整做一套剑雅阅读（15 / 20 / 22 + 3 分钟检查），中途不碰手机、不暂停。纸笔考就誊写答题卡，机考用电脑界面做题并练 Highlight。</li>
+            <li><strong>11:05 – 11:50 复盘归因（复盘比刷第二套更值钱）</strong>：每道错题写下属于 A/B/C/D/E 哪一类，并在原文找到对应句写下「题干词 ↔ 原文词」替换。算出 P1 错了几题——如果 P1 还错 3 题以上，说明基础题不细心或填空不规范，下午优先练填空和 TFNG。</li>
+            <li><strong>14:30 – 16:30 下午专项歼灭（只做 2 项，不贪多）</strong>：
+              <br>— 若 <strong>TFNG 错得多</strong>：拿 2 篇做过的旧题（比如剑16 T3），只看错题句，用「能否同时成立」重新判一遍 T/F/NG，体会过度推理的坑。
+              <br>— 若 <strong>Heading / Matching 错得多</strong>：专练 1 篇 P2 + 1 篇 P3 的乱序匹配，强制用「先读 3 题题干 → 扫段落 → 查最后一段 → 看 NB」流程，不限时追求 100% 做对，把节奏跑顺。</li>
+            <li><strong>16:45 – 17:30 词汇收网（只筛未掌握）</strong>：打开第 04 节，依次切四个词库，勾选<strong>「只看未掌握」</strong>＋「看英想中」模式快速过星标未掌握的词（大约 100–200 个），把死活记不住的 30 个写在一张便签纸上，明天早上带走看。把这 30 个词在本页点上星号「已掌握」？不，把已经会的点星号，让它们从「未掌握」列表里消失，剩下的便签词就是你的终极生词表。</li>
+            <li><strong>20:00 – 20:45 轻量收尾</strong>：看 02 节末尾的「全题型 SOP 总表」+ 本页第 05 节「易错点清单」逐项打勾。22:30 前上床睡觉（可比平时早 30 分钟），定好双闹钟。</li>
+          </ul>
+        </div>
+
+        <div class="tl-block exam-day">
+          <div class="tl-time">考试日 · 12月26日（周六）｜早上 + 进考场前</div>
+          <div class="tl-title">Day 0：只看热乎的，不碰任何新题与难题</div>
+          <ul>
+            <li><strong>早餐时（10 分钟）</strong>：点开本页右上角<strong>「⚡ 考前5分钟一页速览」</strong>看一遍核心信号词、NG/F 判别口诀和检查清单；再扫一眼昨晚便签纸上的 30 个终极生词。</li>
+            <li><strong>考场外候场（10 分钟）</strong>：不开新卷子！看第 3.2 节核心替换表当「热身激活」，让大脑提前进入英文替换模式。</li>
+            <li><strong>听力考完到阅读开卷之间</strong>：<strong>绝对不要回想或对听力答案</strong>（听力错了两题你也不知道，越想越慌）。闭眼深呼吸三次，默念：「定位词找硬的，判断题看信号，填空题抄原词。」</li>
+            <li><strong>阅读 60 分钟执行口令</strong>：P1 稳准快（15分钟）→ P2 遇 Matching 不贪全（20分钟）→ P3 先做填空简答再做观点题（22分钟）→ 最后 3 分钟按下面清单逐项扫。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="check-group">
+        <h4 style="margin:0 0 6px;color:var(--green);">最后 3 分钟考场检查清单（现在就可以点一遍演练）</h4>
+        <ul class="check-list" id="final-exam-check"></ul>
+      </div>
+
+      <div class="grid-2">
+        <div class="panel" style="padding:16px 20px;">
+          <h4 style="margin-top:0;color:var(--red);">止损与「蒙题」原则（实在做不出来时）数学期望最大化</h4>
+          <ul style="padding-left:18px;margin:6px 0;font-size:14px;">
+            <li><strong>先拿容易分</strong>：放弃的是「一道找不到的难题」，换来的可能是后面两道送分的填空和判断——它们同样是 1 分。</li>
+            <li><strong>TFNG 蒙题</strong>：毫无头绪时别乱改第一直觉。若原文只提了 A 没提 B，而你总怀疑它们之间有比较 → 偏向 NG；只有当你明确记得有反义/矛盾词时才坚定选 F。</li>
+            <li><strong>选择题蒙题</strong>：优先划掉含 <span class="en">all / never / only</span> 的选项，以及看起来像从原文剪贴拼凑但没逻辑的选项，从剩下的里面选。</li>
+            <li><strong>填空蒙题</strong>：绝不空着！根据词性在定位段落里挑一个「长得像答案、长得像核心名词」的词原样抄上去，字数别超。</li>
+          </ul>
+        </div>
+        <div class="panel" style="padding:16px 20px;">
+          <h4 style="margin-top:0;color:var(--green);">临场心态：7.5 分不需要全对</h4>
+          <p style="font-size:14.5px;margin:4px 0;">7.5 分允许错 <strong>6–7 道题</strong>。这意味着：你可以在 P3 彻底放弃 2 道最变态的匹配题、纠结错 2 道 YNNG、P2 再失手 1–2 道——<strong>照样 7.5+</strong>。</p>
+          <p style="font-size:14.5px;margin:4px 0;">真正让你掉到 6.5 的，从来不是 P3 太难，而是<strong>在 P2 死磕乱序匹配导致 P3 连看都没看、或者把最后两页的简单填空题漏做了</strong>。拿到试卷先保证「该看的题都看到了」，你就赢了一大半。</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>IELTS Reading 7.5+ Field Manual · 个人定制版 · 数据（主题 / 掌握进度 / 易错勾选 / 考试时间）仅存储在你的浏览器 localStorage 中</div>
+      <div>素材整合：个人《8分冲刺手册》+《同义替换与生词本》（剑16 T3 &amp; 机经 6 篇）· 祝 12月26日 稳稳 7.5+</div>
+    </footer>
+  </main>
+</div>
+
+<dialog id="cheat-dialog">
+  <div class="cheat-head">
+    <h3>⚡ 考前 5 分钟 · 一页速览（进考场前只看这张）</h3>
+    <button class="btn" id="close-cheat" style="background:transparent;color:inherit;border-color:rgba(255,255,255,.4);">关闭 ESC</button>
+  </div>
+  <div class="cheat-body">
+    <div class="grid-2">
+      <div>
+        <h4>① 时间口令（60 分钟总包）</h4>
+        <ul>
+          <li><strong>1' 扫标题题型</strong> → P1 <strong>15'</strong> → P2 <strong>20'</strong> → P3 <strong>22'</strong> → 检查 <strong>2–3'</strong></li>
+          <li>单题 <strong>2 分钟</strong>没定位到立刻标记跳；<strong>绝不空任何一道题</strong></li>
+          <li>每题 1 分：P1 填空和 P3 怪题等值，先吃软柿子</li>
+        </ul>
+        <h4>② TFNG / YNNG 一句话判据</h4>
+        <ul>
+          <li><strong>T / Y</strong>：原文明确说了，意思一致（同义改写/具体↔概括）</li>
+          <li><strong>F / N</strong>：原文明确说了，但<strong>方向相反/直接矛盾</strong>，不可能同真</li>
+          <li><strong>NG</strong>：原文没说全（多出比较对象、原因、目的、情感、程度），能同真但不能证实 → <strong>别用常识脑补！</strong></li>
+        </ul>
+        <h4>③ 四种信号词（读定位句先圈它们）</h4>
+        <ul>
+          <li><strong>否定</strong>：few / little（无）≠ a few / a little（有）；hardly, fail to, lack</li>
+          <li><strong>转折对比</strong>：but, instead of（而不是）, rather than, whereas, unlike</li>
+          <li><strong>因果方向</strong>：stem from / result from（后接<strong>因</strong>） vs lead to / result in（后接<strong>果</strong>）</li>
+          <li><strong>比较</strong>：more than, exceed, compared with（没比却硬比 → 常 NG）</li>
+        </ul>
+      </div>
+      <div>
+        <h4>④ 乱序与填空铁律</h4>
+        <ul>
+          <li><strong>乱序三兄弟</strong>：Headings、段落信息匹配、人名观点匹配——先读完题干，带 2–3 题扫段落，选完划掉</li>
+          <li><strong>看 NB</strong>：段落信息匹配看到 <span class="en">NB You may use any letter more than once</span> → 一段可重复选！最后一段一定要查</li>
+          <li><strong>人名题</strong>：圈人名 + 找观点动词（argue/claim/suggest/refute），防同段多人张冠李戴与代词延续</li>
+          <li><strong>填空</strong>：看字数（连字符算 1 词）→ 判词性单复数 → <strong>原词照抄</strong> → 看空后是否已有名词（如 ___ weather 只填形容词）</li>
+          <li><strong>Headings</strong>：读首两句+末句+转折后；选覆盖全段的，不选具体例子；警惕原词复现</li>
+        </ul>
+        <h4>⑤ 交卷前最后 3 分钟必查</h4>
+        <ul>
+          <li>有没有空题（判断蒙 T/F/NG 各凭语感，选择排除绝对词，填空按词性抄个名词）</li>
+          <li>字数限制（ONE WORD ONLY 是否写了俩词）、拼写（environment / separate / government）</li>
+          <li>单复数、多选题两个字母是否都填了（顺序可换）</li>
+          <li>TFNG 和 YNNG 有没有写串（写全称 TRUE/FALSE 或 T/F 按试卷要求，纸笔稳妥写全称）</li>
+          <li>题号有没有串行（跳题回填后必查）</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout red" style="margin-bottom:0;"><strong>心态锚点</strong>：你只需要做对 33–34 / 40 题。P3 放弃两三道怪题完全不影响你拿 7.5，但漏做简单题会让你后悔一整年。稳住，你准备得比绝大多数考生都细。</div>
+  </div>
+</dialog>
+
+<script>
+// 小众高分难词：格式 [单词, 词性, 中文释义, 常见搭配/语境, 同义替换联想]
+const NICHE_CATS = [
+  { id: 'attitude', name: '① 态度与立场（YNNG 观点题命门）', words: [
+    ['sceptical', 'adj.', '怀疑的（也常拼作 skeptical）', 'be sceptical about/of the claim', 'doubtful, unconvinced ↔ credible'],
+    ['dubious', 'adj.', '可疑的；半信半疑的；靠不住的', 'dubious evidence / of dubious value', 'questionable, suspect, doubtful'],
+    ['ambiguous', 'adj.', '模棱两可的；有歧义的（含义不清）', 'an ambiguous conclusion / wording', 'equivocal, unclear ≠ ambivalent'],
+    ['ambivalent', 'adj.', '（对某人某事）矛盾心理的、喜忧参半的', 'ambivalent feelings about technology', 'mixed / conflicting feelings'],
+    ['contentious', 'adj.', '有争议的；易引发争论的', 'a contentious issue / highly contentious', 'controversial, disputed, debatable'],
+    ['tentative', 'adj.', '试探性的；暂定的；不确定的（未最终定论）', 'tentative conclusions / a tentative first step', 'provisional, experimental ↔ definitive'],
+    ['plausible', 'adj.', '看似合理的；说得通的（但未必已被证实）', 'a plausible explanation / hypothesis', 'credible, believable, reasonable'],
+    ['untenable', 'adj.', '（论点、立场）站不住脚的；无法维持的', 'an untenable assumption / position', 'indefensible, insupportable'],
+    ['impartial', 'adj.', '公正的；不偏袒的；无偏见的', 'impartial observers / an impartial review', 'unbiased, neutral, objective'],
+    ['indifferent', 'adj.', '漠不关心的；冷淡的（也可指“平庸的”）', 'indifferent to criticism / public opinion', 'unconcerned, apathetic'],
+    ['dogmatic', 'adj.', '教条的；武断的（固执己见不容置疑）', 'dogmatic assertions / a dogmatic approach', 'rigid, opinionated, authoritarian'],
+    ['resolute', 'adj.', '坚决的；有决心的（语气正面坚定）', 'resolute determination / remain resolute', 'determined, firm, steadfast'],
+    ['cautious', 'adj.', '谨慎的；持保留态度的（科学家常用审慎语气）', 'cautious optimism / researchers are cautious', 'prudent, wary, guarded'],
+    ['groundless', 'adj.', '无根据的；毫无理由的（指控/担忧/猜测）', 'groundless fears / allegations proved groundless', 'unfounded, baseless, unsubstantiated'],
+    ['substantiated', 'adj.', '被证实的；有证据支撑的', 'the claims were never substantiated', 'verified, corroborated, proven'],
+    ['patronising', 'adj.', '居高临下的；屈尊俯就的（美式拼写 patronizing）', 'a patronising tone / attitude towards locals', 'condescending, dismissive']
+  ]},
+  { id: 'change', name: '② 变化、趋势与程度（判断程度替换）', words: [
+    ['exacerbate', 'v.', '使恶化；使加剧（问题/病情/矛盾）', 'exacerbate climate change / inequality', 'worsen, aggravate ↔ alleviate'],
+    ['ameliorate', 'v.', '改善；缓解（把坏的情况变好一些，正式用词）', 'ameliorate the effects of poverty', 'improve, alleviate, mitigate'],
+    ['mitigate', 'v.', '减轻；缓和（严重性/影响）', 'mitigate climate risks / mitigate against', 'lessen, reduce ↔ exacerbate'],
+    ['alleviate', 'v.', '缓解；减轻（痛苦、压力、短缺）', 'alleviate poverty / alleviate symptoms', 'relieve, ease, mitigate'],
+    ['proliferate', 'v.', '激增；迅速扩散（数量变多、分布变广）', 'the proliferation of digital devices', 'multiply, mushroom, spread rapidly'],
+    ['fluctuate', 'v.', '波动；上下起伏（不规则变化）', 'prices fluctuate wildly / fluctuate between A and B', 'vary, oscillate'],
+    ['dwindle', 'v.', '逐渐减少；渐渐萎缩（强调越缩越小）', 'dwindling resources / numbers dwindled to...', 'diminish, shrink, decline'],
+    ['stagnate', 'v.', '停滞；不发展；不增长', 'economic growth stagnated / stagnant wages', 'stand still, remain static'],
+    ['deteriorate', 'v.', '恶化；变坏；老化变质', 'conditions deteriorated rapidly / deterioration', 'decline, worsen, degrade'],
+    ['escalate', 'v.', '（冲突/规模/成本）升级；急剧上升', 'escalating costs / tensions escalated', 'intensify, soar, mount'],
+    ['subside', 'v.', '消退；平息；（地面/洪水）下沉退去', 'floodwaters subsided / pain subsided', 'die down, abate, recede'],
+    ['plateau', 'v./n.', '进入平稳期、停止增长（平台期）；高原', 'sales plateaued at 20% / reach a plateau', 'level off, stabilise'],
+    ['plummet', 'v.', '暴跌；骤降；垂直坠落', 'profits plummeted by 40%', 'plunge, nosedive, drop sharply'],
+    ['surge', 'v./n.', '激增；猛涨（迅速而大幅上升）', 'a surge in demand / demand surged', 'soar, spike, boom'],
+    ['curb', 'v.', '抑制；控制（增长、开支、排放、冲动）', 'curb emissions / curb rising inflation', 'restrain, contain, restrict']
+  ]},
+  { id: 'logic', name: '③ 逻辑与论证骨架（读懂论点与反驳）', words: [
+    ['fallacy', 'n.', '谬误；错误的推理（常见搭配 logical fallacy）', 'a common logical fallacy / the fallacy that...', 'misconception, false belief'],
+    ['paradox', 'n.', '悖论；自相矛盾的现象（看似矛盾却可能真实）', 'the paradox of progress / paradoxical results', 'contradiction, anomaly'],
+    ['dichotomy', 'n.', '二分法；非此即彼的对立（false dichotomy 假两难）', 'a false dichotomy between nature and nurture', 'division, split, polarity'],
+    ['premise', 'n.', '前提；假设依据（on the premise that...）', 'the basic premise of the theory', 'assumption, postulate'],
+    ['conjecture', 'n./v.', '推测；臆测（尚无充分证据的猜想）', 'mere conjecture / it is conjectured that...', 'speculation, hypothesis, guesswork'],
+    ['corroborate', 'v.', '证实；提供证据佐证（独立证据支持说法）', 'corroborate his account with data', 'confirm, substantiate, verify'],
+    ['refute', 'v.', '驳斥；证明……是错误的（语气强于 dispute）', 'refute the argument / findings refuted', 'disprove, discredit, rebut'],
+    ['invalidate', 'v.', '使无效；使（论点/测试）不成立；推翻', 'invalidate the results / an invalidated permit', 'nullify, undermine'],
+    ['undermine', 'v.', '削弱；破坏（信心、权威、论点基础）', 'undermine confidence in science', 'weaken, erode, sabotage'],
+    ['arbitrary', 'adj.', '任意的；武断的；缺乏逻辑依据的', 'an arbitrary decision / arbitrary numbers', 'random, capricious, unreasoned'],
+    ['coherent', 'adj.', '连贯的；条理清晰的；自洽的', 'a coherent argument / coherent policy', 'logical, consistent, rational'],
+    ['spurious', 'adj.', '虚假的；谬误的；站不住脚的（伪装成真）', 'a spurious correlation / spurious claims', 'false, bogus, specious'],
+    ['tenuous', 'adj.', '薄弱的；牵强的；站不稳的（联系、论据）', 'a tenuous link between A and B', 'weak, flimsy, fragile'],
+    ['extrapolate', 'v.', '外推；由已知事实推断未知（尤指用局部推全局）', 'extrapolate from small samples to the whole', 'infer, project, generalise'],
+    ['assumption', 'n.', '假定；预设（未必被证明默认成立的前提）', 'challenge an underlying assumption', 'supposition, premise'],
+    ['criteria', 'n.', '标准；准则（criterion 的复数！单数别写错）', 'meet the strict criteria for selection', 'standards, benchmarks']
+  ]},
+  { id: 'scope', name: '④ 普遍性、范围与本质属性（限定词高频考点）', words: [
+    ['ubiquitous', 'adj.', '无处不在的；极其普遍的', 'smartphones have become ubiquitous', 'omnipresent, everywhere, pervasive'],
+    ['pervasive', 'adj.', '弥漫的；渗透各处的（常带负面色彩：偏见/气味）', 'the pervasive influence of media', 'widespread, permeating, prevalent'],
+    ['prevalent', 'adj.', '盛行的；普遍存在的（现象/疾病）', 'the condition is prevalent among...', 'widespread, common, predominant'],
+    ['endemic', 'adj.', '（动植物）某地特有的；（问题在某地）根深蒂固的', 'malaria is endemic in tropical regions', 'native / localised ↔ universal'],
+    ['omnipresent', 'adj.', '无所不在的（正式文学化用词）', 'an omnipresent surveillance network', 'ubiquitous, ever-present'],
+    ['sparse', 'adj.', '稀疏的；稀少的；零散的（人口/植被/数据）', 'sparsely populated areas / sparse evidence', 'scanty, scattered, thin'],
+    ['redundant', 'adj.', '多余的；不必要的；（英式）被裁员解雇的', 'redundant information / made redundant', 'superfluous, unnecessary'],
+    ['intrinsic', 'adj.', '内在的；固有的（本身自带的性质）', 'the intrinsic value of nature / intrinsic motivation', 'innate, inherent ↔ extrinsic'],
+    ['inherent', 'adj.', '固有的；与生俱来的；内嵌的风险', 'the inherent risks of the method / inherently', 'built-in, intrinsic, innate'],
+    ['extrinsic', 'adj.', '外在的；外部的（奖励/动机来自外部）', 'extrinsic rewards such as money', 'external ↔ intrinsic'],
+    ['exclusive', 'adj.', '独有的；排他的；高档专用的；只有（exclusive of 不含）', 'exclusive rights / exclusively for members', 'sole, restricted, elite'],
+    ['obscure', 'adj./v.', '鲜为人知的；晦涩难懂的 / v. 使模糊、遮蔽', 'an obscure 17th-century poet / clouds obscured...', 'little-known, arcane, conceal'],
+    ['negligible', 'adj.', '微不足道的；可忽略不计的', 'a negligible effect on yields', 'insignificant, tiny, minimal'],
+    ['substantial', 'adj.', '大量的；可观的；重大的（≠ substantiated）', 'substantial evidence / a substantial increase', 'considerable, significant, sizable']
+  ]},
+  { id: 'time', name: '⑤ 时间、遗存与新旧（历史考古地质常考）', words: [
+    ['ephemeral', 'adj.', '转瞬即逝的；昙花一现的（寿命极短）', 'the ephemeral nature of fame / ephemeral blooms', 'short-lived, fleeting, transient'],
+    ['transient', 'adj.', '短暂的；临时逗留的（transient visitors 流动访客）', 'transient workers / a transient phase', 'temporary, passing, short-lived'],
+    ['perennial', 'adj.', '多年的（植物）；常年不断的；反复出现的（问题）', 'perennial problems / perennial herbs', 'recurring, perpetual, long-lasting'],
+    ['perpetual', 'adj.', '永恒的；不断的；没完没了的', 'perpetual motion / perpetual state of change', 'eternal, endless, incessant'],
+    ['relic', 'n.', '遗迹；遗物；遗风（留存至今的旧物）', 'a relic of the Roman era / religious relics', 'artefact, remains, vestige'],
+    ['vestige', 'n.', '残余；痕迹；丝毫痕迹（a vestige of...）', 'the last vestiges of the old empire', 'trace, remnant, residue'],
+    ['remnant', 'n.', '残余部分；剩余物；残迹', 'remnants of ancient forests / remnants of cloth', 'remains, leftover, fragment'],
+    ['obsolete', 'adj.', '过时的；被淘汰废弃的（因新技术而不再用）', 'rendered obsolete by computers / obsolete equipment', 'outdated, redundant, archaic'],
+    ['extant', 'adj.', '现存的；尚存的（极小众但考古/文献极爱考！反义 extinct）', 'the oldest extant manuscript / species still extant', 'surviving, existing ↔ extinct'],
+    ['extinct', 'adj.', '灭绝的；熄灭的；消亡的', 'species on the verge of extinction / become extinct', 'died out, vanished, defunct'],
+    ['ancestral', 'adj.', '祖先的；祖传的（ancestral homeland）', 'ancestral traditions / ancestral roots', 'inherited, hereditary, forebears’'],
+    ['precede', 'v.', '在……之前发生/出现（名词 precedence 优先）', 'the event preceded the war by a decade', 'come before, go ahead of ↔ follow'],
+    ['subsequent', 'adj.', '随后的；后来的（subsequently adv.）', 'in subsequent years / subsequent studies', 'later, following, ensuing'],
+    ['contemporary', 'adj./n.', '当代的；同时代的；同时代的人（be contemporary with）', 'contemporary accounts of the voyage', 'modern / concurrent (同时代)']
+  ]},
+  { id: 'power', name: '⑥ 脆弱、韧性与可行性（环境社会生存类）', words: [
+    ['precarious', 'adj.', '岌岌可危的；不稳定的（生计/处境/平衡）', 'live a precarious existence / precarious balance', 'insecure, unstable, perilous'],
+    ['vulnerable', 'adj.', '脆弱的；易受攻击/伤害的（be vulnerable to）', 'vulnerable species / vulnerable to fraud', 'susceptible, defenceless ↔ resilient'],
+    ['resilient', 'adj.', '有韧性的；能迅速复原的（生态/作物/经济/人）', 'crops resilient to thermal stress / resilient economy', 'adaptable, robust, hardy'],
+    ['robust', 'adj.', '强健的；坚固的；稳健的（论证/系统经得起推敲）', 'a robust methodology / robust growth', 'sturdy, sound, vigorous'],
+    ['fragile', 'adj.', '易碎的；脆弱的（生态系统/和平/身体）', 'fragile ecosystems / a fragile peace', 'delicate, brittle, frail'],
+    ['formidable', 'adj.', '艰巨的；令人生畏的；强大得可怕的（对手/任务）', 'a formidable challenge / formidable opponent', 'daunting, intimidating, imposing'],
+    ['arduous', 'adj.', '艰苦的；费力的（长途跋涉/长期任务）', 'an arduous journey across the desert', 'gruelling, strenuous, laborious'],
+    ['tenacious', 'adj.', '顽强的；坚持不懈的；紧握不放的', 'tenacious resistance / tenacious grip', 'persistent, stubborn, determined'],
+    ['viable', 'adj.', '可行的；（生物）能独立存活的（商业/方案 viability）', 'commercially viable / financially viable', 'workable, feasible'],
+    ['feasible', 'adj.', '可行的；办得到的（强调能操作实现）', 'it is feasible to implement / feasible solution', 'practicable, achievable'],
+    ['hazardous', 'adj.', '危险的；有害的（尤指化学/健康/环境危害）', 'hazardous waste / hazardous working conditions', 'dangerous, perilous, risky'],
+    ['harsh', 'adj.', '严酷的；恶劣的（气候/环境/惩罚/批评）', 'harsh winter conditions / harsh reality', 'severe, austere, brutal'],
+    ['volatile', 'adj.', '易变的；不稳定的（局势/价格）；（液体）易挥发的', 'a volatile market / highly volatile compounds', 'unstable, unpredictable, changeable'],
+    ['adverse', 'adj.', '不利的；有害的（adverse effects 副作用/不良影响）', 'adverse weather conditions / adverse impact', 'unfavourable, detrimental'],
+    ['detrimental', 'adj.', '有害的；有损于的（be detrimental to...）', 'detrimental to human health', 'harmful, damaging, injurious']
+  ]},
+  { id: 'sci', name: '⑦ 地质天文与材料术语（看懂专业段不慌）', words: [
+    ['sediment', 'n.', '沉积物；沉淀物（v. sedimentation 沉积作用）', 'layers of marine sediment / sediment deposits', 'deposit, residue'],
+    ['erosion', 'n.', '侵蚀；腐蚀；水土流失（v. erode）', 'soil erosion / coastal erosion by waves', 'weathering, wearing away'],
+    ['tectonic', 'adj.', '地壳构造的（plate tectonics 板块构造）', 'tectonic plates / tectonic activity', 'structural, crustal'],
+    ['seismic', 'adj.', '地震的；（社会变化）震撼性的、剧烈的', 'seismic waves / a seismic shift in policy', 'earthquake-related, momentous'],
+    ['meteorite', 'n.', '陨石（落到地面的）/ meteor 流星 · asteroid 小行星', 'a meteorite crater / meteorite fragments', 'meteoroid debris'],
+    ['orbit', 'n./v.', '轨道；绕轨道运行', 'in orbit around the Earth / orbital period', 'trajectory, path, revolve'],
+    ['spectrum', 'n.', '光谱；（a wide spectrum of）一系列、范围', 'across the electromagnetic spectrum / broad spectrum', 'range, continuum, gamut'],
+    ['compound', 'n.', '化合物；混合物（区别于 mixture 混合）', 'chemical compounds / organic compounds', 'substance, composite'],
+    ['alloy', 'n.', '合金（bronze 青铜 是一种 copper-tin alloy）', 'lightweight aluminium alloys / metal alloys', 'blend of metals'],
+    ['porous', 'adj.', '多孔的；渗水透气的（岩石/材料）', 'porous limestone / porous materials', 'permeable, absorbent'],
+    ['permeable', 'adj.', '可渗透的；可透过的（be permeable to water）', 'permeable membranes / permeable soils', 'penetrable, porous ↔ impermeable'],
+    ['constituent', 'n./adj.', '组成部分；构成要素 / 组成的', 'the chemical constituents of soil / constituent parts', 'component, ingredient'],
+    ['synthetic', 'adj.', '合成的；人造的（区别于天然 natural）', 'synthetic fibres / synthetic chemicals', 'man-made, artificial ↔ natural'],
+    ['molecular', 'adj.', '分子的（molecule n. 分子）', 'molecular biology / molecular structure', 'microscopic, cellular'],
+    ['radiation', 'n.', '辐射；放射线（区分 radioactive adj. 放射性的）', 'solar radiation / exposure to radiation', 'emission, rays']
+  ]},
+  { id: 'verb', name: '⑧ 学术动作与高级动词（替换重灾区）', words: [
+    ['attribute', 'v.', '把……归因于（attribute A to B）/ n. 属性特质', 'attribute the decline to pollution / human attributes', 'ascribe...to, credit...with'],
+    ['ascribe', 'v.', '把……归因于；认为……属于（正式，= attribute to）', 'ascribe the success to good luck / be ascribed to', 'attribute, assign, impute'],
+    ['infer', 'v.', '推断；推论（读者/听者从信息推出）≠ imply 暗示', 'infer causation from correlation / it can be inferred', 'deduce, conclude (imply 是“暗示”)'],
+    ['convey', 'v.', '传达；表达（思想感情）；运送', 'convey meaning / convey a sense of urgency', 'communicate, transmit, express'],
+    ['advocate', 'v./n.', '提倡；拥护；主张 / 倡导者', 'advocate for policy reform / advocates of free trade', 'champion, support, endorse'],
+    ['endorse', 'v.', '公开支持；认可；背书（也为……做广告代言）', 'endorse the proposal / widely endorsed by experts', 'approve, back, ratify'],
+    ['denounce', 'v.', '公开谴责；痛斥（强烈负面态度词）', 'denounce the practice as unethical', 'condemn, criticise strongly'],
+    ['dismiss', 'v.', '不予考虑；摒弃（dismiss A as B 把 A 当作 B 而不屑一顾）', 'dismiss the theory as nonsense / dismiss claims', 'reject, disregard, brush aside'],
+    ['overlook', 'v.', '忽视；漏看；（建筑物）俯瞰（熟词双义常考！）', 'overlook a crucial factor / rooms overlooking the sea', 'neglect, miss / have a view of'],
+    ['scrutinise', 'v.', '仔细审查；严格检查（scrutiny n. 严密审查）', 'closely scrutinised by regulators / under scrutiny', 'examine closely, inspect, audit'],
+    ['devise', 'v.', '设计；发明；想出（方法/装置）', 'devise a new method for dating artefacts', 'invent, design, formulate'],
+    ['incorporate', 'v.', '把……纳入/合并（incorporate A into B）；包含', 'incorporate local knowledge into policy', 'include, integrate, embody'],
+    ['constitute', 'v.', '构成；组成；被视为（正式 = make up / amount to）', 'women constitute 40% of the workforce', 'comprise, make up, form'],
+    ['comprise', 'v.', '由……组成；包含（直接接整体部分，注意 be comprised of 也可）', 'the course comprises five modules', 'consist of, be composed of'],
+    ['encompass', 'v.', '包含；涵盖；围绕（范围广）', 'a field encompassing history and biology', 'enclose, include, span'],
+    ['resemble', 'v.', '与……相似（resemblance n. 相似）', 'closely resemble its ancestor / bear a resemblance to', 'look like, be similar to, mirror']
+  ]}
+];
+
+
+// 高频话题词 + 熟词僻义
+const FREQ_CATS = [
+  { id: 'research', name: '① 科学研究与方法（阅读 P2/P3 骨架词）', words: [
+    ['hypothesis', 'n.', '假设；假说（复数 hypotheses）', 'test / formulate a hypothesis', 'assumption, premise'],
+    ['empirical', 'adj.', '以经验/实验观察为依据的（empirical evidence 实证证据）', 'empirical data / empirical research', 'observed, experimental ↔ theoretical'],
+    ['theoretical', 'adj.', '理论上的（未必已应用于实践）', 'in theory / theoretical models', 'conceptual, abstract'],
+    ['variable', 'n./adj.', '变量；可变因素 / 多变的、可变的', 'control for variables / a variable climate', 'factor, element'],
+    ['sample', 'n./v.', '样本；抽样 / 取样（survey a sample of 500 people）', 'a representative sample / sample size', 'specimen, subset'],
+    ['rigorous', 'adj.', '严格的；缜密的（rigour n. 严谨）', 'rigorous testing / rigorous standards', 'thorough, exacting, stringent'],
+    ['objective', 'adj./n.', '客观的（不带偏见）/ n. 目标', 'objective assessment / achieve an objective', 'impartial, unbiased / goal'],
+    ['subjective', 'adj.', '主观的；个人感受的（与 objective 相对）', 'subjective judgement / perception is subjective', 'personal, biased'],
+    ['verify', 'v.', '核实；验证（真实性）', 'verify the accuracy of the data', 'confirm, validate, check'],
+    ['deduce', 'v.', '演绎；推断（从一般原理或线索推理）', 'deduce from the evidence that...', 'infer, reason out'],
+    ['simulate', 'v.', '模拟；仿真（simulation n. 模拟）', 'computer models simulate climate change', 'imitate, model, replicate'],
+    ['replicate', 'v.', '重复（实验以验证结果）；复制', 'replicate the findings of earlier studies', 'repeat, reproduce, copy'],
+    ['analyse', 'v.', '分析（analysis n. 分析 / analytical adj. 分析的）', 'analyse statistical patterns', 'examine, investigate, dissect'],
+    ['parameter', 'n.', '参数；限定因素；界限（学术写作超爱用）', 'within certain parameters / measure key parameters', 'limit, boundary, variable'],
+    ['peer review', 'phr.', '同行评审（学术论文发表前的审查制度）', 'a peer-reviewed journal / undergo peer review', 'independent expert evaluation']
+  ]},
+  { id: 'env', name: '② 环境、气候与能源（最高频话题之一）', words: [
+    ['emission', 'n.', '排放；排放物（emit v. 排放 → 同义 release/discharge）', 'carbon emissions / greenhouse gas emissions', 'release, discharge, output'],
+    ['deforestation', 'n.', '森林砍伐；毁林（de- 表示去除）', 'widespread deforestation / rate of deforestation', 'clearing forests ↔ reforestation'],
+    ['biodiversity', 'n.', '生物多样性（= biological diversity）', 'loss of biodiversity / rich biodiversity', 'variety of species'],
+    ['habitat', 'n.', '栖息地；生长环境（habitat loss 栖息地丧失）', 'natural habitats / destruction of habitats', 'environment, home range'],
+    ['ecosystem', 'n.', '生态系统（eco- 生态 / system 系统）', 'fragile marine ecosystems / balance of the ecosystem', 'ecological community'],
+    ['sustainable', 'adj.', '可持续的（sustainability n. 可持续性）', 'sustainable development / sustainable farming', 'viable long-term, renewable'],
+    ['renewable', 'adj.', '可再生的（能源：solar / wind / hydroelectric）', 'renewable energy sources / non-renewable fuels', 'replenishable ↔ finite'],
+    ['drought', 'n.', '干旱；旱灾（注意拼写：gh 不发音）', 'prolonged drought / severe drought conditions', 'dry spell, water shortage'],
+    ['erosion', 'n.', '侵蚀；水土流失（soil erosion 高频）', 'soil erosion caused by overgrazing', 'degradation, wearing away'],
+    ['contamination', 'n.', '污染；玷污（contaminate v. 污染）', 'soil/water contamination / contaminated drinking water', 'pollution, impurity'],
+    ['degrade', 'v.', '使退化；降解（土地/环境/材料分解）', 'land degradation / plastics degrade slowly', 'deteriorate, break down'],
+    ['landfill', 'n.', '垃圾填埋场；填埋垃圾', 'waste sent to landfill / landfill sites', 'rubbish dump, waste disposal'],
+    ['conservation', 'n.', '（自然资源的）保护；节约使用（conserve v.）', 'wildlife conservation / energy conservation', 'preservation, protection'],
+    ['mitigation', 'n.', '缓解；减轻（climate mitigation 减缓气候变化）', 'adaptation and mitigation strategies', 'alleviation, reduction'],
+    ['precipitation', 'n.', '降水（雨/雪总量，气象高频）；沉淀；仓促', 'average annual precipitation', 'rainfall, rainfall levels']
+  ]},
+  { id: 'bio', name: '③ 生物与生态（物种演化、动植物）', words: [
+    ['species', 'n.', '物种（单复数同形！a species / many species）', 'endangered species / invasive species', 'type, kind'],
+    ['evolution', 'n.', '进化；演变（evolve v. 进化 → 同义 develop gradually）', 'Darwin’s theory of evolution / evolve over time', 'development, adaptation'],
+    ['adaptation', 'n.', '适应；适应性变化；改编（adapt v. 适应 adapt to）', 'adapt to changing environments / remarkable adaptation', 'adjustment, modification'],
+    ['offspring', 'n.', '后代；幼崽（单复数同形！）', 'reproduce and raise offspring / parental care', 'progeny, young, descendants'],
+    ['predator', 'n.', '捕食者；天敌（prey 猎物 → predator-prey 捕食关系）', 'natural predators / apex predators', 'hunter ↔ prey'],
+    ['extinction', 'n.', '灭绝（extinct adj. / go extinct / face extinction）', 'mass extinction / on the brink of extinction', 'disappearance, dying out'],
+    ['indigenous', 'adj.', '本土的；原住民的（indigenous species 本地物种）', 'indigenous people / indigenous plants to Australia', 'native, aboriginal'],
+    ['invasive', 'adj.', '入侵性的；扩散有害的外来物种（invasive species）', 'invasive alien species / invasive plants', 'non-native, aggressive'],
+    ['organism', 'n.', '生物体；有机体（micro-organism 微生物）', 'single-celled organisms / living organisms', 'life form, creature'],
+    ['mutation', 'n.', '基因突变（mutate v. 变异）', 'random genetic mutations / mutation rate', 'genetic change, variation'],
+    ['thrive', 'v.', '茁壮成长；兴旺发达（ thriving ecosystem ）', 'species thrive in warm climates', 'flourish, prosper, do well'],
+    ['nocturnal', 'adj.', '夜行性的；夜间活动的（diurnal 昼行的 反义常考）', 'nocturnal animals / nocturnal habits', 'night-active ↔ diurnal'],
+    ['camouflage', 'n./v.', '伪装；保护色（可拼读识别，阅读看到认识即可）', 'camouflage themselves against predators', 'disguise, concealment'],
+    ['fermentation', 'n.', '发酵（食品保存/酿造历史篇常见）', 'process of fermentation / fermented foods', 'brewing, culturing'],
+    ['symbiosis', 'n.', '共生关系（symbiotic adj. 互利共生的）', 'a symbiotic relationship between fungi and trees', 'mutual benefit, partnership']
+  ]},
+  { id: 'mind', name: '④ 心理、认知与行为（左撇子/场所感同类话题）', words: [
+    ['perception', 'n.', '感知；看法；认知（perceive v. 察觉 → perceive A as B）', 'visitor perceptions of landscape / depth perception', 'view, awareness, interpretation'],
+    ['cognitive', 'adj.', '认知的（cognition n. 认知；认识过程）', 'cognitive abilities / cognitive development', 'mental, intellectual'],
+    ['stimulus', 'n.', '刺激（因素）；激励（复数 stimuli！单复数考填空常考）', 'respond to external stimuli / economic stimulus', 'trigger, spur, input'],
+    ['instinct', 'n.', '本能；天性（instinctively adv. 本能地）', 'survival instinct / driven by instinct', 'innate drive, intuition'],
+    ['intuition', 'n.', '直觉（不经推理直接领悟）', 'rely on intuition rather than logic', 'gut feeling, insight'],
+    ['motivation', 'n.', '动机；积极性（motivate v. 激励）', 'intrinsic/extrinsic motivation / lack of motivation', 'incentive, drive, impetus'],
+    ['bias', 'n./v.', '偏见；偏向 / 使有偏见（unbiased adj. 无偏见的）', 'confirmation bias / cognitive bias / biased samples', 'prejudice, partiality'],
+    ['conform', 'v.', '顺从；遵守规范（conform to expectations）', 'conform to social norms / conformity', 'comply, follow convention'],
+    ['perceive', 'v.', '察觉；把……视为（be widely perceived as...）', 'perceived as a threat / perceived benefits', 'regard as, view, sense'],
+    ['retain', 'v.', '保留；记住；保有（retain information 记忆保持）', 'retain memories / retain heat', 'keep, preserve, hold onto'],
+    ['recall', 'v./n.', '回忆；记起（= remember / retrieve）', 'ability to recall details / memory recall', 'remember, retrieve'],
+    ['mimic', 'v.', '模仿；模拟（动物拟态 mimicry n.）', 'mimic human speech / mimic the sound of...', 'imitate, copy, simulate'],
+    ['prolong', 'v.', '延长（时间）；使持续更久（long → prolong）', 'prolong life / prolong the drying process', 'extend, lengthen'],
+    ['reinforce', 'v.', '加强；加固；强化（观点/行为/结构）', 'reinforce existing beliefs / reinforce concrete', 'strengthen, fortify, consolidate'],
+    ['autonomous', 'adj.', '自主的；自治的（autonomy n. 自主性）', 'autonomous vehicles / autonomous decision-making', 'self-governing, independent']
+  ]},
+  { id: 'tech', name: '⑤ 科技、互联网与媒体', words: [
+    ['algorithm', 'n.', '算法（计算机/人工智能话题核心词）', 'recommendation algorithms / search algorithms', 'computational procedure'],
+    ['innovation', 'n.', '创新；新方法/新发明（innovative adj. 创新的）', 'technological innovation / foster innovation', 'novelty, breakthrough'],
+    ['automation', 'n.', '自动化（automate v. → automated adj. 自动化的）', 'factory automation / automated production lines', 'mechanisation'],
+    ['artificial', 'adj.', '人工的；人造的（artificial intelligence 人工智能 AI）', 'artificial intelligence / artificial lighting', 'man-made, synthetic'],
+    ['virtual', 'adj.', '虚拟的；（virtual reality VR）；（virtual monopoly 事实上的垄断）', 'virtual reality / a virtual impossibility', 'simulated, digital / practical'],
+    ['interface', 'n.', '界面；（人机）交互界面；交界面', 'user-friendly interface / the interface between humans and machines', 'connection point'],
+    ['surveillance', 'n.', '监视；监控（摄像头/政府监控话题常考）', 'mass surveillance / CCTV surveillance cameras', 'monitoring, observation'],
+    ['privacy', 'n.', '隐私；私密（数据隐私 data privacy）', 'concerns over privacy / breach of privacy', 'confidentiality, seclusion'],
+    ['obsolete', 'adj.', '过时的；被淘汰的（见难词库，科技篇极高频）', 'technology becomes obsolete within years', 'outdated, superseded'],
+    ['breakthrough', 'n.', '重大突破；突破性进展（常对应 significant advance）', 'a major scientific breakthrough / medical breakthroughs', 'advance, discovery, leap'],
+    ['cutting-edge', 'adj.', '最前沿的；尖端的（= state-of-the-art / pioneering）', 'cutting-edge research / cutting-edge technology', 'state-of-the-art, leading'],
+    ['harness', 'v.', '利用（自然力量/资源/技术）转化为有用能源（熟词）', 'harness solar energy / harness the power of wind', 'exploit, utilise, tap'],
+    ['disruptive', 'adj.', '颠覆性的（disruptive technology 颠覆性技术）；扰乱性的', 'disruptive innovation / disruptive behaviour', 'revolutionary, unsettling'],
+    ['optimise', 'v.', '优化；使达到最佳效果（英式 -ise / 美式 -ize）', 'optimise performance / optimise energy efficiency', 'improve, maximise efficiency'],
+    ['integrate', 'v.', '整合；使融为一体（integration n. / integrate A with B）', 'integrate digital tools into classrooms', 'combine, merge, unify']
+  ]},
+  { id: 'econ', name: '⑥ 经济、商业与金融（概念易混词多）', words: [
+    ['economic', 'adj.', '经济的；经济学的（economical 是“节约的”，别混！）', 'economic growth / economic policies', 'financial, fiscal'],
+    ['economical', 'adj.', '节约的；省钱的；经济的（economical use of fuel）', 'an economical car to run / economical packaging', 'cost-saving, frugal ↔ uneconomic'],
+    ['revenue', 'n.', '（企业/政府）收入；税收（区别于 profit 净利润）', 'annual revenue / government tax revenue', 'income, earnings, takings'],
+    ['inflation', 'n.', '通货膨胀（物价普遍持续上涨）', 'high inflation rates / curb inflation', 'rising prices'],
+    ['recession', 'n.', '经济衰退（ economic downturn / slump 同义）', 'fall into a deep recession / global recession', 'downturn, slump, contraction'],
+    ['boom', 'n./v.', '繁荣；激增（a boom in tourism 旅游业激增）', 'economic boom / demand is booming', 'surge, prosperity, flourish'],
+    ['subsidy', 'n.', '补贴；津贴（subsidise v. 补贴）', 'government subsidies for farmers / agricultural subsidies', 'grant, financial aid'],
+    ['tariff', 'n.', '关税（进出口税）；价目表（trade barriers 贸易壁垒）', 'impose tariffs on imports / tariff barriers', 'import duty, tax'],
+    ['commodity', 'n.', '商品；大宗商品（原料如 oil, grain, coffee）', 'international commodity markets / basic commodities', 'goods, raw materials, merchandise'],
+    ['entrepreneur', 'n.', '企业家；创业者（你真题本 Building a New Future 原词）', 'a Chinese entrepreneur / entrepreneurial spirit', 'business founder, innovator'],
+    ['monopoly', 'n.', '垄断；专营权（monopolise v. 垄断）', 'a virtual monopoly / break up monopolies', 'exclusive control'],
+    ['merger', 'n.', '（公司）合并（merge v. 合并 → 你真题本替换 joined together）', 'a merger between two companies / corporate merger', 'unification, amalgamation'],
+    ['investment', 'n.', '投资；投资额（invest v. → invest in R&D）', 'foreign investment / long-term investment', 'capital injection, funding'],
+    ['incentive', 'n.', '激励；奖励；刺激因素（financial incentives）', 'offer tax incentives / economic incentives', 'motivation, inducement, spur'],
+    ['fluctuation', 'n.', '波动；起落（market fluctuations 市场波动）', 'price fluctuations / seasonal fluctuations', 'variation, oscillation']
+  ]},
+  { id: 'society', name: '⑦ 社会、人口、城市与政策', words: [
+    ['urbanisation', 'n.', '城市化（urban adj. 城市的 ↔ rural adj. 农村的）', 'rapid urbanisation / urban population growth', 'city growth ↔ rural'],
+    ['demographic', 'adj./n.', '人口统计的；人口群体（demographics n. 人口结构）', 'demographic changes / an ageing demographic', 'population-related'],
+    ['migration', 'n.', '迁徙；移民（migrate v. / emigrate 移出 / immigrate 移入）', 'mass migration / seasonal migration patterns', 'movement, relocation'],
+    ['infrastructure', 'n.', '基础设施（交通/供水/电网/通信等）', 'invest in transport infrastructure / public infrastructure', 'public facilities, framework'],
+    ['inequality', 'n.', '不平等；不均衡（social inequality 社会不平等）', 'income inequality / gender inequality', 'disparity, imbalance'],
+    ['welfare', 'n.', '福利；福祉（social welfare 社会福利；animal welfare 动物福利）', 'social welfare programmes / public welfare', 'wellbeing, wellbeing support'],
+    ['legislation', 'n.', '立法；法律法规（统称不可数；legislate v.）', 'introduce new legislation / environmental legislation', 'laws, statutes, regulation'],
+    ['policy', 'n.', '政策；方针（government policies 注意复数 policies）', 'implement strict policies / public policy', 'strategy, guideline'],
+    ['stereotype', 'n./v.', '刻板印象；模式化的固定看法', 'reinforce gender stereotypes / cultural stereotypes', 'preconception, cliché'],
+    ['prejudice', 'n.', '偏见；成见（种族/群体歧视 preconceived 先入为主）', 'racial prejudice / prejudice against newcomers', 'bias, intolerance'],
+    ['discrimination', 'n.', '歧视；区别对待（discriminate against... 歧视某人）', 'discrimination in the workplace / age discrimination', 'prejudice, bias, unfairness'],
+    ['integration', 'n.', '融合；一体化（racial/social integration 社会融合）', 'social integration of migrants / economic integration', 'incorporation, unity'],
+    ['revitalise', 'v.', '使复兴；使恢复活力（城市更新/传统复兴常考）', 'revitalise declining neighbourhoods', 'rejuvenate, renew, revive'],
+    ['livelihood', 'n.', '生计；谋生手段（loss of livelihoods 失去生计）', 'dependent on farming for their livelihood', 'means of living, income source'],
+    ['poverty', 'n.', '贫困；贫穷（extreme poverty 极端贫困；line 贫困线）', 'alleviate poverty / poverty line / impoverished', 'destitution, deprivation']
+  ]},
+  { id: 'history', name: '⑧ 历史、考古与文明（你练过的大类）', words: [
+    ['artefact', 'n.', '人工制品；文物（美式 artifact，两种拼写都对）', 'thousands of ancient artefacts / unearthed artefacts', 'object, relic, item'],
+    ['excavation', 'n.', '发掘；挖掘（考古现场 excavation site）', 'archaeological excavations / excavate a site', 'digging, unearthing'],
+    ['remains', 'n.(pl.)', '遗迹；遗骸；残余物（human remains 人类遗骸）', 'the remains of a Roman villa / skeletal remains', 'ruins, relics, traces'],
+    ['civilisation', 'n.', '文明；文明社会（civilise v. / civilised adj.）', 'ancient civilisations / the collapse of civilisations', 'culture, society'],
+    ['dynasty', 'n.', '王朝；朝代（命名大写如 the Ming Dynasty）', 'during the Tang dynasty / rule for several dynasties', 'reign, imperial line'],
+    ['prehistoric', 'adj.', '史前的（有文字记载之前的历史）', 'prehistoric cave paintings / prehistoric times', 'ancient, before written records'],
+    ['chronology', 'n.', '年表；年代顺序（chronological order 时间先后顺序）', 'establish a precise chronology / chronological sequence', 'timeline, sequence of dates'],
+    ['expedition', 'n.', '远征；探险队（科研考察 expedition）', 'lead an expedition to the Arctic / mount an expedition', 'voyage, journey, exploration'],
+    ['radiocarbon', 'n.', '放射性碳（radiocarbon dating 碳十四测年法）', 'radiocarbon-dated to 4,000 years ago', 'carbon-14 dating'],
+    ['preservation', 'n.', '保存；保护（使不腐烂/不毁坏；preserve v.）', 'remarkable preservation in ice / preserve ancient texts', 'conservation, protection'],
+    ['ferment / ferment', 'n./v.', '（粮食）发酵；动乱（in ferment 动荡不安）', 'grain ferments into alcohol / intellectual ferment', 'fermentation, agitation'],
+    ['conquer', 'v.', '征服；占领（你罗马造船真题本里出现过 conquered）', 'territories conquered by Rome / conquer neighbouring lands', 'defeat, subjugate, capture'],
+    ['craftsmanship', 'n.', '手艺；工艺水平（shipbuilding craftsmanship）', 'remarkable craftsmanship / traditional craftsmanship', 'workmanship, skill'],
+    ['mercantile', 'adj.', '商业的；贸易的；商船的（mercantile fleet 商船队）', 'mercantile activities / mercantile marine', 'commercial, trading'],
+    ['vessel', 'n.', '船（正式统称）；容器；血管（blood vessel 血管！多义）', 'enemy vessels / merchant vessels / blood vessels', 'ship, boat / container']
+  ]},
+  { id: 'med', name: '⑨ 医学、健康与生命科学', words: [
+    ['symptom', 'n.', '症状（外在表现）；征兆（区别于 sign）', 'flu-like symptoms / alleviate symptoms', 'sign, indication'],
+    ['diagnosis', 'n.', '诊断；判断（diagnose v. 诊断 → 复数 diagnoses）', 'early diagnosis / diagnose patients with...', 'identification of disease'],
+    ['chronic', 'adj.', '慢性的；长期存在的（chronic disease ↔ acute 急性的）', 'chronic illnesses / chronic stress', 'long-term, persistent ↔ acute'],
+    ['acute', 'adj.', '急性的（病）；严重的（acute shortage 严重短缺）；敏锐的', 'acute respiratory infection / acute water shortage', 'severe / sharp, keen'],
+    ['therapy', 'n.', '治疗；疗法（physical therapy 理疗 / gene therapy 基因治疗）', 'undergo therapy / alternative therapies', 'treatment, remedy'],
+    ['vaccine', 'n.', '疫苗（vaccinate v. 接种疫苗 / vaccination n.）', 'develop a vaccine / vaccine rollout', 'immunisation'],
+    ['immunity', 'n.', '免疫力；豁免权（immune adj. 免疫的 immune to）', 'build up immunity / immune response', 'resistance, protection'],
+    ['bacteria', 'n.(pl.)', '细菌（单数 bacterium！考试填空单复数雷区）', 'harmful bacteria / bacterial infections', 'germs, microbes'],
+    ['obesity', 'n.', '肥胖（症）（obese adj. 肥胖的）', 'rising rates of obesity / childhood obesity', 'being overweight'],
+    ['malnutrition', 'n.', '营养不良（mal- 坏/不 → malfunction 故障）', 'suffer from malnutrition / severe malnutrition', 'undernourishment'],
+    ['prescription', 'n.', '处方；药方（prescribe v. 开药方 → drug 处方药）', 'prescription drugs / prescribe antibiotics', 'medical order'],
+    ['clinical', 'adj.', '临床的（clinical trials 临床试验 → 药物/医学文极高频）', 'undergo clinical trials / clinical evidence', 'medical, hospital-based'],
+    ['placebo', 'n.', '安慰剂（placebo effect 安慰剂效应！心理学/医学都爱考）', 'given a placebo instead of the real drug', 'dummy pill'],
+    ['metabolism', 'n.', '新陈代谢（metabolic adj. 代谢的）', 'a fast metabolism / metabolic rate', 'body chemistry processing'],
+    ['sedentary', 'adj.', '久坐不动的（sedentary lifestyle 久坐生活方式）', 'a sedentary job / sedentary behaviour', 'inactive, desk-bound']
+  ]},
+  { id: 'edu', name: '⑩ 教育、语言与文化传播', words: [
+    ['curriculum', 'n.', '课程（总称）；课程体系（复数 curricula / curriculums）', 'school curriculum / core subjects in the curriculum', 'syllabus, course of study'],
+    ['literacy', 'n.', '读写能力；识字（illiteracy 文盲 digital literacy 数字素养）', 'improve adult literacy / basic literacy skills', 'reading ability'],
+    ['compulsory', 'adj.', '强制的；义务教育必修的（compulsory education）', 'compulsory schooling / compulsory attendance', 'mandatory, obligatory'],
+    ['tuition', 'n.', '学费（tuition fees）；教学辅导（尤指一对一/小组）', 'pay tuition fees / private tuition', 'school fees / instruction'],
+    ['discipline', 'n.', '学科；纪律；自律（academic disciplines 学术学科）', 'across different disciplines / maintain classroom discipline', 'field of study / self-control'],
+    ['assessment', 'n.', '评估；测评（assess v. 评估 → 同义 evaluate）', 'continuous assessment / standardised assessments', 'evaluation, testing'],
+    ['qualification', 'n.', '资格；学历证明；（加s常指文凭证书）限定条件', 'academic qualifications / professional qualifications', 'credentials, certification'],
+    ['acquisition', 'n.', '习得（language acquisition 语言习得）；收购', 'second language acquisition / language acquisition device', 'learning, attainment'],
+    ['bilingual', 'adj.', '双语的；会说两种语言的（bilingual education 双语教育）', 'bilingual children / bilingual education programmes', 'two-language'],
+    ['fluency', 'n.', '流利度（fluent adj. 流利的）', 'develop fluency in a foreign language / fluency in speech', 'smoothness, eloquence'],
+    ['vernacular', 'n./adj.', '本地话；方言；白话（相对官方书面语/拉丁语）', 'written in the local vernacular / vernacular architecture（乡土建筑）', 'native tongue, colloquial speech'],
+    ['literature', 'n.', '文学；（某学科）文献（academic literature 学术文献）', 'review the existing scientific literature / classical literature', 'published works / texts'],
+    ['translate', 'v.', '翻译；（thought into action 把想法转化为行动）转化', 'translate theory into practice / translate texts', 'render / convert'],
+    ['propagate', 'v.', '传播（思想/信息/植物繁殖 propagate plants）', 'propagate ideas / propagate new plant varieties', 'spread, disseminate, breed'],
+    ['disseminate', 'v.', '传播；散布（知识、信息——学术正式词 dissemination n.）', 'disseminate research findings / widely disseminated', 'spread, circulate, broadcast']
+  ]}
+];
+
+const POLYSEMY_WORDS = [
+  ['novel', 'adj.', '新颖的；新奇的（阅读里 80% 考这个义，而非“小说”！）', 'a novel approach / a novel method of dating', 'innovative, original, new'],
+  ['address', 'v.', '处理；解决；着手应对（问题）；向……演讲', 'address climate change / address a problem', 'tackle, deal with, handle'],
+  ['account', 'n./v.', '描述；解释；账户；（account for）占比 / 解释原因', 'account for 40% of emissions / first-hand accounts', 'explain / make up, comprise'],
+  ['appreciate', 'v.', '理解；意识到（复杂性/严重性）；（价值）升值', 'appreciate the complexity / appreciate the difficulty', 'understand, recognise, realise'],
+  ['credit', 'v./n.', '把……归功于（credit A with/to B）；相信；学分/信用', 'credit the ancient Greeks with the invention', 'attribute to, ascribe to'],
+  ['coin', 'v.', '杜撰、首创（新词语）（名词 coin 硬币 — 阅读常考动词义）', 'the term was coined in the 1950s / coin a phrase', 'invent, devise, originate'],
+  ['exercise', 'v.', '行使；运用（权力/谨慎/判断力）；锻炼', 'exercise caution when interpreting data', 'apply, use, employ'],
+  ['weather', 'v./n.', '经受住（风暴/危机）；使风化（weathered rocks 风化岩）', 'weather the economic crisis / frost-weathered boulders', 'withstand, survive / erode'],
+  ['fuel', 'v.', '加剧；助长（猜测/争议/增长）；给……加燃料', 'fuel speculation / fuel economic growth', 'stimulate, intensify, feed'],
+  ['stem', 'v./n.', '阻止；遏制（stem from 源于 易混！）；茎干', 'stem the flow of refugees / stem from poverty', 'halt, check / arise from'],
+  ['harbour', 'v./n.', '（心中）怀有（疑虑/想法/怨恨）；庇护；港口', 'harbour doubts about the theory / harbour suspicion', 'entertain, hold, nurture'],
+  ['foster', 'v.', '培养；促进（关系/兴趣/发展）；收养（foster parents）', 'foster creativity / foster economic growth', 'encourage, promote, nurture'],
+  ['tap', 'v./n.', '利用；开发（资源/潜力）；轻敲；水龙头', 'tap into a vast reservoir of talent', 'exploit, utilise, harness'],
+  ['fine', 'adj./n.', '细微的；精密的（a fine distinction 细微差别）/ n. 罚金', 'a fine distinction between two concepts', 'subtle, delicate / penalty'],
+  ['minute', 'adj.', '极小的；微小的；极详细的（作形容词读 /maɪˈnjuːt/，名词“分钟”才读重音在前）', 'minute particles / minute differences in structure', 'tiny, microscopic, minuscule'],
+  ['deliver', 'v.', '发表（演讲）；交付；接生；（deliver on a promise 兑现承诺）', 'deliver a lecture / deliver results', 'present, give / supply'],
+  ['valid', 'adj.', '（理由/论点）正当的、站得住脚的；（票证）有效的', 'a valid argument / a valid passport', 'sound, legitimate, logical'],
+  ['sound', 'adj./n.', '合理的；健全的（a sound argument / sound mind）；声音', 'sound scientific basis / sound judgement', 'reliable, sensible, well-founded'],
+  ['charge', 'n./v.', '收费；指控（be charged with 被指控/承担任务）；负责', 'be charged with maintaining order / in charge of', 'accuse / responsibility'],
+  ['figure', 'n./v.', '数字；人物；（figure out 弄懂）认为（that... 从句后接观点）', 'leading figures in science / figure out a solution', 'number / person / work out'],
+  ['term', 'n.', '术语（a technical term）；条款（terms and conditions）；学期；任期', 'in simple terms / on equal terms / come to terms with', 'word, expression / conditions'],
+  ['maintain', 'v.', '坚称；主张（= argue / claim，观点匹配题常考！）；维持保养', 'he maintained that the theory was flawed', 'assert, claim, insist / preserve']
+];
+
+
+// 你的真题生词（全部来自你的《IELTS阅读同义替换与生词本》，保留原文语境短语）
+const MINE_CATS = [
+  { id: 'mine-p2', name: '冰川文物 · 剑16 T3 P2（考古/气候）', words: [
+    ['artefact', 'n.', '人工制品、文物', 'more than 2,000 artefacts', 'relic, object'],
+    ['treeline', 'n.', '树木生长线（高山树木上限）', 'above the treeline', 'upper forest limit'],
+    ['glacier', 'n.', '冰川（glacial adj. 冰川的）', 'glacial archaeologists / retreating glaciers', 'ice sheet'],
+    ['thaw', 'v./n.', '融化；解冻（常考 thaw out）', 'once thawed out / a thaw in relations（关系解冻）', 'melt, defrost'],
+    ['degradation', 'n.', '降解；恶化；退化（degrade v.）', 'experience degradation / organic degradation', 'deterioration, decay'],
+    ['microorganisms', 'n.', '微生物（micro- 微小 + organism）', 'microorganisms that cause decay', 'microbes, bacteria'],
+    ['permafrost', 'n.', '永久冻土', 'camping on permafrost', 'frozen ground'],
+    ['boulder', 'n.', '巨石（大于 rock）', 'frost-weathered boulders', 'large rock'],
+    ['bedrock', 'n.', '基岩；岩床（地质）', 'exposed bedrock', 'solid rock layer'],
+    ['radiocarbon-date', 'v.', '放射性碳定年（碳十四测年）', 'radiocarbon-dated 153 artefacts', 'carbon-14 date'],
+    ['congregate', 'v.', '聚集；集合（→ 替换 gathered）', 'Reindeer once congregated', 'gather, assemble, flock'],
+    ['reindeer', 'n.', '驯鹿', 'Reindeer once congregated', 'caribou'],
+    ['traverse', 'v.', '穿越；横越（traverse mountains）', 'hunters traversing the passes', 'cross, travel across'],
+    ['tack', 'n.', '马具（熟词僻义！非“大头针”）', 'horse tack', 'saddlery, harness'],
+    ['daunting', 'adj.', '令人望而生畏的；艰巨的', 'daunting terrain', 'intimidating, formidable'],
+    ['supplement', 'v./n.', '补充；增补（补充食物/收入）', 'to supplement failing harvests', 'add to, augment'],
+    ['antler', 'n.', '鹿角（区别 horn 牛角）', 'antlers to make combs', 'deer horn'],
+    ['hide', 'n.', '兽皮；皮革（熟词僻义！动词为“躲藏”）', 'demand for hides', 'skin, pelt, leather'],
+    ['disintegrate', 'v.', '分解；碎裂；解体（dis- 否定 + integrate 整合）', 'have already disintegrated', 'break apart, crumble, decay'],
+    ['retreating ice', 'phr.', '消退中的冰层（冰川退缩）', 'extracting ... from retreating ice', 'melting glaciers']
+  ]},
+  { id: 'mine-p3', name: '植物温度计 · 剑16 T3 P3（植物/基因）', words: [
+    ['phytochrome', 'n.', '光敏色素（植物感光分子）', 'molecules called phytochromes', 'light-sensitive pigment'],
+    ['photoreceptor', 'n.', '光感受器（photo- 光 + receptor 感受器）', 'photoreceptor molecule', 'light sensor'],
+    ['gauge', 'n./v.', '测量仪；测量、衡量（熟词高频！）', 'cellular temperature gauges / gauge people’s feelings', 'measure, assess'],
+    ['resilient', 'adj.', '有韧性的；能恢复的（tougher crops 对应词）', 'crops more resilient to ...', 'hardy, robust, adaptable'],
+    ['thermal stress', 'n.', '热胁迫（植物高温胁迫）', 'resilient to thermal stress', 'heat stress'],
+    ['crop yield', 'n.', '作物产量（yield = 产量 / 产出）', 'reduces crop yields by around 10%', 'crop production, harvest output'],
+    ['bud', 'v./n.', '发芽；含苞（名词为芽、花蕾）', 'trees and flowers to bud early', 'sprout, blossom'],
+    ['leaf', 'v./n.', 'v. 长叶（leafing 长叶中）；n. 叶子（复数 leaves）', 'oak leafing before ash', 'sprout leaves'],
+    ['daffodil', 'n.', '水仙花', 'such as daffodils', 'spring flower'],
+    ['oak / ash', 'n.', '橡树 / 白蜡树（欧洲常见树木）', 'oak before ash', 'tree species'],
+    ['deactivation', 'n.', '失活；去活化（de- 相反 + activation 激活）', 'Instead of a rapid deactivation following sundown', 'inactivation, deactivation'],
+    ['dark reversion', 'phr.', '暗逆转（植物光敏色素专业术语）', 'This is called “dark reversion”', 'reversion in darkness'],
+    ['detach', 'v.', '分离；脱离（detach A from B 把A从B上拆下）', 'detach themselves from DNA', 'separate, disconnect'],
+    ['co-opt', 'v.', '借用；征用（原有机制另作新用）；拉拢', 'co-opted the biological network', 'repurpose, appropriate, take over'],
+    ['culmination', 'n.', '顶点；最终成果（ culminate in 以……告终）', 'the culmination of twelve years', 'peak, climax, crowning point'],
+    ['scalpel', 'n.', '手术刀（文中比喻精准基因编辑工具）', 'molecular “scalpels”', 'surgical knife'],
+    ['Arabidopsis', 'n.', '拟南芥（遗传学模式植物，硬定位词）', 'a mustard plant called Arabidopsis', 'thale cress'],
+    ['mercury', 'n.', '水银；汞（ thermometer 温度计里的液体）', 'mercury in a thermometer', 'quicksilver']
+  ]},
+  { id: 'mine-p1', name: '罗马造船 · 剑16 T3 P1（历史/造船）', words: [
+    ['battering ram', 'n.', '（海战/攻城用的）撞角、攻城锤', 'a bronze battering ram', 'bronze ram'],
+    ['bronze', 'n.', '青铜；青铜色', 'a bronze battering ram', 'copper-tin alloy'],
+    ['trireme', 'n.', '三列桨战舰（古希腊/罗马军舰）', 'the “trireme” warship', 'ancient galley'],
+    ['hull', 'n.', '船体（船身外壳）', 'their V-shaped hull / timber hulls', 'ship’s body'],
+    ['plank', 'n.', '木板；厚板（船板）', 'fixing planks', 'wooden board'],
+    ['mortise and tenon', 'n.', '榫卯结构（榫眼与榫头，木工连接术）', 'a method called mortise and tenon', 'joint technique'],
+    ['oar', 'n.', '船桨（注意发音 /ɔːr/ 与 oar/oars）', 'break the oars of enemy vessels', 'paddle'],
+    ['rower', 'n.', '桨手；划船的人', 'approximately 50 rowers', 'oarsman'],
+    ['mast', 'n.', '桅杆', 'from one to three masts', 'sail pole'],
+    ['bow', 'n.', '船首；船头（注意音 /baʊ/，拉弓的 bow 同形不同音）', 'a small triangular sail at the bow', 'prow, front of ship'],
+    ['timber', 'n.', '木材；木料（英式，美式常用 lumber）', 'pierce the timber hulls', 'wood, lumber'],
+    ['quay', 'n.', '码头；驳岸（发音同 key /kiː/，shore 的替换词！）', 'drag them to the quay', 'dock, wharf, shore'],
+    ['towboat', 'n.', '拖船（tow v. 拖曳 → towboat）', 'intercepted by a number of towboats', 'tugboat'],
+    ['mercantile', 'adj.', '商船的；商业的（merchant ships 商船）', 'merchant ships / mercantile fleet', 'commercial, trading'],
+    ['lightweight', 'adj.', '轻量的；轻质的（船体减重以提速）', 'built to be lightweight', 'light, nimble']
+  ]},
+  { id: 'mine-left', name: '左撇子 · 机经（神经科学）', words: [
+    ['hemisphere', 'n.', '大脑半球（左/右半球）；半球', 'the brain’s two hemispheres', 'half of brain'],
+    ['fetus', 'n.', '胎儿（adj. fetal 胎儿的）', 'during fetal development', 'unborn baby'],
+    ['ultrasound', 'n.', '超声波（检查）（ultra- 超 + sound 声）', 'used ultrasound to show', 'sonography'],
+    ['limb', 'n.', '肢（手臂/腿）；大树枝（upper/lower limbs 上下肢）', 'control over the body’s limbs', 'arm or leg'],
+    ['asymmetry', 'n.', '不对称（a- 否定 + symmetry 对称）', 'the brain’s asymmetry', 'imbalance, unevenness'],
+    ['dexterity', 'n.', '灵巧；敏捷（尤指手的操作灵巧）', 'power and dexterity in one limb', 'manual skill, nimbleness'],
+    ['hoof / paw / claw', 'n.', '蹄 / 爪子（兽爪） / 螯（蟹钳）；钩爪', 'Horses (hoof) ... Cats (paw) ... Crabs (claw)', 'animal appendages'],
+    ['predominance', 'n.', '优势；主导地位（predominant adj. 主导的）', 'predominance of right-handedness', 'dominance, prevalence'],
+    ['corpus callosum', 'n.', '胼胝体（连接左右脑半球的神经束）', 'severed the corpus callosum', 'brain bridge'],
+    ['sever', 'v.', '切断；割断；断绝（关系）', 'doctors severed ... / sever ties with', 'cut through, sever, cut off'],
+    ['epilepsy', 'n.', '癫痫（疾病名，认识即可不必记拼写）', 'patients with epilepsy', 'seizure disorder'],
+    ['anesthetic', 'n.', '麻醉剂（英式 anaesthetic）', 'injecting an anesthetic', 'numbing drug'],
+    ['carotid artery', 'n.', '颈动脉（颈部供血主要动脉）', 'right or left carotid artery', 'neck artery'],
+    ['paralyze', 'v.', '使麻痹；使瘫痪（paralysis n. 瘫痪）', 'temporarily paralyzed one side', 'incapacitate, immobilise'],
+    ['larynx', 'n.', '喉（发音器官喉部，俗称 voice box）', 'the larynx and tongue', 'voice box'],
+    ['gesture', 'n.', '手势；姿态；（友好的）表示', 'the origin of human speech lies in gestures', 'hand signal, motion'],
+    ['speculation', 'n.', '推测；猜测；投机（speculate v. 推测 → think about）', 'see such claims as pure speculation', 'conjecture, guesswork'],
+    ['prevalent', 'adj.', '普遍的；常见的（→ lefties are prevalent among artists）', 'lefties are prevalent among artists', 'widespread, common'],
+    ['reign over', 'v.', '主导；统治；占支配地位（reign v. 统治）', 'the left hemisphere reigns over language', 'dominate, rule']
+  ]},
+  { id: 'mine-img', name: 'Images and Places · 机经 P3（场所感/摄影研究）', words: [
+    ['sense-of-place', 'n.', '场所感（人与地方的情感联结专业术语）', 'sense-of-place research', 'attachment to place'],
+    ['attachment', 'n.', '依恋；情感联结；附件（place attachment 地方依恋）', 'place attachment / emotional attachment to', 'bond, affection'],
+    ['perception', 'n.', '感知；看法（visitor perceptions 游客感知）', 'visitor perceptions of landscape', 'impression, view'],
+    ['VEP', 'abbr.', 'Visitor Employed Photography 游客参与式摄影法', '全文核心研究方法缩写', 'research method'],
+    ['individualistic', 'adj.', '因人而异的；强调个性的；个人主义的', 'completely individualistic', 'personal, subjective'],
+    ['wilderness', 'n.', '荒野；原始自然环境', 'a wilderness? A playground?', 'wildland, uninhabited area'],
+    ['accumulate', 'v.', '积累；积聚（名词 accumulation 积累）', 'steady accumulation of events', 'gather, build up'],
+    ['methodological', 'adj.', '方法（论）上的（methodology n. 研究方法）', 'methodological issues need to be taken into account', 'relating to research method'],
+    ['pitfall', 'n.', '隐患；陷阱；潜在缺陷（= hidden danger）', 'potential pitfalls of the approach', 'hazard, drawback, trap'],
+    ['over-represented', 'adj.', '比例偏高；被过度呈现的（representation 呈现/代表）', 'beginnings ... over-represented', 'disproportionately frequent'],
+    ['novelty', 'n.', '新鲜感；新奇事物（novel adj. 新颖的）', 'the initial novelty of the trip', 'newness, freshness'],
+    ['aesthetic', 'adj.', '美学的；审美的（aesthetic qualities 审美特质）', 'less conscious of aesthetic qualities', 'artistic, visual beauty'],
+    ['transient', 'adj.', '短暂的；流动的（transient visitors 短暂停留的游客）', 'transient visitors', 'temporary, passing'],
+    ['validity', 'n.', '有效性；合理性（valid adj. 有效的）', 'increase the validity of the items', 'soundness, legitimacy'],
+    ['insider', 'n.', '局内人；圈内人（熟悉当地的人 ↔ outsider 局外人）', 'precisely because they are insiders', 'local resident, member'],
+    ['fiction', 'n.', '虚构；虚构之物（文中指照片的“真实感”是被建构的）', 'a fiction is created', 'invention, fabrication']
+  ]},
+  { id: 'mine-butter', name: 'Building a New Future · 机经 P1（乳品工业史）', words: [
+    ['brine', 'n.', '盐水（用于食品防腐腌制）', 'preserving it either in brine', 'salt water'],
+    ['barrel', 'n.', '桶；（石油计量）桶', 'packing butter in barrels', 'cask, keg'],
+    ['surplus', 'n./adj.', '过剩；盈余（→ 替换 excess）', 'led to a surplus / surplus production', 'excess, surplus stock'],
+    ['entrepreneur', 'n.', '企业家；创业商人', 'a Chinese entrepreneur', 'businessman, founder'],
+    ['edible fungus', 'phr.', '食用菌（fungus 真菌，复数 fungi）', 'a type of edible fungus', 'mushroom'],
+    ['refrigerated', 'adj.', '冷藏的（refrigerate v. 冷冻 → refrigerator 冰箱）', 'the first refrigerated ships', 'chilled, frozen'],
+    ['state-of-the-art', 'adj.', '最先进的；最高水平的（连字符算一个词！）', 'state-of-the-art factory', 'cutting-edge, latest'],
+    ['prestigious', 'adj.', '享有盛誉的；声望高的（替换 significant）', 'won a prestigious award', 'renowned, eminent, prestigious'],
+    ['rectangular', 'adj.', '长方形的；矩形的（rectangle n. 矩形）', 'rectangular blocks of butter', 'oblong'],
+    ['cooperative', 'n./adj.', '合作社；合作企业 / 愿意合作的', 'companies called “cooperatives”', 'co-op, collective'],
+    ['merger', 'n.', '合并（企业合并；← joined together 的替换）', 'until a merger in 1962', 'combination, amalgamation'],
+    ['demolish', 'v.', '拆除；摧毁（建筑）；（demolish an argument 推翻论点）', 'have been demolished / old factories demolished', 'knock down, destroy'],
+    ['acclaimed', 'adj.', '广受赞誉的（acclaim n./v. 喝彩、称赞）', 'an acclaimed museum', 'praised, celebrated'],
+    ['gut strings', 'phr.', '（球拍的）羊肠线（gut 肠 → 天然肠线）', 'natural gut strings', 'natural strings'],
+    ['racquet', 'n.', '球拍（也常拼作 racket）', 'tennis racquets', 'racket'],
+    ['venue', 'n.', '场地；场所（活动举办地，阅读高频）', 'an entertainment venue', 'location, site, place'],
+    ['tanker', 'n.', '罐车；油轮；运油船（milk tankers 运奶罐车）', 'milk tankers call daily', 'tank truck / oil ship'],
+    ['come full circle', 'phr.', '兜一圈回到原点；恢复原状（习语考点！）', 'things have come full circle', 'return to the original state']
+  ]}
+];
+
+// 你的 55 组真题替换对（忠实摘录自生词本）
+const REPL_DATA = [
+  // 剑16 T3 P2 冰川文物
+  { src: '冰川文物', cite: '剑16 T3 P2', type: '动词同义', q: 'gathered', a: 'congregated' },
+  { src: '冰川文物', cite: '剑16 T3 P2', type: '动词同义', q: 'avoid', a: 'escape' },
+  { src: '冰川文物', cite: '剑16 T3 P2', type: '动词短语同义', q: 'went into (the mountains)', a: 'venturing into' },
+  { src: '冰川文物', cite: '剑16 T3 P2', type: '形容词 ↔ 动词短语', q: 'extreme cold', a: 'turned cold' },
+  { src: '冰川文物', cite: '剑16 T3 P2', type: '形容词同义', q: 'increased demand', a: 'booming demand' },
+  { src: '冰川文物', cite: '剑16 T3 P2', type: '动词 ↔ 形容词', q: 'benefited', a: 'Business must have been good' },
+  { src: '冰川文物', cite: '剑16 T3 P2', type: '概括 ↔ 具体', q: 'physical difficulties', a: 'hiking with all our equipment, camping on permafrost' },
+  { src: '冰川文物', cite: '剑16 T3 P2', type: '时间短语同义', q: 'in future', a: 'in years to come' },
+  { src: '冰川文物', cite: '剑16 T3 P2', type: '概括 ↔ 具体', q: 'examples of items traded', a: 'hides ... antlers ... combs' },
+  { src: '冰川文物', cite: '剑16 T3 P2', type: '概括 ↔ 具体', q: 'food became scarce', a: 'widespread crop failures' },
+  { src: '冰川文物', cite: '剑16 T3 P2', type: '概括 ↔ 具体', q: 'urgency / race the clock', a: 'degradation relatively swiftly; lost to science' },
+  { src: '冰川文物', cite: '剑16 T3 P2', type: '词性转换', q: 'protection (against decay)', a: 'protected from ...' },
+  // 剑16 T3 P3 植物温度计
+  { src: '植物温度计', cite: '剑16 T3 P3', type: '概括 ↔ 具体', q: 'suffer (from a rise in temperatures)', a: 'sensitive to high temperatures / reduces crop yields' },
+  { src: '植物温度计', cite: '剑16 T3 P3', type: '形容词同义', q: 'tougher crops', a: 'resilient to thermal stress' },
+  { src: '植物温度计', cite: '剑16 T3 P3', type: '介词短语 ↔ 名词短语', q: 'in response to ___ weather', a: 'during a warm winter', note: '注意：空后已有 weather，答案只填 warm！' },
+  { src: '植物温度计', cite: '剑16 T3 P3', type: '形容词同义', q: 'wet', a: 'rain-soaked' },
+  { src: '植物温度计', cite: '剑16 T3 P3', type: '概括 ↔ 具体', q: 'a particular species', a: 'using a mustard plant called Arabidopsis' },
+  { src: '植物温度计', cite: '剑16 T3 P3', type: '概括 ↔ 具体', q: 'specialists who can make use of the findings', a: 'outstanding collaborators ... transfer this new knowledge into the field' },
+  { src: '植物温度计', cite: '剑16 T3 P3', type: '同义改写', q: 'where the research has been reported', a: 'published in the journal Science' },
+  { src: '植物温度计', cite: '剑16 T3 P3', type: '同义改写', q: 'scientific support for a traditional saying', a: 'provides the science behind a well-known rhyme' },
+  { src: '植物温度计', cite: '剑16 T3 P3', type: '同义改写', q: 'people traditionally making plans', a: 'humans have long used to predict weather and harvest times' },
+  { src: '植物温度计', cite: '剑16 T3 P3', type: '情态 ↔ 名词短语', q: 'may be possible to develop', a: 'has the potential to accelerate the breeding' },
+  // 剑16 T3 P1 罗马造船
+  { src: '罗马造船', cite: '剑16 T3 P1', type: '反义陷阱', q: 'were passed on to', a: 'learned ... from', trap: true, note: '主客体方向完全相反（传给↔向…学习）→ FALSE' },
+  { src: '罗马造船', cite: '剑16 T3 P1', type: '动词同义', q: 'dominated', a: 'had control over' },
+  { src: '罗马造船', cite: '剑16 T3 P1', type: '副词 ↔ 形容词', q: 'moved quickly', a: 'very speedy' },
+  { src: '罗马造船', cite: '剑16 T3 P1', type: '形容词同义', q: 'broad', a: 'wider' },
+  { src: '罗马造船', cite: '剑16 T3 P1', type: '同义改写', q: 'lay far below the surface', a: 'deep underwater' },
+  { src: '罗马造船', cite: '剑16 T3 P1', type: '动词同义', q: 'pulled', a: 'drag' },
+  { src: '罗马造船', cite: '剑16 T3 P1', type: '名词同义', q: 'shore', a: 'quay' },
+  { src: '罗马造船', cite: '剑16 T3 P1', type: '同义改写', q: 'from the Roman army', a: 'enrolled in the military' },
+  { src: '罗马造船', cite: '剑16 T3 P1', type: '数字 ↔ 列举', q: 'three different ___', a: 'top, middle and lower levels' },
+  // 左撇子
+  { src: '左撇子', cite: '机经 · 神经科学', type: '概括 ↔ 具体', q: 'No single biological component determines', a: 'no single gene determines' },
+  { src: '左撇子', cite: '机经 · 神经科学', type: '同义改写', q: 'not the only factor', a: 'not solely responsible' },
+  { src: '左撇子', cite: '机经 · 神经科学', type: '反义陷阱', q: 'widely accepted', a: 'showed little interest', trap: true, note: '态度方向完全相反（广泛接受 ↔ 毫无兴趣）→ FALSE' },
+  { src: '左撇子', cite: '机经 · 神经科学', type: '同义改写', q: 'the age when the preference is settled', a: 'do not settle on ... until two or three years old' },
+  { src: '左撇子', cite: '机经 · 神经科学', type: '概括 ↔ 具体', q: 'occupations', a: 'artists, composers, political thinkers' },
+  { src: '左撇子', cite: '机经 · 神经科学', type: '概括 ↔ 具体', q: 'an early discovery', a: 'dates back to at least 1836' },
+  { src: '左撇子', cite: '机经 · 神经科学', type: '概括 ↔ 具体', q: 'Preference ... in animal species', a: 'Cats ... Horses ... Crabs' },
+  { src: '左撇子', cite: '机经 · 神经科学', type: '同义改写', q: 'the rate of development ... has influence', a: 'whichever side ... is developing quicker' },
+  // Images and Places
+  { src: 'Images and Places', cite: '机经 RT105 P3', type: '同义改写', q: 'Making sense of (photographic studies)', a: 'how should the photographs be interpreted' },
+  { src: 'Images and Places', cite: '机经 RT105 P3', type: '同义改写', q: 'Important considerations', a: 'methodological issues need to be taken into account' },
+  { src: 'Images and Places', cite: '机经 RT105 P3', type: '名词同义', q: 'The advantages', a: 'describes several benefits' },
+  { src: 'Images and Places', cite: '机经 RT105 P3', type: '同义改写', q: 'Defining the significance', a: 'a setting that we give meaning to' },
+  { src: 'Images and Places', cite: '机经 RT105 P3', type: '概括 ↔ 具体', q: 'The relevance of time', a: 'over a period of months or even years' },
+  { src: 'Images and Places', cite: '机经 RT105 P3', type: '概括 ↔ 具体', q: 'narrow range of images', a: 'over-representation of tourist icons rather than ordinary places' },
+  { src: 'Images and Places', cite: '机经 RT105 P3', type: '同义改写', q: 'keep a written account', a: 'provide descriptions ... in a notebook or diary' },
+  { src: 'Images and Places', cite: '机经 RT105 P3', type: '同义改写', q: 'Each place means something different', a: 'completely individualistic ... as many meanings as there are people' },
+  { src: 'Images and Places', cite: '机经 RT105 P3', type: '同义改写', q: 'Members of a group hold a similar view', a: 'shared by others within these categories' },
+  { src: 'Images and Places', cite: '机经 RT105 P3', type: '同义改写', q: 'the same impact on us as people do', a: 'as a living thing ... in the same way as a family would' },
+  { src: 'Images and Places', cite: '机经 RT105 P3', type: '概括 ↔ 具体', q: 'an image that needs to be explained', a: 'what photos appear to be and what they really represent may be different' },
+  // Building a New Future
+  { src: 'Building a New Future', cite: '机经 RT105 P1', type: '名词同义', q: 'excess', a: 'surplus' },
+  { src: 'Building a New Future', cite: '机经 RT105 P1', type: '形容词同义', q: 'significant', a: 'prestigious' },
+  { src: 'Building a New Future', cite: '机经 RT105 P1', type: '动词短语 ↔ 名词', q: 'joined together', a: 'merger' },
+  { src: 'Building a New Future', cite: '机经 RT105 P1', type: '概括 ↔ 具体', q: 'returned to its original function', a: 'things have come full circle' },
+  { src: 'Building a New Future', cite: '机经 RT105 P1', type: '反义陷阱', q: 'lasted for only a few days (推测)', a: 'lasted for up to two months', trap: true, note: '题干若写“几天内必须吃完/保存不了几天”与原文“长达两个月”冲突 → FALSE' }
+];
+
+// 易错点清单数据（分组）
+const TRAP_GROUPS = [
+  { title: 'A. TFNG / YNNG 判断题避坑（你 D 逻辑型失分高发区）', items: [
+    ['把 NG 判成 F', '原文只说了 A，题干多了 B 的比较/原因/目的。若两者完全可能同时成立，只是原文没提供信息 → NOT GIVEN；只有“非此即彼、直接冲突”才判 FALSE。'],
+    ['靠常识或背景知识推理', '即使题干符合你听说过的常识（如“罗马人很先进”），只要原文没写或没明确比较，不能选 T；反之原文明确说过的别拿常识去抬杠。'],
+    ['无比较原文 + 题干加比较 → 误判 F', '原文只说 Potter 在家受教育，题干说她“比弟弟学得好” → 经典 NG（不是 F！），因为原文根本没提弟弟的学习表现。'],
+    ['漏看否定小词（few / little / hardly / fail to）', 'few students = 几乎没有学生（否定）；a few students = 有几个学生（肯定）。圈出每个 not、never、without、rarely、instead of。'],
+    ['修饰对象被悄悄换掉', '原文 grow faster in shade（遮阴长得快），题干 grow faster in sunlight（阳光长得快）——faster 还在，但主语修饰对象换了 → FALSE。'],
+    ['方向/因果颠倒', 'A learned from B（A向B学）被写成 B learned from A 或 A passed on to B；A leads to B（A导致B）被写成 B causes A → FALSE。'],
+    ['范围与程度夸大', '原文 some / partly / may / often，题干偷换成 all / completely / will / always——直接对照限定词是否冲突。'],
+    ['YNNG 把“他人观点”当“作者观点”', '原文先用 It is widely believed... 引述大众观点，再用 but I would argue... 给出作者立场。YNNG 问 the writer 时只认作者本人的表态。'],
+    ['被原词复现骗过去', '题干和原文出现了同一个名词，但原文是否定句或转折句、或在讲别的事情。永远比对“意思”，不比对“长得像不像”。'],
+    ['答题纸写错代码', '题目要求 TRUE / FALSE / NOT GIVEN 就写全称（或官方明确允许的 T/F/NG，但纸笔强烈建议写全称最保险）；不要写成 YES / NO，反之亦然。']
+  ]},
+  { title: 'B. 填空与匹配题避坑（不该丢的格式分一分不丢）', items: [
+    ['超字数限制', 'ONE WORD ONLY 写了两个词必错！NO MORE THAN TWO WORDS 写三个也错。连字符词（state-of-the-art）算一个词；带 AND/OR A NUMBER 可以填数字。'],
+    ['自己改词形 / 加冠词 / 变单复数', '原文原词是形容词/复数名词，觉得填进空格语法怪就擅自改词形——从原文摘词的填空必须照抄原文原词。'],
+    ['把空格后已给的词又抄了一遍', '题干是 ___ weather，原文是 a warm winter，答案只写 warm！写 warm winter 既多带了 winter 又超字数。'],
+    ['摘要起止段落定位错误（Summary）', 'Summary 一般只改写连续几段，不是全文。先用摘要首句关键词锁定原文起始段，顺着往下做，跑太远说明定位串了。'],
+    ['忽略段落匹配的 NB 提示', '题目要求旁有 NB: You may use any letter more than once → 同一段可能被选两次！剑16 T3 P3 的 Q33 和 Q40 都在 H 段（最后一段）。'],
+    ['忘记检查最后一段 & 认为每段都必须出答案', '乱序题最后一段命中率极高；同时 Matching 选项字母多于题数时，剩余字母就是干扰项，不用硬塞。'],
+    ['人名观点匹配张冠李戴', '同一段里 A 学者说完轮到 B 学者，中间用 they / this view 衔接时极易认错主人。按“人名 + 观点动词（argue/claim/suggest）”切分归属。'],
+    ['Headings 选了细节例子或原词干扰项', '例子（如拟南芥 Arabidopsis）是为了证明主旨服务的，例子本身不是主旨。选概括全段的那个，并警惕只复现原词但意思跑偏的标题。'],
+    ['多选题漏选或以为顺序不能换', 'Choose TWO 的两个答案顺序可以互换，两个都选满才稳；选项字母别抄错行。'],
+    ['把 Example 示例行重复填进答案', '部分表格/笔记/句子题给出了 Example 示范行，它对应的原文词不要当成某一题的答案重复写（但它可以帮你定位起点！）。']
+  ]},
+  { title: 'C. 临场节奏与操作避坑（每年大量人栽在流程上）', items: [
+    ['死磕一道难题超过 4 分钟', '一道题 2 分钟找不到定位就跳！你后面还有 10 道更简单的填空没看。7.5 分允许错 6–7 题，放弃 2 道难题保住 3 道简单题永远是正收益。'],
+    ['先做最前面的 Matching，做到怀疑人生', '一篇里如果同时有填空/判断和 Headings/Matching，先做填空/判断！做完细节题你对文章熟了，再回头做乱序匹配事半功倍。'],
+    ['纸笔考最后没留誊写时间', '纸笔考 60 分钟包含誊写答题卡！没有额外 10 分钟（那是听力）。最后 5 分钟先把已有答案写上答题卡，再回头补难题。'],
+    ['跳题回填后题号串行', '跳过 18 题先做了 19、20，回头填 18 时写到了 19 的格子里。回填后顺着核对一遍题号与答案对应关系。'],
+    ['机考 Highlight 太多把定位句淹没了', '满屏都是黄色高亮等于没有高亮！只高亮题干定位词附近的关键句，做完一组题顺手清掉无用高亮；填空答案优先 Copy–Paste 避免手打错。'],
+    ['机考 Copy–Paste 多复制了词或空格', '复制时鼠标多拖一个空格后的名词就会超字数！粘贴后眼睛核对一下是不是只有目标原词。'],
+    ['听力考完还在懊恼听力错题', '听力已经结束，分数已无法改变；带着懊恼做 P1 只会让你连送分的填空都漏掉否定词。深呼吸翻篇，阅读是独立的新战场。']
+  ]}
+];
+
+const FINAL_CHECK_ITEMS = [
+  '所有 40 题全部有答案（含跳过的、蒙的），没有任何空题',
+  '字数限制逐题核对：ONE WORD ONLY / NO MORE THAN TWO WORDS 没有超限',
+  '填空答案照抄原文拼写，单复数与原文一致（尤其 bacteria / criteria / stimuli 等不规则复数）',
+  'TFNG 没有误写成 YNNG（或相反），不确定的官方纸笔规则下写全称最稳',
+  'Choose TWO / THREE 的多选题所有空都填满了（两个字母顺序可互换）',
+  '跳题回填的题目没有写串题号（重点核对 1–13、14–26、27–40 三个区段边界）'
+];
+
+
+(function () {
+  'use strict';
+
+  // ---------- Safe localStorage ----------
+  const PREFIX = 'ielts75_';
+  function load(key, fallback) {
+    try {
+      const v = localStorage.getItem(PREFIX + key);
+      return v === null ? fallback : JSON.parse(v);
+    } catch (e) { return fallback; }
+  }
+  function save(key, val) {
+    try { localStorage.setItem(PREFIX + key, JSON.stringify(val)); } catch (e) {}
+  }
+
+  function esc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  // ---------- Theme ----------
+  const themeBtn = document.getElementById('theme-toggle');
+  function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    themeBtn.textContent = t === 'night' ? '◑ 切换浅色' : '◐ 切换夜间';
+  }
+  applyTheme(load('theme', 'paper'));
+  themeBtn.addEventListener('click', function () {
+    const cur = document.documentElement.getAttribute('data-theme');
+    const next = cur === 'night' ? 'paper' : 'night';
+    applyTheme(next);
+    save('theme', next);
+  });
+
+  // ---------- Reading progress + Nav highlight ----------
+  const bar = document.getElementById('read-progress');
+  function updateProgress() {
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+  }
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  updateProgress();
+
+  const navLinks = Array.from(document.querySelectorAll('#nav-list a'));
+  const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const obs = new IntersectionObserver(function (entries) {
+    entries.forEach(en => {
+      if (en.isIntersecting) {
+        navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id));
+      }
+    });
+  }, { rootMargin: '-12% 0px -75% 0px', threshold: 0 });
+  sections.forEach(s => obs.observe(s));
+
+  // ---------- Countdown ----------
+  const DEFAULT_DATE = '2026-12-26T09:00';
+  const dateInput = document.getElementById('exam-date-input');
+  const cdDisplay = document.getElementById('cd-display');
+  const cdSub = document.getElementById('cd-sub');
+  const cdLabel = document.querySelector('.cd-label');
+  dateInput.value = load('examDate', DEFAULT_DATE);
+
+  function fmtDateLabel(v) {
+    const d = new Date(v);
+    if (isNaN(d.getTime())) return '2026年12月26日 09:00';
+    return (d.getMonth() + 1) + '月' + d.getDate() + '日 ' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+  }
+  function tickCountdown() {
+    const target = new Date(dateInput.value).getTime();
+    if (isNaN(target)) return;
+    cdLabel.textContent = 'COUNTDOWN · 距 ' + fmtDateLabel(dateInput.value) + ' 开考';
+    const diff = target - Date.now();
+    if (diff <= 0) {
+      cdDisplay.innerHTML = 'GO!<small>沉着应考</small>';
+      cdSub.textContent = '已到考试时间（或时间已过）：稳住节奏，你一定能发挥出训练水平，祝 7.5+！';
+      return;
+    }
+    const days = Math.floor(diff / 86400000);
+    const hours = Math.floor((diff % 86400000) / 3600000);
+    const mins = Math.floor((diff % 3600000) / 60000);
+    const secs = Math.floor((diff % 60000) / 1000);
+    cdDisplay.innerHTML = days + '<small>天</small>' + hours + '<small>时</small>' + mins + '<small>分</small>';
+    cdSub.textContent = '剩余零头 ' + secs + ' 秒 · 目标 33–34 / 40 题 · 今晚别熬夜，状态比多刷一套题更值钱';
+  }
+  dateInput.addEventListener('change', function () {
+    save('examDate', dateInput.value);
+    tickCountdown();
+  });
+  tickCountdown();
+  setInterval(tickCountdown, 1000);
+
+  // ---------- Cheat dialog ----------
+  const dialog = document.getElementById('cheat-dialog');
+  document.getElementById('open-cheat').addEventListener('click', function () {
+    if (typeof dialog.showModal === 'function') dialog.showModal();
+    else dialog.setAttribute('open', '');
+  });
+  document.getElementById('close-cheat').addEventListener('click', function () {
+    dialog.close ? dialog.close() : dialog.removeAttribute('open');
+  });
+  dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+
+  // =====================================================================
+  // REPLACEMENT CARDS (55 pairs from user's notebook)
+  // =====================================================================
+  const replGrid = document.getElementById('repl-grid');
+  const replCount = document.getElementById('repl-count');
+  const replSearch = document.getElementById('repl-search');
+  const replSource = document.getElementById('repl-source');
+  const replType = document.getElementById('repl-type');
+  let rMode = 'learn';
+  const rRevealed = new Set();
+
+  const replRevealBtn = document.getElementById('repl-reveal-all');
+  function renderRepl() {
+    replRevealBtn.textContent = rMode === 'learn' ? '进入自测（遮原文）' : (REPL_DATA.some((_, i) => !rRevealed.has(i)) ? '全部揭示' : '全部遮挡');
+    const q = replSearch.value.trim().toLowerCase();
+    const src = replSource.value;
+    const typ = replType.value;
+    const list = REPL_DATA.map((d, i) => Object.assign({ i: i }, d)).filter(d => {
+      if (src !== 'all' && d.src !== src) return false;
+      if (typ === 'trap' && !d.trap) return false;
+      if (typ === 'gs' && d.type.indexOf('概括') === -1) return false;
+      if (q) {
+        const hay = (d.q + ' ' + d.a + ' ' + d.type + ' ' + (d.note || '') + ' ' + d.cite).toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+
+    replCount.textContent = '显示 ' + list.length + ' / ' + REPL_DATA.length + ' 组';
+
+    if (!list.length) {
+      replGrid.innerHTML = '<div class="empty-state">没有匹配的替换对。换个关键词，或把筛选条件改回「全部」。</div>';
+      return;
+    }
+
+    replGrid.innerHTML = list.map(d => {
+      const revealed = rMode === 'learn' || rRevealed.has(d.i);
+      let qHtml = '<span class="q-part">' + esc(d.q) + '</span>';
+      let aHtml = '<span class="repl-orig a-part">' + esc(d.a) + '</span>';
+      if (!revealed) {
+        if (rMode === 'hide-orig') aHtml = '<span class="masked-text">点按揭示原文用词</span>';
+        if (rMode === 'hide-q') qHtml = '<span class="masked-text">点按揭示题干用词</span>';
+      }
+      const badgeCls = d.trap ? 'badge red' : (d.type.indexOf('概括') !== -1 ? 'badge gold' : 'badge outline');
+      return '<div class="repl-card' + (d.trap ? ' trap' : '') + '">' +
+        '<div class="repl-meta"><span class="' + badgeCls + '">' + esc(d.type) + '</span><span class="repl-src">' + esc(d.cite) + '</span></div>' +
+        '<div class="repl-pair" data-idx="' + d.i + '" title="点击可翻面 / 重新遮挡">' + qHtml + '<span class="arrow">↔</span>' + aHtml + '</div>' +
+        (d.note ? '<div class="repl-note">※ ' + esc(d.note) + '</div>' : '') +
+        (d.trap ? '<div class="repl-note">方向 / 态度与原文相反 → 判断题 FALSE 高频考点</div>' : '') +
+        '</div>';
+    }).join('');
+  }
+
+  replGrid.addEventListener('click', function (e) {
+    const pair = e.target.closest('.repl-pair');
+    if (!pair) return;
+    const idx = Number(pair.getAttribute('data-idx'));
+    if (rRevealed.has(idx)) rRevealed.delete(idx); else rRevealed.add(idx);
+    renderRepl();
+  });
+
+  document.querySelectorAll('#repl-mode-tabs .tab-btn').forEach(btn => {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('#repl-mode-tabs .tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      rMode = btn.getAttribute('data-rmode');
+      rRevealed.clear();
+      renderRepl();
+    });
+  });
+  [replSearch, replSource, replType].forEach(el => {
+    el.addEventListener('input', renderRepl);
+    el.addEventListener('change', renderRepl);
+  });
+  replRevealBtn.addEventListener('click', function () {
+    if (rMode === 'learn') {
+      rMode = 'hide-orig';
+      document.querySelectorAll('#repl-mode-tabs .tab-btn').forEach(b => b.classList.toggle('active', b.getAttribute('data-rmode') === 'hide-orig'));
+      rRevealed.clear();
+    } else if (REPL_DATA.some((_, i) => !rRevealed.has(i))) {
+      REPL_DATA.forEach((_, i) => rRevealed.add(i));
+    } else {
+      rRevealed.clear();
+    }
+    renderRepl();
+  });
+  renderRepl();
+
+  // =====================================================================
+  // VOCABULARY (4 libraries)
+  // =====================================================================
+  const LIBS = {
+    niche: { name: '小众高分难词', cats: NICHE_CATS },
+    freq: { name: '高频话题常考词', cats: FREQ_CATS },
+    polysemy: { name: '熟词僻义', cats: [{ id: 'poly', name: '熟词僻义（阅读里常考右边这个意思，不是你最熟的意思）', words: POLYSEMY_WORDS }] },
+    mine: { name: '你的真题生词本', cats: MINE_CATS }
+  };
+
+  // Flatten items once
+  Object.keys(LIBS).forEach(libKey => {
+    const items = [];
+    LIBS[libKey].cats.forEach(cat => {
+      cat.words.forEach(w => {
+        items.push({
+          uid: libKey + ':' + w[0].toLowerCase(),
+          key: w[0].toLowerCase(),
+          en: w[0], pos: w[1], zh: w[2], coll: w[3], syn: w[4] || '',
+          catId: cat.id, catName: cat.name, lib: libKey
+        });
+      });
+    });
+    LIBS[libKey].items = items;
+  });
+
+  // Update tab counts accurately
+  document.querySelectorAll('#vocab-lib-tabs .tab-btn').forEach(btn => {
+    const lk = btn.getAttribute('data-lib');
+    const sm = btn.querySelector('small');
+    if (sm && LIBS[lk]) sm.textContent = '(' + LIBS[lk].items.length + ')';
+  });
+
+  const vocabGrid = document.getElementById('vocab-grid');
+  const vocabSearch = document.getElementById('vocab-search');
+  const vocabStats = document.getElementById('vocab-stats');
+  const vocabChips = document.getElementById('vocab-cat-chips');
+  const unmasteredOnly = document.getElementById('vocab-unmastered-only');
+
+  let curLib = 'niche';
+  let curCat = 'all';
+  let vMode = 'learn';
+  let masteredSet = new Set(load('mastered', []));
+  const vRevealed = new Set();
+
+  function persistMastered() { save('mastered', Array.from(masteredSet)); }
+
+  function renderVocabChips() {
+    const lib = LIBS[curLib];
+    if (curLib === 'polysemy') { vocabChips.innerHTML = ''; return; }
+    let html = '<button class="chip' + (curCat === 'all' ? ' active' : '') + '" data-cat="all">全部 (' + lib.items.length + ')</button>';
+    lib.cats.forEach(c => {
+      html += '<button class="chip' + (curCat === c.id ? ' active' : '') + '" data-cat="' + c.id + '">' + esc(c.name) + ' (' + c.words.length + ')</button>';
+    });
+    vocabChips.innerHTML = html;
+  }
+
+  function renderVocab() {
+    const q = vocabSearch.value.trim().toLowerCase();
+    let pool = [];
+    let crossSearch = false;
+    if (q) {
+      crossSearch = true;
+      Object.keys(LIBS).forEach(lk => {
+        LIBS[lk].items.forEach(it => {
+          const hay = (it.en + ' ' + it.pos + ' ' + it.zh + ' ' + it.coll + ' ' + it.syn + ' ' + it.catName).toLowerCase();
+          if (hay.indexOf(q) !== -1) pool.push(it);
+        });
+      });
+      vocabChips.style.display = 'none';
+    } else {
+      vocabChips.style.display = '';
+      pool = LIBS[curLib].items.slice();
+      if (curCat !== 'all') pool = pool.filter(it => it.catId === curCat);
+    }
+    if (unmasteredOnly.checked) pool = pool.filter(it => !masteredSet.has(it.key));
+
+    // Stats
+    const libMastered = LIBS[curLib].items.filter(it => masteredSet.has(it.key)).length;
+    const libTotal = LIBS[curLib].items.length;
+    const pct = libTotal ? Math.round(libMastered / libTotal * 100) : 0;
+    vocabStats.innerHTML =
+      '<span>当前显示 <strong>' + pool.length + '</strong> 词</span>' +
+      '<span title="星标圆圈点击可标记已掌握">「' + LIBS[curLib].name + '」已掌握 ' + libMastered + '/' + libTotal + '</span>' +
+      '<span class="mini-bar"><i style="width:' + pct + '%"></i></span>';
+
+    if (!pool.length) {
+      vocabGrid.innerHTML = '<div class="empty-state">没有匹配的单词。<br>如果是「只看未掌握」开着且全勾完了——恭喜，这一库你已经全部拿下！</div>';
+      return;
+    }
+
+    let lastCat = null;
+    let html = '';
+    pool.forEach(it => {
+      const showGroupHeader = !crossSearch || curLib === it.lib;
+      if (!crossSearch && curCat === 'all' && it.catId !== lastCat) {
+        lastCat = it.catId;
+        html += '<div class="vocab-cat-head"><span>' + esc(it.catName) + '</span><span class="cnt">' +
+          LIBS[curLib].cats.find(c => c.id === it.catId).words.length + ' words</span></div>';
+      }
+      const mastered = masteredSet.has(it.key);
+      const revealed = vMode === 'learn' || vRevealed.has(it.uid);
+
+      let enBlock, zhBlock, detailBlock;
+      if (vMode === 'zh2en' && !revealed) {
+        enBlock = '<span class="masked-text">? 点击卡片回忆英文 ?</span>';
+        zhBlock = '<div class="vc-zh" style="font-size:16px;">' + esc(it.zh) + ' <span class="reveal-hint">点我翻面</span></div>';
+        detailBlock = '';
+      } else if (vMode === 'en2zh' && !revealed) {
+        enBlock = '<span class="vc-en">' + esc(it.en) + '</span>' + (it.pos ? '<span class="vc-pos">' + esc(it.pos) + '</span>' : '');
+        zhBlock = '<div class="vc-zh" style="margin-top:10px;"><span class="masked-text">中文释义与搭配已遮挡 · 点击卡片翻面</span></div>';
+        detailBlock = '';
+      } else {
+        enBlock = '<span class="vc-en">' + esc(it.en) + '</span>' + (it.pos ? '<span class="vc-pos">' + esc(it.pos) + '</span>' : '');
+        zhBlock = '<div class="vc-zh">' + esc(it.zh) + (vMode !== 'learn' ? '<span class="reveal-hint">已揭示 · 再点收起</span>' : '') + '</div>';
+        detailBlock = '<div class="vc-coll"><span class="lbl">搭配/语境</span><span class="en">' + esc(it.coll) + '</span></div>' +
+          (it.syn ? '<div class="vc-coll" style="border-top:none;padding-top:0;"><span class="lbl">替换联想</span><span class="vc-syn">' + esc(it.syn) + '</span></div>' : '');
+      }
+
+      html += '<div class="vocab-card' + (mastered ? ' mastered' : '') + '" data-uid="' + esc(it.uid) + '">' +
+        '<div class="vc-top">' +
+          '<div>' + enBlock + '</div>' +
+          '<button class="mstar" data-star="' + esc(it.key) + '" title="' + (mastered ? '取消已掌握标记' : '标记为已掌握') + '">✓</button>' +
+        '</div>' +
+        zhBlock + detailBlock +
+        (crossSearch ? '<div style="margin-top:6px;"><span class="badge outline">' + esc(LIBS[it.lib].name) + '</span></div>' : '') +
+        '</div>';
+    });
+    vocabGrid.innerHTML = html;
+  }
+
+  vocabGrid.addEventListener('click', function (e) {
+    const star = e.target.closest('.mstar');
+    if (star) {
+      e.stopPropagation();
+      const k = star.getAttribute('data-star');
+      if (masteredSet.has(k)) masteredSet.delete(k); else masteredSet.add(k);
+      persistMastered();
+      renderVocab();
+      return;
+    }
+    const card = e.target.closest('.vocab-card');
+    if (!card) return;
+    if (vMode === 'learn') return;
+    const uid = card.getAttribute('data-uid');
+    if (vRevealed.has(uid)) vRevealed.delete(uid); else vRevealed.add(uid);
+    renderVocab();
+  });
+
+  document.querySelectorAll('#vocab-lib-tabs .tab-btn').forEach(btn => {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('#vocab-lib-tabs .tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      curLib = btn.getAttribute('data-lib');
+      curCat = 'all';
+      vRevealed.clear();
+      renderVocabChips();
+      renderVocab();
+    });
+  });
+  document.querySelectorAll('#vocab-mode-tabs .tab-btn').forEach(btn => {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('#vocab-mode-tabs .tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      vMode = btn.getAttribute('data-vmode');
+      vRevealed.clear();
+      renderVocab();
+    });
+  });
+  vocabChips.addEventListener('click', function (e) {
+    const chip = e.target.closest('.chip');
+    if (!chip) return;
+    curCat = chip.getAttribute('data-cat');
+    vRevealed.clear();
+    renderVocabChips();
+    renderVocab();
+  });
+  vocabSearch.addEventListener('input', function () { vRevealed.clear(); renderVocab(); });
+  unmasteredOnly.addEventListener('change', renderVocab);
+  document.getElementById('vocab-search-all').addEventListener('click', function () {
+    vocabSearch.focus();
+    if (!vocabSearch.value.trim()) {
+      vocabSearch.placeholder = '直接输入任意关键词即可跨 4 个词库搜索（如：怀疑 / mitigate / 冷）…';
+      const el = document.getElementById('vocab-search-all');
+      el.textContent = '输入关键词即自动跨库搜';
+      el.classList.add('active');
+      setTimeout(() => { el.textContent = '跨库搜索'; el.classList.remove('active'); }, 2200);
+    }
+  });
+
+  renderVocabChips();
+  renderVocab();
+
+  // ---------- Checklists ----------
+  const checkContainer = document.getElementById('checklist-container');
+  const finalCheckList = document.getElementById('final-exam-check');
+  let checkedMap = load('checks', {});
+
+  let html = '';
+  TRAP_GROUPS.forEach((g, gi) => {
+    html += '<div class="check-group"><h4 style="margin:0 0 4px;">' + esc(g.title) + '</h4><ul class="check-list">';
+    g.items.forEach((it, ii) => {
+      const id = 'g' + gi + '_' + ii;
+      html += '<li><label class="check-item"><input type="checkbox" data-cid="' + id + '"' + (checkedMap[id] ? ' checked' : '') + '>' +
+        '<span class="check-text"><strong>' + esc(it[0]) + '</strong>：' + esc(it[1]) + '</span></label></li>';
+    });
+    html += '</ul></div>';
+  });
+  checkContainer.innerHTML = html;
+
+  finalCheckList.innerHTML = FINAL_CHECK_ITEMS.map((t, i) => {
+    const id = 'f' + i;
+    return '<li><label class="check-item"><input type="checkbox" data-cid="' + id + '"' + (checkedMap[id] ? ' checked' : '') + '><span class="check-text">' + esc(t) + '</span></label></li>';
+  }).join('');
+
+  const totalChecks = Object.keys(checkedMap).length; // recalculated below properly
+  function refreshCheckProgress() {
+    const boxes = document.querySelectorAll('input[data-cid]');
+    let done = 0;
+    boxes.forEach(b => { if (b.checked) done++; });
+    document.getElementById('check-progress-text').textContent = done + ' / ' + boxes.length + ' 已排查';
+    document.getElementById('check-progress-bar').style.width = (boxes.length ? Math.round(done / boxes.length * 100) : 0) + '%';
+  }
+  function onCheckChange(e) {
+    const cb = e.target.closest('input[data-cid]');
+    if (!cb) return;
+    const id = cb.getAttribute('data-cid');
+    if (cb.checked) checkedMap[id] = true; else delete checkedMap[id];
+    save('checks', checkedMap);
+    refreshCheckProgress();
+  }
+  checkContainer.addEventListener('change', onCheckChange);
+  finalCheckList.addEventListener('change', onCheckChange);
+  document.getElementById('reset-checks').addEventListener('click', function () {
+    checkedMap = {};
+    save('checks', checkedMap);
+    document.querySelectorAll('input[data-cid]').forEach(b => { b.checked = false; });
+    refreshCheckProgress();
+  });
+  refreshCheckProgress();
+
+  // ---------- Print: temporarily reveal all hidden answers ----------
+  let savedPrintModes = null;
+  window.addEventListener('beforeprint', function () {
+    if (savedPrintModes) return;
+    savedPrintModes = { v: vMode, r: rMode };
+    vMode = 'learn';
+    rMode = 'learn';
+    renderVocab();
+    renderRepl();
+  });
+  window.addEventListener('afterprint', function () {
+    if (!savedPrintModes) return;
+    vMode = savedPrintModes.v;
+    rMode = savedPrintModes.r;
+    savedPrintModes = null;
+    renderVocab();
+    renderRepl();
+  });
+})();
+
+</script>
+</body>
+</html>
