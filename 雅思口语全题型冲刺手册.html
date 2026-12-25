@@ -1,0 +1,2168 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>雅思口语全题型冲刺手册 · 框架与语料</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Noto+Serif+SC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root, [data-theme="paper"] {
+  --bg: #f3eee4;
+  --bg-elev: #fbf8f1;
+  --bg-tint: #eae3d5;
+  --bg-hover: #f0eadf;
+  --ink: #1d2621;
+  --ink-2: #4b554e;
+  --ink-3: #7a8078;
+  --line: #d8cfc0;
+  --line-strong: #b8ad9a;
+  --green: #5c266b;
+  --green-strong: #441b50;
+  --green-soft: #f1e6f6;
+  --on-green: #fbf8f1;
+  --red: #b23825;
+  --red-soft: #f7e3dd;
+  --gold: #8f6815;
+  --gold-soft: #f5ead0;
+  --shadow: 0 1px 2px rgba(29,38,33,.04), 0 8px 24px -16px rgba(29,38,33,.14);
+}
+[data-theme="night"] {
+  --bg: #111a17;
+  --bg-elev: #182420;
+  --bg-tint: #21302a;
+  --bg-hover: #1f2c27;
+  --ink: #ebe5d7;
+  --ink-2: #b7beb4;
+  --ink-3: #869188;
+  --line: #2b3b34;
+  --line-strong: #41564d;
+  --green: #e09bf2;
+  --green-strong: #e09bf2;
+  --green-soft: #371e40;
+  --on-green: #111a17;
+  --red: #f08571;
+  --red-soft: #39231e;
+  --gold: #e2b75c;
+  --gold-soft: #322916;
+  --shadow: 0 1px 2px rgba(0,0,0,.2), 0 12px 28px -18px rgba(0,0,0,.5);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  font-size: 15.5px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+.serif, h1, h2, h3, .en { font-family: "Newsreader", Georgia, "Noto Serif SC", "Songti SC", "STSong", serif; }
+.zh-serif { font-family: "Noto Serif SC", "Songti SC", "STSong", serif; }
+a { color: var(--green); text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+::selection { background: var(--green-soft); color: var(--ink); }
+
+/* Reading progress + top bar */
+#read-progress { position: fixed; top: 0; left: 0; height: 3px; width: 0%; background: var(--green); z-index: 120; transition: width .08s linear; }
+.topbar {
+  position: sticky; top: 0; z-index: 100;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+.topbar-inner { max-width: 1360px; margin: 0 auto; padding: 10px 24px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.brand { font-size: 13px; letter-spacing: .12em; font-weight: 700; color: var(--green); text-transform: uppercase; display: flex; align-items: center; gap: 10px; margin-right: auto; }
+.brand-dot { width: 8px; height: 8px; background: var(--red); display: inline-block; border-radius: 50%; }
+.top-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.btn {
+  border: 1px solid var(--line-strong); background: var(--bg-elev); color: var(--ink);
+  padding: 6px 12px; font-size: 13px; border-radius: 3px; line-height: 1.5;
+  display: inline-flex; align-items: center; gap: 6px; transition: background .15s, color .15s, border-color .15s;
+}
+.btn:hover { background: var(--bg-tint); }
+.btn-primary { background: var(--green); color: var(--on-green); border-color: var(--green); }
+[data-theme="night"] .btn-primary { background: #a858c4; color: #111a17; border-color: #a858c4; }
+.btn-primary:hover { background: var(--green-strong); }
+[data-theme="night"] .btn-primary:hover { background: #be78d8; }
+
+.layout { max-width: 1360px; margin: 0 auto; display: grid; grid-template-columns: 236px minmax(0, 1fr); gap: 44px; padding: 0 24px 100px; }
+.sidebar { position: sticky; top: 74px; align-self: start; padding-top: 36px; max-height: calc(100vh - 90px); overflow-y: auto; }
+.sidebar-title { font-size: 11px; letter-spacing: .16em; color: var(--ink-3); text-transform: uppercase; margin: 0 0 12px; font-weight: 600; }
+.nav-list { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line); }
+.nav-list li a { display: flex; gap: 10px; padding: 8px 12px; color: var(--ink-2); font-size: 13.5px; border-left: 2px solid transparent; margin-left: -1px; transition: all .15s; }
+.nav-list li a .num { font-family: "Newsreader", Georgia, serif; color: var(--ink-3); min-width: 20px; }
+.nav-list li a:hover { color: var(--ink); background: var(--bg-hover); }
+.nav-list li a.active { color: var(--green); border-left-color: var(--green); font-weight: 600; background: var(--bg-hover); }
+.nav-list li a.active .num { color: var(--green); }
+.side-note { margin-top: 28px; padding: 14px; border: 1px dashed var(--line-strong); font-size: 12.5px; color: var(--ink-2); background: var(--bg-elev); }
+.side-note strong { display: block; color: var(--ink); margin-bottom: 4px; font-size: 13px; }
+
+main { min-width: 0; }
+
+/* Cover / Hero */
+.cover { padding: 42px 0 34px; border-bottom: 2px solid var(--ink); margin-bottom: 10px; }
+.kicker { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--red); font-weight: 700; margin-bottom: 14px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.kicker .sep { color: var(--line-strong); }
+h1.cover-title { font-family: "Noto Serif SC", "Newsreader", Georgia, serif; font-weight: 900; font-size: clamp(32px, 4.8vw, 54px); line-height: 1.16; letter-spacing: -.01em; margin: 0 0 16px; }
+h1 .en-accent { font-family: "Newsreader", Georgia, serif; font-style: italic; font-weight: 500; color: var(--green); }
+.cover-lead { font-size: 16px; color: var(--ink-2); max-width: 780px; margin: 0 0 28px; }
+
+.hero-grid { display: grid; grid-template-columns: 1.05fr 1.35fr; gap: 18px; margin-top: 24px; }
+.panel { background: var(--bg-elev); border: 1px solid var(--line); box-shadow: var(--shadow); border-radius: 4px; }
+.countdown-panel { padding: 24px 26px; display: flex; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden; border-top: 4px solid var(--red); }
+.cd-label { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+.cd-digits { font-family: "Newsreader", Georgia, serif; font-size: clamp(38px, 5vw, 58px); font-weight: 500; line-height: 1.1; color: var(--ink); margin: 10px 0 6px; font-variant-numeric: tabular-nums; }
+.cd-digits small { font-size: 20px; font-family: inherit; color: var(--ink-2); margin: 0 14px 0 5px; font-style: normal; }
+.cd-sub { font-size: 13.5px; color: var(--ink-2); }
+.cd-edit { margin-top: 18px; display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-3); flex-wrap: wrap; }
+.cd-edit input { background: var(--bg); color: var(--ink); border: 1px solid var(--line); padding: 4px 8px; font-size: 12px; border-radius: 3px; font-family: inherit; }
+
+.score-panel { padding: 24px 26px; border-top: 4px solid var(--green); }
+.score-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+.score-big { font-family: "Newsreader", Georgia, serif; font-size: 30px; font-weight: 600; color: var(--green); }
+.score-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13.5px; }
+.score-table td { padding: 6px 0; border-bottom: 1px dashed var(--line); }
+.score-table td:last-child { text-align: right; font-weight: 600; color: var(--ink); }
+.meter { height: 8px; background: var(--bg-tint); margin-top: 12px; display: flex; overflow: hidden; border-radius: 2px; }
+.meter span { display: block; height: 100%; }
+
+/* Sections */
+section.chapter { padding-top: 58px; margin-top: 10px; }
+.ch-head { border-bottom: 2px solid var(--ink); padding-bottom: 14px; margin-bottom: 26px; display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; }
+.ch-num { font-family: "Newsreader", Georgia, serif; font-size: 38px; font-weight: 400; font-style: italic; color: var(--red); line-height: 1; }
+.ch-title { font-family: "Noto Serif SC", "Newsreader", Georgia, serif; font-size: clamp(23px, 3vw, 30px); font-weight: 900; margin: 0; letter-spacing: .01em; }
+.ch-sub { margin-left: auto; font-size: 12.5px; color: var(--ink-3); letter-spacing: .06em; }
+h3.sec-title { font-size: 20px; font-weight: 700; margin: 34px 0 12px; display: flex; align-items: center; gap: 10px; }
+h3.sec-title .tag-mark { font-family: "Newsreader", Georgia, serif; font-style: italic; font-weight: 500; color: var(--red); font-size: 18px; }
+h4 { font-size: 16px; margin: 20px 0 8px; }
+p { margin: 8px 0; }
+.muted { color: var(--ink-2); font-size: 14px; }
+.small { font-size: 13px; color: var(--ink-3); }
+
+/* Callouts & Grids */
+.callout { border-left: 3px solid var(--green); background: var(--bg-elev); padding: 14px 18px; margin: 16px 0; border-top: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.callout.red { border-left-color: var(--red); }
+.callout.gold { border-left-color: var(--gold); }
+.callout-title { font-weight: 700; font-size: 14px; margin-bottom: 4px; display: block; }
+.callout.red .callout-title { color: var(--red); }
+.callout.gold .callout-title { color: var(--gold); }
+.callout.green .callout-title { color: var(--green); }
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+@media (max-width: 980px) {
+  .layout { grid-template-columns: 1fr; gap: 0; }
+  .sidebar { position: static; max-height: none; padding: 16px 0 0; }
+  .sidebar-title, .side-note { display: none; }
+  .nav-list { display: flex; overflow-x: auto; border-left: none; border-bottom: 1px solid var(--line); padding-bottom: 4px; gap: 2px; }
+  .nav-list li { flex-shrink: 0; }
+  .nav-list li a { border-left: none; border-bottom: 2px solid transparent; margin-left: 0; padding: 6px 10px; }
+  .nav-list li a.active { border-bottom-color: var(--green); background: transparent; }
+  .hero-grid, .grid-2, .grid-3 { grid-template-columns: 1fr; }
+}
+
+/* Tables */
+.tbl-wrap { overflow-x: auto; margin: 14px 0; border: 1px solid var(--line); background: var(--bg-elev); }
+table.tbl { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 560px; }
+table.tbl th { background: var(--bg-tint); text-align: left; padding: 10px 14px; font-weight: 700; font-size: 13px; color: var(--ink); border-bottom: 1px solid var(--line-strong); white-space: nowrap; }
+table.tbl td { padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.6; }
+table.tbl tr:last-child td { border-bottom: none; }
+table.tbl tr:hover td { background: var(--bg-hover); }
+.en { font-size: 1.06em; }
+
+/* Badges */
+.badge { display: inline-block; font-size: 11.5px; font-weight: 600; padding: 1px 7px; border-radius: 2px; background: var(--bg-tint); color: var(--ink-2); line-height: 1.6; vertical-align: middle; margin-right: 4px; white-space: nowrap; }
+.badge.red { background: var(--red-soft); color: var(--red); }
+.badge.green { background: var(--green-soft); color: var(--green); }
+[data-theme="night"] .badge.green { color: #e8abf8; }
+.badge.gold { background: var(--gold-soft); color: var(--gold); }
+.badge.outline { background: transparent; border: 1px solid var(--line-strong); }
+
+/* Type cards (题型 SOP) */
+.type-card { background: var(--bg-elev); border: 1px solid var(--line); margin-bottom: 20px; border-radius: 4px; box-shadow: var(--shadow); }
+.type-head { padding: 18px 22px 14px; border-bottom: 1px solid var(--line); display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; background: linear-gradient(to right, var(--bg-tint), transparent 60%); }
+.type-title { font-size: 19px; font-weight: 700; margin: 0; }
+.type-title .en-sub { font-family: "Newsreader", Georgia, serif; font-weight: 500; font-style: italic; color: var(--green); font-size: 17px; margin-left: 8px; }
+.type-meta { display: flex; gap: 6px; flex-wrap: wrap; }
+.type-body { padding: 16px 22px 20px; }
+.sop-steps { list-style: none; padding: 0; margin: 8px 0 14px; counter-reset: step; }
+.sop-steps li { counter-increment: step; position: relative; padding: 5px 0 5px 34px; font-size: 14.5px; }
+.sop-steps li::before { content: counter(step, decimal-leading-zero); position: absolute; left: 0; top: 6px; font-family: "Newsreader", Georgia, serif; font-weight: 700; color: var(--green); font-size: 15px; }
+.trap-box { background: var(--red-soft); border-left: 3px solid var(--red); padding: 10px 14px; margin-top: 12px; font-size: 13.8px; border-radius: 0 3px 3px 0; }
+.trap-box strong { color: var(--red); }
+.tip-line { font-size: 13.8px; color: var(--ink-2); margin-top: 8px; }
+.tip-line strong { color: var(--green); }
+
+/* Toolbar for vocab & replacements */
+.toolbar { background: var(--bg-elev); border: 1px solid var(--line); padding: 14px 16px; border-radius: 4px; margin: 14px 0 18px; position: sticky; top: 56px; z-index: 40; box-shadow: var(--shadow); }
+.tb-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.tb-row + .tb-row { margin-top: 10px; }
+.tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+.tab-btn { border: 1px solid transparent; background: transparent; color: var(--ink-2); padding: 6px 12px; font-size: 13.5px; border-radius: 3px; font-weight: 500; }
+.tab-btn:hover { background: var(--bg-tint); }
+.tab-btn.active { background: var(--green); color: var(--on-green); font-weight: 600; }
+[data-theme="night"] .tab-btn.active { background: #a858c4; color: #111a17; }
+.chip { border: 1px solid var(--line); background: var(--bg); color: var(--ink-2); padding: 3px 10px; font-size: 12.5px; border-radius: 20px; }
+.chip:hover { border-color: var(--line-strong); color: var(--ink); }
+.chip.active { background: var(--green-soft); color: var(--green); border-color: var(--green); font-weight: 600; }
+[data-theme="night"] .chip.active { color: #e8abf8; }
+.search-input { flex: 1; min-width: 200px; background: var(--bg); border: 1px solid var(--line-strong); color: var(--ink); padding: 7px 12px; font-size: 13.5px; border-radius: 3px; font-family: inherit; }
+.search-input:focus { outline: 2px solid var(--green-soft); border-color: var(--green); }
+.tb-select { background: var(--bg); color: var(--ink); border: 1px solid var(--line-strong); padding: 5px 8px; font-size: 12.5px; border-radius: 3px; }
+.tb-label { font-size: 12.5px; color: var(--ink-2); display: inline-flex; align-items: center; gap: 5px; cursor: pointer; user-select: none; }
+.stat-line { font-size: 12.5px; color: var(--ink-3); margin-left: auto; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.mini-bar { width: 90px; height: 5px; background: var(--bg-tint); display: inline-block; vertical-align: middle; border-radius: 3px; overflow: hidden; }
+.mini-bar i { display: block; height: 100%; background: var(--green); }
+
+/* Vocab cards */
+.vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 12px; }
+.vocab-card { background: var(--bg-elev); border: 1px solid var(--line); padding: 14px 16px 12px; border-radius: 3px; position: relative; transition: border-color .15s, background .15s; display: flex; flex-direction: column; break-inside: avoid; }
+.vocab-card:hover { border-color: var(--line-strong); }
+.vocab-card.mastered { background: color-mix(in srgb, var(--green-soft) 40%, var(--bg-elev)); border-color: color-mix(in srgb, var(--green) 35%, var(--line)); }
+.vc-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.vc-en { font-family: "Newsreader", Georgia, serif; font-size: 21px; font-weight: 600; color: var(--ink); line-height: 1.25; cursor: pointer; word-break: break-word; }
+.vc-pos { font-family: "Newsreader", Georgia, serif; font-style: italic; color: var(--ink-3); font-size: 13.5px; margin-left: 6px; }
+.mstar { background: none; border: 1px solid var(--line); color: var(--ink-3); width: 24px; height: 24px; border-radius: 50%; font-size: 13px; line-height: 1; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; padding: 0; }
+.mstar:hover { border-color: var(--green); color: var(--green); }
+.vocab-card.mastered .mstar { background: var(--green); border-color: var(--green); color: var(--on-green); }
+[data-theme="night"] .vocab-card.mastered .mstar { color: #111a17; }
+.vc-zh { margin-top: 6px; font-size: 14px; color: var(--ink); font-weight: 500; cursor: pointer; }
+.vc-coll { margin-top: 7px; font-size: 12.5px; color: var(--ink-2); line-height: 1.55; border-top: 1px dashed var(--line); padding-top: 6px; }
+.vc-coll .lbl { color: var(--ink-3); font-size: 11px; letter-spacing: .04em; margin-right: 4px; }
+.vc-syn { color: var(--green); font-family: "Newsreader", Georgia, serif; font-style: italic; }
+.hidden-word { display: inline-block; background: var(--bg-tint); color: transparent; border-radius: 2px; user-select: none; position: relative; }
+.reveal-hint { font-size: 11px; color: var(--red); font-style: normal; margin-left: 6px; font-family: inherit; }
+.masked-text { background: var(--bg-tint); color: var(--ink-3); font-size: 12px; padding: 1px 8px; border-radius: 2px; cursor: pointer; user-select: none; display: inline-block; border-bottom: 1px dashed var(--line-strong); }
+.vocab-cat-head { grid-column: 1 / -1; font-family: "Noto Serif SC", Georgia, serif; font-size: 16px; font-weight: 700; margin: 20px 0 2px; padding-bottom: 6px; border-bottom: 1px solid var(--line-strong); display: flex; align-items: baseline; justify-content: space-between; }
+.vocab-cat-head span.cnt { font-family: "Newsreader", Georgia, serif; font-size: 13px; font-weight: 400; color: var(--ink-3); }
+.empty-state { grid-column: 1 / -1; text-align: center; padding: 40px 20px; color: var(--ink-3); border: 1px dashed var(--line-strong); }
+
+/* Replacement cards */
+.repl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.repl-card { background: var(--bg-elev); border: 1px solid var(--line); padding: 14px 16px; border-radius: 3px; position: relative; }
+.repl-card.trap { border-left: 3px solid var(--red); background: color-mix(in srgb, var(--red-soft) 32%, var(--bg-elev)); }
+.repl-meta { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 8px; flex-wrap: wrap; }
+.repl-src { font-size: 11.5px; color: var(--ink-3); }
+.repl-pair { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-family: "Newsreader", Georgia, serif; font-size: 19px; font-weight: 600; cursor: pointer; }
+.repl-pair .arrow { color: var(--ink-3); font-weight: 400; font-size: 16px; }
+.repl-orig { color: var(--green); }
+.repl-note { margin-top: 6px; font-size: 12.5px; color: var(--red); font-weight: 500; }
+
+/* Checklist */
+.check-list { list-style: none; padding: 0; margin: 10px 0; }
+.check-list li { border-bottom: 1px solid var(--line); }
+.check-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 4px; cursor: pointer; transition: opacity .15s; }
+.check-item:hover { background: var(--bg-hover); }
+.check-item input { margin-top: 5px; width: 16px; height: 16px; accent-color: var(--green); flex-shrink: 0; cursor: pointer; }
+.check-text strong { color: var(--ink); }
+.check-item input:checked + .check-text { opacity: .55; text-decoration: line-through; text-decoration-color: var(--line-strong); }
+.check-group { background: var(--bg-elev); border: 1px solid var(--line); padding: 18px 22px; margin-bottom: 16px; border-radius: 4px; }
+
+/* Timeline (冲刺计划) */
+.timeline { position: relative; padding-left: 28px; margin: 20px 0; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: var(--line-strong); }
+.tl-block { position: relative; margin-bottom: 24px; background: var(--bg-elev); border: 1px solid var(--line); padding: 18px 22px; border-radius: 4px; }
+.tl-block::before { content: ""; position: absolute; left: -26px; top: 24px; width: 12px; height: 12px; background: var(--bg); border: 2px solid var(--green); border-radius: 50%; }
+.tl-block.exam-day { border-top: 4px solid var(--red); }
+.tl-time { font-size: 12.5px; letter-spacing: .08em; color: var(--red); font-weight: 700; text-transform: uppercase; }
+.tl-title { font-size: 19px; font-weight: 700; margin: 2px 0 8px; }
+.tl-block ul, .prose ul { margin: 6px 0; padding-left: 20px; }
+.tl-block li, .prose li { margin: 4px 0; font-size: 14.5px; }
+
+/* Contrast pair */
+.versus { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--line); margin: 12px 0; background: var(--bg-elev); }
+.versus > div { padding: 12px 16px; font-size: 14px; }
+.versus > div:first-child { border-right: 1px solid var(--line); background: color-mix(in srgb, var(--red-soft) 28%, var(--bg-elev)); }
+.versus .v-lbl { font-size: 11.5px; font-weight: 700; letter-spacing: .08em; display: block; margin-bottom: 4px; }
+.versus > div:first-child .v-lbl { color: var(--red); }
+.versus > div:last-child .v-lbl { color: var(--green); }
+@media (max-width: 680px) { .versus { grid-template-columns: 1fr; } .versus > div:first-child { border-right: none; border-bottom: 1px solid var(--line); } }
+
+/* Quick cheat sheet dialog */
+#cheat-dialog { width: min(920px, 94vw); max-height: 88vh; border: 1px solid var(--line-strong); background: var(--bg); color: var(--ink); padding: 0; border-radius: 5px; box-shadow: 0 24px 80px rgba(0,0,0,.35); }
+#cheat-dialog::backdrop { background: rgba(15, 22, 19, .62); backdrop-filter: blur(3px); }
+.cheat-head { position: sticky; top: 0; background: var(--green); color: #fbf8f1; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; z-index: 5; }
+[data-theme="night"] .cheat-head { background: #33153d; color: #ebe5d7; }
+.cheat-head h3 { margin: 0; font-family: "Noto Serif SC", serif; font-size: 20px; }
+.cheat-body { padding: 20px 24px 32px; }
+.cheat-body h4 { margin: 16px 0 6px; color: var(--red); font-size: 15px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+.cheat-body ul { margin: 4px 0; padding-left: 18px; font-size: 13.8px; }
+
+footer { margin-top: 70px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-3); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+@media print {
+  :root, [data-theme="paper"], [data-theme="night"] { --bg: #fff; --bg-elev: #fff; --bg-tint: #f4f4f4; --ink: #000; --ink-2: #222; --ink-3: #444; --line: #ccc; --green: #000; --red: #8a1c0c; }
+  body { font-size: 11.5px; background: #fff !important; }
+  .topbar, .sidebar, .toolbar, .mstar, #read-progress, .cd-edit, .no-print { display: none !important; }
+  .layout { display: block; padding: 0; max-width: none; }
+  section.chapter { page-break-before: auto; padding-top: 22px; }
+  .type-card, .vocab-card, .repl-card, .tl-block, .check-group { break-inside: avoid; box-shadow: none; }
+  .hidden-word { background: none; color: inherit !important; }
+  .masked-text { background: none; color: inherit !important; border: none; padding: 0; font-size: inherit; }
+  .reveal-hint { display: none !important; }
+}
+
+.slot { background: #fff0c2; color: #3d2b00; padding: 0 4px; border-radius: 2px; border-bottom: 1px dashed #b98c12; font-weight: 500; }
+[data-theme="night"] .slot { background: #463617; color: #ffe08a; border-bottom-color: #c79b2e; }
+.skel-line { display: grid; grid-template-columns: 84px minmax(0, 1fr); border-bottom: 1px dashed var(--line); padding: 10px 16px; gap: 12px; }
+.skel-line:last-child { border-bottom: none; }
+.skel-role { font-size: 12px; font-weight: 700; color: var(--green); padding-top: 2px; }
+.skeleton-en { font-family: "Newsreader", Georgia, serif; font-size: 16.5px; line-height: 1.62; color: var(--ink); }
+.skeleton-zh { font-size: 12.8px; color: var(--ink-2); margin-top: 4px; line-height: 1.55; }
+@media (max-width: 640px) { .skel-line { grid-template-columns: 1fr; gap: 3px; } }
+
+/* Cue card ticket */
+.cue-card { background: #fffdf8; color: #222; border: 1.5px solid #3a2b1f; border-radius: 6px; padding: 18px 24px; margin: 12px 0; position: relative; box-shadow: 4px 4px 0 rgba(92,38,107,.12); max-width: 680px; }
+[data-theme="night"] .cue-card { background: #f5efe4; color: #1d1d1d; }
+.cue-tag { font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #5c266b; margin-bottom: 6px; }
+.cue-main { font-family: "Newsreader", Georgia, serif; font-size: 19px; font-weight: 700; line-height: 1.4; margin-bottom: 8px; }
+.cue-list-label { font-size: 14px; font-weight: 600; margin: 6px 0 3px; }
+.cue-list { margin: 0; padding-left: 24px; font-family: "Newsreader", Georgia, serif; font-size: 16px; line-height: 1.55; }
+
+.speak-block { background: var(--bg-elev); border: 1px solid var(--line); border-radius: 4px; margin: 14px 0; overflow: hidden; }
+.speak-head { background: var(--bg-tint); padding: 10px 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 1px solid var(--line); }
+.speak-title { font-weight: 700; font-size: 14px; }
+.speak-actions { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.speak-body { padding: 14px 20px 18px; font-family: "Newsreader", Georgia, serif; font-size: 16.8px; line-height: 1.8; }
+.speak-body p { margin: 8px 0; }
+.speak-note { font-family: inherit; font-size: 12.8px; color: var(--ink-2); background: var(--bg-tint); padding: 8px 12px; margin-top: 10px; border-left: 3px solid var(--green); line-height: 1.6; }
+.wpm-group { display: inline-flex; gap: 4px; align-items: center; font-size: 12px; color: var(--ink-2); }
+.wpm-btn { border: 1px solid var(--line-strong); background: var(--bg-elev); color: var(--ink); font-size: 11.5px; padding: 2px 7px; border-radius: 12px; }
+.wpm-btn.active { background: var(--green); color: #fff; border-color: var(--green); }
+[data-theme="night"] .wpm-btn.active { background: #a858c4; color: #fff; }
+.dur-badge { font-size: 12px; font-weight: 700; color: var(--green); background: var(--green-soft); padding: 2px 9px; border-radius: 10px; }
+
+.audio-pill { border: 1px solid var(--line-strong); background: var(--bg-elev); color: var(--green); font-size: 12px; padding: 2px 10px; border-radius: 14px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.audio-pill:hover { background: var(--green-soft); border-color: var(--green); }
+.audio-btn { border: 1px solid var(--line); background: var(--bg); color: var(--green); border-radius: 50%; width: 28px; height: 28px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; padding: 0; vertical-align: middle; }
+.audio-btn:hover { background: var(--green); color: #fff; }
+[data-theme="night"] .audio-btn:hover { color: #1d1521; }
+.audio-btn svg { width: 14px; height: 14px; fill: currentColor; }
+
+details.ans-details { margin-top: 8px; border-top: 1px dashed var(--line); padding-top: 8px; }
+details.ans-details summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var(--green); user-select: none; }
+details.ans-details > div { margin-top: 8px; font-size: 13.5px; line-height: 1.65; background: var(--green-soft); padding: 10px 12px; border-radius: 3px; color: var(--ink); }
+
+.timer-panel { background: var(--bg-elev); border: 1px solid var(--line-strong); border-top: 4px solid var(--green); padding: 20px 24px; border-radius: 4px; margin: 16px 0; }
+.timer-digits { font-family: "Newsreader", Georgia, serif; font-size: 56px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.05; color: var(--ink); }
+.timer-digits.warn { color: var(--red); }
+.timer-phase { font-size: 14px; font-weight: 600; color: var(--green); margin-top: 6px; min-height: 22px; }
+
+.notes-paper { font-family: ui-monospace, SFMono-Regular, Menlo, "Courier New", monospace; background: #fffef7; color: #1e293b; border: 1px dashed #8b7e6a; padding: 14px 20px; border-radius: 4px; font-size: 14px; line-height: 1.8; }
+[data-theme="night"] .notes-paper { background: #1b2220; color: #e5e5d8; }
+
+@media print { .audio-pill, .audio-btn, .wpm-group, .timer-panel { display: none !important; } }
+</style>
+</head>
+<body>
+<div id="read-progress"></div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><span class="brand-dot"></span> IELTS SPEAKING · FIELD MANUAL</div>
+    <div class="top-actions">
+      <label class="tb-label" for="tts-rate" style="font-size:12px;">朗读语速</label>
+      <select class="tb-select" id="tts-rate" style="background:var(--bg-elev);color:var(--ink);">
+        <option value="0.85">0.85x 慢速</option>
+        <option value="1" selected>1.0x 常速</option>
+        <option value="1.15">1.15x 快速</option>
+      </select>
+      <select class="tb-select" id="tts-accent" style="background:var(--bg-elev);color:var(--ink);">
+        <option value="en-GB">英音</option>
+        <option value="en-US">美音</option>
+      </select>
+      <button class="btn btn-primary" id="open-cheat">⚡ 口语考场速览卡</button>
+      <button class="btn" id="theme-toggle" title="切换纸张浅色 / 夜间深紫">◐ 切换夜间</button>
+      <button class="btn" onclick="window.print()" title="打印全部框架与语料">⎙ 打印背诵版</button>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <p class="sidebar-title">目录 · Contents</p>
+    <ul class="nav-list" id="nav-list">
+      <li><a href="#sec-0"><span class="num">00</span>考试流程与6–6.5评分真相</a></li>
+      <li><a href="#sec-1"><span class="num">01</span>Part 1 问法与三大必考题</a></li>
+      <li><a href="#sec-2"><span class="num">02</span>Part 2 五大题卡框架与独白</a></li>
+      <li><a href="#sec-3"><span class="num">03</span>串题法与1分钟笔记法</a></li>
+      <li><a href="#sec-4"><span class="num">04</span>Part 3 六大问法讨论框架</a></li>
+      <li><a href="#sec-5"><span class="num">05</span>口语词库与发音急救</a></li>
+      <li><a href="#sec-6"><span class="num">06</span>易错点与考场救命互动句</a></li>
+      <li><a href="#sec-7"><span class="num">07</span>冲刺计划与模拟计时器</a></li>
+    </ul>
+    <div class="side-note">
+      <strong>带 ▶ 的都能听！</strong>
+      本页所有「▶ 听示范」按钮都会用英语语音朗读整段示范回答（可调语速、英美音）。建议听完跟读两遍，模仿它的自然语气。
+    </div>
+    <div class="side-note" style="margin-top:10px;">
+      <strong>笔试三件套</strong>
+      <div><a href="雅思听力7.5考前冲刺手册.html">→ 听力 7.5+ 手册</a></div>
+      <div style="margin-top:3px;"><a href="雅思阅读7.5考前冲刺手册.html">→ 阅读 7.5+ 手册</a></div>
+      <div style="margin-top:3px;"><a href="雅思写作6.5考前冲刺手册.html">→ 写作 6.5 手册</a></div>
+    </div>
+  </aside>
+
+  <main>
+    <div class="cover">
+      <div class="kicker"><span>PERSONAL EDITION · 泽诺桑专属</span><span class="sep">|</span><span>PART 1 · PART 2 · PART 3 全覆盖</span></div>
+      <h1 class="cover-title">雅思口语 <span class="en-accent">Speaking</span> <span style="white-space:nowrap;">全题型冲刺手册</span></h1>
+      <p class="cover-lead">口语拿分的第一原则：<strong>像和真人聊天一样自然地说话，而不是像背课文一样朗诵作文</strong>。口语的四项标准（流利连贯、词汇、语法、发音）权重各占 25%，没有大作文小作文之分。这本手册覆盖 Part 1 全部问法、Part 2 五大题卡类别 + 万能串题法、Part 3 六大讨论问法，附<strong>可点听的示范回答、口语语料搭配与发音急救</strong>。</p>
+    </div>
+
+    <!-- Section 00 -->
+    <section class="chapter" id="sec-0" style="padding-top:30px;">
+      <div class="hero-grid">
+        <div class="panel countdown-panel">
+          <div>
+            <div class="cd-label" id="sp-cd-label">SPEAKING COUNTDOWN · 设置你的口语考试时间</div>
+            <div class="cd-digits" id="cd-display">--<small>天</small>--<small>时</small>--<small>分</small></div>
+            <div class="cd-sub" id="cd-sub">请按准考证上的口语时间设置下方日期</div>
+          </div>
+          <div class="cd-edit">
+            <label for="speaking-date-input">你的口语考试时间：</label>
+            <input type="datetime-local" id="speaking-date-input" value="2026-12-26T14:00">
+            <span>（单独保存）</span>
+          </div>
+        </div>
+
+        <div class="panel score-panel">
+          <div class="score-head">
+            <div><span class="cd-label">11–14 分钟 · 全程与真人考官一对一对话</span><div class="score-big">Part 1 · Part 2 · Part 3</div></div>
+            <span class="badge green">四项各占 25%</span>
+          </div>
+          <table class="score-table">
+            <tr><td><strong>Part 1 日常问答</strong>（4–5 分钟）</td><td>3 个大话题，问约 12 个小问题，每题答 15–25 秒</td></tr>
+            <tr><td><strong>Part 2 个人陈述</strong>（3–4 分钟）</td><td>1 分钟准备 → <strong>独白 1–2 分钟</strong> → 考官短追问 1–2 句</td></tr>
+            <tr><td><strong>Part 3 双向讨论</strong>（4–5 分钟）</td><td>考官抛 4–6 个社会抽象问题，每题答 <strong>30–45 秒</strong></td></tr>
+          </table>
+          <p class="small" style="margin-top:8px;">⚠ <strong>口语时间与笔试分开安排！</strong>以你的口语考试通知（准考证）上的日期时段为准。口语形式为<strong>现场面对面或与真人考官视频连线（video-call）</strong>，都是真人考官在另一端听你说，没有对着机器录音自说自话那种考法。</p>
+        </div>
+      </div>
+
+      <div class="callout red">
+        <span class="callout-title">口语当天迟到直接拒考！务必提前 30–40 分钟到场</span>
+        笔试迟到几分钟可能还能进考场，但<strong>口语考试要求考生至少提前 30 分钟到场</strong>进行身份核验、现场拍照和指纹录入等手续，迟到超过规定时间视为弃考。带好<strong>报名时使用的有效身份证件（身份证或护照，注意有效期）</strong>。视频连线考若网络卡顿没听清考官声音，直接礼貌说：<span class="en">Sorry, the line broke up a little — could you please repeat that?</span> 考官完全理解，不扣分！
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">0.1</span>四项评分维度：5.5、6.0、6.5 差在哪里？</h3>
+      <p class="muted">口语总分同样是把四项各自的小分（整数或 0.5 按官方评分给出后汇总规则与笔试一致：取平均按 0.5 分档进位）平均而来——重点不是死扣分数算法，而是知道考官耳朵里在听什么：</p>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th style="width:130px;">评分维度</th><th>卡在 5–5.5 的表现</th><th>6 – 6.5 分达标表现（短期能冲到的）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>FC 流利度与连贯</strong></td><td>频繁长时间停顿（超过 3 秒）；说一个词就卡住重复（I... I... the the...）；必须有老师抛词才能接话；逻辑句子乱接</td><td><strong>能连续说、愿意多说</strong>，偶尔重复或自我纠正但不影响推进；用自然的过渡词（so, actually, because, for example）把句子连起来；Part 2 能自然说满 1 分半到 2 分钟</td></tr>
+            <tr><td><strong>LR 词汇多样性</strong></td><td>来回只用 good / bad / very / like；想说一个意思却想不起词只能干瞪眼；词汇搭配经常错到改变意思</td><td>有足够话题词汇聊日常和一般社会话题；能用简单的同义替换（happy → glad / really into；important → key / necessary）；<strong>少量自然地用到 3–5 个地道搭配或习语</strong></td></tr>
+            <tr><td><strong>GRA 语法广度与准确</strong></td><td>几乎只说简单短句；时态混乱（昨天的事一直用现在时）；he/she 乱指；主谓一致每句都错</td><td>简单句大部分准确 + <strong>会用几种基本复杂句</strong>（because 原因句、when 时间句、if 条件句、that 宾语从句、定语从句 which/who）；讲过去经历会自觉用过去时</td></tr>
+            <tr><td><strong>PR 发音</strong></td><td>语调平得像机器人念经；单词重音经常放错导致考官听不懂；很多尾音或关键音发错影响理解</td><td><strong>口音地道与否不重要！</strong>只要整体清晰易懂、大多数单词发音能被轻松听懂、重音基本放对、语调和节奏有一定自然起伏就能稳在 6.0–6.5</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout gold">
+        <span class="callout-title">打破最大焦虑：考官不需要你说一口地道伦敦腔</span>
+        中国考生练口语最大的心理障碍是怕口音「土」。官方发音标准 6 分写的是「uses a range of pronunciation features with mixed control... is generally intelligible」——翻译成人话就是：<strong>允许有口音、允许有些发音细节不够完美，只要整体听得明白就行</strong>。考官见惯了全世界各种口音的英语，你带着中国口音但<strong>自信、大声、重音准确、意群清晰</strong>地说话，远比小声含糊、怕犯错一句话憋 10 秒要得分高得多！
+      </div>
+    </section>
+
+    <!-- Section 01 -->
+    <section class="chapter" id="sec-1">
+      <div class="ch-head">
+        <span class="ch-num">01</span>
+        <h2 class="ch-title">Part 1 日常问答 · 全问法框架</h2>
+        <span class="ch-sub">4–5 分钟 · 聊个人生活与日常 · 每题 15–25 秒（2–4 句）</span>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">1.1</span>黄金「答-因-例」三句法（A-R-E 公式）</h3>
+      <div class="callout">
+        <span class="callout-title">Part 1 黄金公式：Answer（直接回答）→ Reason（原因或细节）→ Example / Extra（小例子或小延展）</span>
+        <div class="skeleton-en">Yes, I’m really into <span class="slot">[话题名词]</span>. I find it <span class="slot">[感受形容词]</span> because <span class="slot">[原因]</span>. For example, whenever I have free time on weekends, I <span class="slot">[具体小习惯/场景]</span>.</div>
+        <p class="small" style="margin-top:8px;">▪ <strong>答太短</strong>（只回 Yes I do / No I don’t）→ 考官会一直追问 Why? What else? 越问越紧张。<br>
+        ▪ <strong>答太长</strong>（一口气讲 40 秒以上）→ 频繁被考官礼貌打断进入下一问。虽然考官控时打断不扣分，但被打断多了自己节奏会乱。<br>
+        ▪ <strong>15–25 秒、3 句话左右</strong> 是 Part 1 最舒服的节奏，说完自然停下来微笑看着考官，等下一题！</p>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">1.2</span>Part 1 七种问法全覆盖骨架</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th style="width:130px;">问法类型</th><th>考官怎么问</th><th>直接可用的口语骨架（黄色换词）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>① 喜好类</strong></td><td class="en">Do you like...? / Do you enjoy...?</td><td><div class="skeleton-en">Yes, I’m quite into <span class="slot">[事物]</span>, mainly because it helps me <span class="slot">[好处，如 relax and clear my mind]</span>. Whenever I’m free, I usually <span class="slot">[小习惯]</span>.</div></td></tr>
+            <tr><td><strong>② 频率习惯</strong></td><td class="en">How often do you...?</td><td><div class="skeleton-en">I try to <span class="slot">[做某事]</span> <span class="slot">[频率：two or three times a week / once in a while]</span>, usually <span class="slot">[时间或场合]</span>. It’s a nice way to <span class="slot">[作用]</span>.</div></td></tr>
+            <tr><td><strong>③ 原因观点</strong></td><td class="en">Do you think ... is important? Why?</td><td><div class="skeleton-en">Definitely, I think it matters a lot because <span class="slot">[原因]</span>. Without it, <span class="slot">[反面结果]</span>, which can be quite inconvenient.</div></td></tr>
+            <tr><td><strong>④ 偏好选择</strong></td><td class="en">Do you prefer A or B?</td><td><div class="skeleton-en">Between the two, I’d definitely go for <span class="slot">[A]</span>. The main reason is <span class="slot">[A 的优点]</span>, whereas <span class="slot">[B]</span> tends to be <span class="slot">[B 的小缺点]</span>.</div><div class="skeleton-zh">问 prefer 就<strong>直接二选一</strong>，别答「我两个都喜欢」让考官没法接！</div></td></tr>
+            <tr><td><strong>⑤ 今昔对比</strong></td><td class="en">Did you ... when you were a child? / Has it changed?</td><td><div class="skeleton-en">Yes, quite a bit! When I was little, I used to <span class="slot">[过去习惯：动词原形]</span>, but now I <span class="slot">[现在情况：一般现在时]</span>.</div><div class="skeleton-zh"><span class="en">used to</span> 专讲过去习惯，是展示过去时的送分句型！</div></td></tr>
+            <tr><td><strong>⑥ 未来计划</strong></td><td class="en">Will you ... in the future?</td><td><div class="skeleton-en">I haven’t thought about it in detail, but I’d probably <span class="slot">[打算做的事]</span>. Hopefully, it will <span class="slot">[预期好处]</span>.</div></td></tr>
+            <tr><td><strong>⑦ 地点人物</strong></td><td class="en">Where do you usually...? / Who...?</td><td><div class="skeleton-en">Usually I go to <span class="slot">[具体地点]</span> near <span class="slot">[参照物]</span>. It’s a nice spot because <span class="slot">[环境/氛围原因]</span>, and I often go there with <span class="slot">[人物]</span>.</div></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">1.3</span>三大必考题（考官开场几乎必从这里问！）</h3>
+      <p class="muted">考官拿到题库系统后，Part 1 开场的<strong>第一大话题</strong>基本固定是 <strong>Work or Study（你上学还是上班）</strong> 和 <strong>Home / Accommodation（住处）/ Hometown（家乡）</strong>。开场前两问答顺了，整个人马上放松！下面按你的学生身份写了示范答案（点 ▶ 听示范朗读，跟着模仿；细节换成你自己的真实情况，说出来更自信）。</p>
+
+      <div class="speak-block">
+        <div class="speak-head">
+          <span class="speak-title">必考 ① Work or Study（学生版定制 · 参考你的高中学习背景）</span>
+          <div class="speak-actions">
+            <button class="audio-pill say" data-say="I’m a student. I’m currently in high school taking IGCSE courses, so my days are pretty packed with classes, assignments and lab reports. Among all my subjects, I’d say I enjoy Physics and Maths the most, partly because I love solving problems and figuring out how things work. Outside school, I’m also into coding and photography, which keeps my spare time pretty creative.">▶ 听示范 1</button>
+            <button class="btn copy-btn copy-speak" style="font-size:12px;">复制</button>
+          </div>
+        </div>
+        <div class="speak-body">
+          <p><strong>Q: Do you work or are you a student? / What subjects are you studying?</strong></p>
+          <p class="answer-p">I’m a student. I’m currently in high school taking IGCSE courses, so my days are pretty packed with classes, assignments and lab reports. Among all my subjects, I’d say I enjoy Physics and Maths the most, partly because I love solving problems and figuring out how things work. Outside school, I’m also into coding and photography, which keeps my spare time pretty creative.</p>
+          <div class="speak-note">结构拆解：直接回答身份（I’m a student）→ 课程细节（IGCSE courses, lab reports）→ 最喜欢科目与原因（Physics and Maths... solving problems）→ 课外兴趣一笔带过。全程自然口语，没有生硬大词。如果你更喜欢文科/经济科目，把 Physics and Maths 换成你的真实科目即可。</div>
+        </div>
+      </div>
+
+      <div class="speak-block">
+        <div class="speak-head">
+          <span class="speak-title">必考 ① 延伸问：压力大吗？难在哪？</span>
+          <div class="speak-actions">
+            <button class="audio-pill say" data-say="Yes, sometimes it can be quite demanding, especially when several deadlines fall on the same week. To cope with it, I try to break big tasks into smaller daily goals. Taking short breaks, like going for a walk or editing a few photos, also helps me clear my mind and recharge.">▶ 听示范 2</button>
+            <button class="btn copy-btn copy-speak" style="font-size:12px;">复制</button>
+          </div>
+        </div>
+        <div class="speak-body">
+          <p><strong>Q: Do you think your studies are stressful? / How do you deal with stress from studying?</strong></p>
+          <p class="answer-p">Yes, sometimes it can be quite demanding, especially when several deadlines fall on the same week. To cope with it, I try to break big tasks into smaller daily goals. Taking short breaks, like going for a walk or editing a few photos, also helps me clear my mind and recharge.</p>
+          <div class="speak-note">好句带走：demanding（费劲/要求高的，替换 difficult 超自然）、deadlines fall on the same week（好几个截止日期撞同一周，画面感强）、clear my mind（清空大脑）。</div>
+        </div>
+      </div>
+
+      <div class="speak-block">
+        <div class="speak-head">
+          <span class="speak-title">必考 ② Home / Accommodation（住处）</span>
+          <div class="speak-actions">
+            <button class="audio-pill say" data-say="I live in a flat with my family. It’s not huge, but it’s cosy and comfortable, and I have my own room where I keep my computer and camera gear. My room is definitely my favourite spot in the flat because it’s quiet and I can focus on my own things there. The neighbourhood around us is also quite peaceful, with a small park within walking distance.">▶ 听示范</button>
+            <button class="btn copy-btn copy-speak" style="font-size:12px;">复制</button>
+          </div>
+        </div>
+        <div class="speak-body">
+          <p><strong>Q: Do you live in a house or a flat? / Do you like the place where you live?</strong></p>
+          <p class="answer-p">I live in a flat with my family. It’s not huge, but it’s cosy and comfortable, and I have my own room where I keep my computer and camera gear. My room is definitely my favourite spot in the flat because it’s quiet and I can focus on my own things there. The neighbourhood around us is also quite peaceful, with a small park within walking distance.</p>
+          <div class="speak-note">可替换槽位：house（独栋房/别墅）↔ flat / apartment（公寓）；cosy（温馨舒适）是描述房间的黄金形容词。记住实用短语 <strong>within walking distance</strong>（步行可达的距离内）——Part 2 地点题也能用！</div>
+        </div>
+      </div>
+
+      <div class="speak-block">
+        <div class="speak-head">
+          <span class="speak-title">必考 ③ Hometown / The area you live in（家乡）</span>
+          <div class="speak-actions">
+            <button class="audio-pill say" data-say="I come from a lively modern city in southern China. It’s a busy place with a mix of high-rise buildings and nice green parks. What I love most about it is the food and how convenient everything is — you can get almost anywhere easily by metro. The only downside is that summers can get really hot and humid.">▶ 听示范</button>
+            <button class="btn copy-btn copy-speak" style="font-size:12px;">复制</button>
+          </div>
+        </div>
+        <div class="speak-body">
+          <p><strong>Q: Where is your hometown? / What do you like most about it?</strong></p>
+          <p class="answer-p">I come from a lively modern city in southern China. It’s a busy place with a mix of high-rise buildings and nice green parks. What I love most about it is the food and how convenient everything is — you can get almost anywhere easily by metro. The only downside is that summers can get really hot and humid.</p>
+          <div class="speak-note">⚠ 使用方法：上面这段和 🔊 音频都是完整的英文示范。考试时把 <span class="en">a lively modern city in southern China</span> 直接换成你的真实城市（拼音即可，如 <span class="en">I come from Hangzhou, a beautiful city in eastern China.</span>）（如 <span class="en">I come from Hangzhou, a beautiful city in eastern China.</span>）。喜欢程度题可以说优缺点各一点（The only downside is...），显得更真实不像背好的广告词。</div>
+        </div>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">1.4</span>Part 1 其他高频话题速答金句（背熟可整句套进「答-因-例」）</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th style="width:105px;">话题</th><th>自然口语好句（第一句或第二句直接拿来用）</th><th style="width:80px;">听发音</th></tr></thead>
+          <tbody>
+            <tr><td><strong>阅读</strong></td><td class="en">I read mainly online these days — mostly articles or posts about tech and photography, rather than thick paper books, just because it’s way more convenient on my phone or laptop.</td><td><button class="audio-pill say" data-say="I read mainly online these days, mostly articles or posts about tech and photography, rather than thick paper books, just because it’s way more convenient on my phone or laptop.">▶ 听</button></td></tr>
+            <tr><td><strong>音乐</strong></td><td class="en">I listen to music pretty much every day, especially when I’m commuting or editing photos. It really helps me get into the zone and block out background noise.</td><td><button class="audio-pill say" data-say="I listen to music pretty much every day, especially when I’m commuting or editing photos. It really helps me get into the zone and block out background noise.">▶ 听</button></td></tr>
+            <tr><td><strong>运动</strong></td><td class="en">I wouldn’t call myself a hardcore gym-goer, but I do try to stay active, like going for a run or walking around the neighbourhood after sitting in class all day.</td><td><button class="audio-pill say" data-say="I wouldn’t call myself a hardcore gym-goer, but I do try to stay active, like going for a run or walking around the neighbourhood after sitting in class all day.">▶ 听</button></td></tr>
+            <tr><td><strong>购物</strong></td><td class="en">I prefer online shopping for things like electronics or books because I can compare prices easily, but I still like going to physical stores when I want to try clothes on.</td><td><button class="audio-pill say" data-say="I prefer online shopping for things like electronics or books because I can compare prices easily, but I still like going to physical stores when I want to try clothes on.">▶ 听</button></td></tr>
+            <tr><td><strong>手机</strong></td><td class="en">To be honest, I spend quite a lot of time on my phone — mostly messaging friends, checking emails or reading tech news — so I try to put it away when I’m doing homework.</td><td><button class="audio-pill say" data-say="To be honest, I spend quite a lot of time on my phone, mostly messaging friends, checking emails or reading tech news, so I try to put it away when I’m doing homework.">▶ 听</button></td></tr>
+            <tr><td><strong>天气</strong></td><td class="en">My favourite kind of weather is sunny but cool, with a nice breeze, because it’s perfect for being outdoors without sweating too much. I can’t stand super humid days.</td><td><button class="audio-pill say" data-say="My favourite kind of weather is sunny but cool, with a nice breeze, because it’s perfect for being outdoors without sweating too much. I can’t stand super humid days.">▶ 听</button></td></tr>
+            <tr><td><strong>电影</strong></td><td class="en">I enjoy documentaries and light-hearted comedies the most. Documentaries teach me something new about the world, and comedies are great when I just want to switch off my brain.</td><td><button class="audio-pill say" data-say="I enjoy documentaries and light-hearted comedies the most. Documentaries teach me something new about the world, and comedies are great when I just want to switch off my brain.">▶ 听</button></td></tr>
+            <tr><td><strong>假期</strong></td><td class="en">When I have a long holiday, I prefer travelling to a place with nice scenery rather than just staying in bed all day. Exploring a new place always gives me fresh energy.</td><td><button class="audio-pill say" data-say="When I have a long holiday, I prefer travelling to a place with nice scenery rather than just staying in bed all day. Exploring a new place always gives me fresh energy.">▶ 听</button></td></tr>
+            <tr><td><strong>朋友</strong></td><td class="en">I have a small circle of close friends rather than a huge group of acquaintances. I think quality matters more than quantity when it comes to friendship.</td><td><button class="audio-pill say" data-say="I have a small circle of close friends rather than a huge group of acquaintances. I think quality matters more than quantity when it comes to friendship.">▶ 听</button></td></tr>
+            <tr><td><strong>食物</strong></td><td class="en">I love noodles and local street food — they’re tasty, filling and bring back good memories of eating out with my family on weekends.</td><td><button class="audio-pill say" data-say="I love noodles and local street food, they’re tasty, filling and bring back good memories of eating out with my family on weekends.">▶ 听</button></td></tr>
+            <tr><td><strong>礼物</strong></td><td class="en">I like receiving practical gifts that I can actually use, like a nice notebook or camera accessories. It shows that the person really understands what I need.</td><td><button class="audio-pill say" data-say="I like receiving practical gifts that I can actually use, like a nice notebook or camera accessories. It shows that the person really understands what I need.">▶ 听</button></td></tr>
+            <tr><td><strong>公园</strong></td><td class="en">Yes, I think public parks are great, especially in big cities. They give people a green space to jog, chat or just sit on a bench and relax for a while.</td><td><button class="audio-pill say" data-say="Yes, I think public parks are great, especially in big cities. They give people a green space to jog, chat or just sit on a bench and relax for a while.">▶ 听</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- Section 02 -->
+    <section class="chapter" id="sec-2">
+      <div class="ch-head">
+        <span class="ch-num">02</span>
+        <h2 class="ch-title">Part 2 Cue Card · 五大题卡全覆盖</h2>
+        <span class="ch-sub">1 分钟准备 → 独白 1–2 分钟（目标说满 1分40秒–2分钟）</span>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">2.1</span>流程拆解：怎么把 2 分钟稳稳说满，而且不跑题？</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>独白段落</th><th>对应 Cue Card 上的提示</th><th>建议用时</th><th>你要干什么</th></tr></thead>
+          <tbody>
+            <tr><td><strong>开场点题（1–2 句）</strong></td><td>任务主标题 Describe ...</td><td>10–15 秒</td><td>直接说出你要讲的对象（<span class="en">I’d like to talk about...</span>），并一句话给出总体印象</td></tr>
+            <tr><td><strong>背景与描述</strong></td><td>Bullet 1 + Bullet 2</td><td>25–35 秒</td><td>交代时间、地点、人物关系、外观或环境（抓视觉细节：颜色、大小、位置、周围有什么）</td></tr>
+            <tr><td><strong>核心细节/故事</strong></td><td>Bullet 3</td><td>40–50 秒（最长）</td><td>具体经历了什么、做了什么、你看到了什么听到了什么（讲故事或举具体一次经历最撑时长！）</td></tr>
+            <tr><td><strong>原因与感受</strong></td><td>Bullet 4（explain why...）</td><td>25–30 秒</td><td>解释为什么重要/喜欢/难忘，升华一句你的收获或感受，自然收尾</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <span class="callout-title">Part 2 最大的心法：任务卡上的 4 个 bullet points 就是你的天然提纲！</span>
+        很多考生拿到题慌了，满脑子想「我应该用什么高级结构」——其实 Cue Card 已经把提纲替你列好了（You should say: ① 谁/哪里 ② 怎么认识/怎么去 ③ 具体是什么/发生了什么 ④ 为什么喜欢/重要/难忘）。<strong>你只要按顺序挨个把 4 个 bullet 说清楚，每个 bullet 说 3–4 句话，就是一篇 220 词左右、结构清晰的 2 分钟独白！</strong><br>
+        <strong>关于被打断</strong>：考官在旁边计时，到你说了约 2 分钟时会举手或微笑打断你说 <span class="en">Thank you.</span> ——<strong>这是正常控时，绝对不代表你讲得差</strong>！被打断后自然停下来就好。而如果你说不到 1 分钟，考官可能会追问一句 <span class="en">Can you tell me a bit more about that?</span>，这时赶紧再补充一个小细节或小例子多说 20–30 秒。
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">2.2</span>五大题本类别 + 5 篇「一材多用」示范独白</h3>
+      <p class="muted">为了让你直观看到<strong>「一组素材串起所有题卡」</strong>的威力，下面 5 篇独白<strong>故意共享同一组核心素材</strong>（一位带我入门的摄影社老师 + 一台旧微单相机 + 一次难忘的山顶拍日出经历 + 一个我爱去拍照的湿地公园 + 我周末的街拍爱好）。读的时候注意看：人物卡重点讲人，地点卡重点写景，事件卡重点讲经过，物品卡重点讲物品和情感，活动卡重点讲爱好的乐趣——<strong>换的是焦点和结尾扣题，而不是编五个毫不相干的故事</strong>。你可以把摄影换成你的真实爱好（打篮球、弹吉他、编程做项目、画画、骑行都行）套用！</p>
+
+      <!-- Person -->
+      <div class="type-card" id="p2-person">
+        <div class="type-head">
+          <h3 class="type-title">2.3 人物类 <span class="en-sub">Describe a person（敬佩/帮助过你/有趣的亲友老师）</span></h3>
+          <div class="type-meta"><span class="badge">关键词：人名、性格形容词、相处小故事</span><button class="btn copy-btn" data-copy-mono="mono-1">复制独白</button></div>
+        </div>
+        <div class="type-body">
+          <div class="cue-card">
+            <div class="cue-tag">IELTS Speaking · Part 2 Candidate Task Card</div>
+            <div class="cue-main">Describe a person who has taught you something useful or influenced you.</div>
+            <div class="cue-list-label">You should say:</div>
+            <ul class="cue-list"><li>who this person is</li><li>how you know this person</li><li>what this person has taught you</li><li>and explain why this person has influenced you.</li></ul>
+          </div>
+          <div class="tbl-wrap">
+            <table class="tbl">
+              <thead><tr><th style="width:90px;">段落</th><th>人物类骨架（黄色槽位换成你要写的人）</th></tr></thead>
+              <tbody>
+                <tr><td><strong>身份认识</strong></td><td><div class="skeleton-en">The person I’d like to talk about is <span class="slot">[人物身份+称呼]</span>, who is <span class="slot">[和你的关系]</span>. I got to know them when <span class="slot">[初次认识的场景]</span>.</div></td></tr>
+                <tr><td><strong>性格与品质</strong></td><td><div class="skeleton-en">What stands out most about them is their <span class="slot">[性格品质：patient / passionate / easy-going]</span> personality. Whenever <span class="slot">[常见相处情景]</span>, they always <span class="slot">[具体行为表现]</span>.</div></td></tr>
+                <tr><td><strong>教给我什么/一件事</strong></td><td><div class="skeleton-en">One specific thing they taught me was <span class="slot">[技能/道理]</span>. I still remember one time when <span class="slot">[一件真实的小故事：你遇到困惑或尝试新事物]</span>, and they <span class="slot">[对方怎么帮你的细节]</span>.</div></td></tr>
+                <tr><td><strong>为什么有影响</strong></td><td><div class="skeleton-en">I really look up to them because <span class="slot">[精神品质原因]</span>. Thanks to their influence, I have become more <span class="slot">[你自身的变化]</span>.</div></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="speak-block" id="mono-1">
+        <div class="speak-head">
+          <span class="speak-title">人物类示范独白：我的摄影社老师（与物品/地点/事件/爱好卡同源素材）</span>
+          <div class="speak-actions">
+            <div class="wpm-group" data-mono="mono-1">语速
+              <button class="wpm-btn" data-wpm="115">115</button><button class="wpm-btn active" data-wpm="125">125</button><button class="wpm-btn" data-wpm="135">135</button>
+              <span class="dur-badge" data-dur-for="mono-1">计算中</span>
+            </div>
+            <button class="audio-pill speak-mono" data-target="mono-1">▶ 听示范</button>
+            <button class="btn copy-btn copy-mono" style="font-size:12px;">复制独白</button>
+          </div>
+        </div>
+        <div class="speak-body mono-text" id="mono-1-text">
+          <p>I’d like to talk about a person who has really influenced me, and that’s Mr. Chen, the teacher who runs our school photography club. I first got to know him last year when I signed up for an after-school photography workshop, and I’ve looked up to him ever since.</p>
+          <p>What stands out most about Mr. Chen is his patience and his passion for visual storytelling. He never makes you feel silly for asking basic questions. For example, when I first picked up a camera, I was totally confused by manual settings like aperture and shutter speed, and I was always shooting on auto mode. Instead of just giving me the answers, he took me outside on a cloudy afternoon and showed me how to adjust one setting at a time to see what changed in the light.</p>
+          <p>What he has taught me goes beyond just pressing the shutter button. He always tells us that a good photograph is not about having an expensive camera, but about paying attention to ordinary moments that most people walk past. One weekend, I went out with a small second-hand camera he recommended, and I spent two hours just watching how sunlight fell on old street walls.</p>
+          <p>That’s why he has influenced me so much. Before joining his club, I used to rush through everything, but learning photography from him has taught me to slow down and be more observant in everyday life.</p>
+          <div class="speak-note">亮点表达：runs our photography club（负责社团）、look up to（敬佩）、visual storytelling（视觉叙事）、press the shutter button（按下快门，人物/物品通用细节！）、walk past（路过）、slow down and be more observant（慢下来更会观察——结尾扣 why 特别好用）。</div>
+        </div>
+      </div>
+
+      <!-- Place -->
+      <div class="type-card" id="p2-place">
+        <div class="type-head">
+          <h3 class="type-title">2.4 地点类 <span class="en-sub">Describe a place（安静的地方/喜欢去的城市/公园咖啡馆）</span></h3>
+          <div class="type-meta"><span class="badge">关键词：方位距离、五感细节、活动与氛围</span><button class="btn copy-btn" data-copy-mono="mono-2">复制独白</button></div>
+        </div>
+        <div class="type-body">
+          <div class="cue-card">
+            <div class="cue-tag">IELTS Speaking · Part 2 Candidate Task Card</div>
+            <div class="cue-main">Describe a place you like to go to relax or enjoy nature.</div>
+            <div class="cue-list-label">You should say:</div>
+            <ul class="cue-list"><li>where it is</li><li>how you get there and how often you go</li><li>what it is like</li><li>and explain why you like going to this place.</li></ul>
+          </div>
+          <div class="tbl-wrap">
+            <table class="tbl">
+              <thead><tr><th style="width:90px;">段落</th><th>地点类骨架</th></tr></thead>
+              <tbody>
+                <tr><td><strong>位置交通</strong></td><td><div class="skeleton-en">The place I’d like to describe is <span class="slot">[地点名]</span>, which is located in <span class="slot">[方位/区域]</span>. It takes about <span class="slot">[时间]</span> to get there by <span class="slot">[交通方式]</span>, so it’s quite convenient for me.</div></td></tr>
+                <tr><td><strong>环境外观（五感）</strong></td><td><div class="skeleton-en">It’s a <span class="slot">[整体特点]</span> place surrounded by <span class="slot">[树木/水/建筑]</span>. When you walk along <span class="slot">[小径/街道]</span>, you can hear <span class="slot">[声音细节]</span> and see <span class="slot">[视觉细节]</span>.</div></td></tr>
+                <tr><td><strong>我在那里做什么</strong></td><td><div class="skeleton-en">Whenever I visit, I usually <span class="slot">[具体活动 1]</span> or simply <span class="slot">[具体活动 2]</span>. I often go there on <span class="slot">[时间频率]</span>, especially in the late afternoon when <span class="slot">[光线/氛围细节]</span>.</div></td></tr>
+                <tr><td><strong>为什么喜欢</strong></td><td><div class="skeleton-en">The main reason I love this place is its peaceful atmosphere. It’s a great escape from <span class="slot">[城市的嘈杂/学习压力]</span>, and it makes me feel <span class="slot">[感受形容词]</span>.</div></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="speak-block" id="mono-2">
+        <div class="speak-head">
+          <span class="speak-title">地点类示范独白：我爱去的湖边湿地公园（同一组素材换「写景」焦点）</span>
+          <div class="speak-actions">
+            <div class="wpm-group" data-mono="mono-2">语速
+              <button class="wpm-btn" data-wpm="115">115</button><button class="wpm-btn active" data-wpm="125">125</button><button class="wpm-btn" data-wpm="135">135</button>
+              <span class="dur-badge" data-dur-for="mono-2">计算中</span>
+            </div>
+            <button class="audio-pill speak-mono" data-target="mono-2">▶ 听示范</button>
+            <button class="btn copy-btn copy-mono" style="font-size:12px;">复制独白</button>
+          </div>
+        </div>
+        <div class="speak-body mono-text" id="mono-2-text">
+          <p>Well, I’d like to talk about a peaceful wetland park near my neighbourhood, which is probably my favourite place to unwind in the city. It’s located on the eastern edge of the city, not too far from a big lake, and I can get there in about twenty minutes by metro and then a short walk.</p>
+          <p>I try to go there once or twice a month, mostly on Saturday afternoons when the weather is nice. The park itself is really spacious and full of nature. There are long wooden boardwalks stretching over the water, surrounded by tall reeds and willow trees. If you stand still for a minute, all you can hear is the sound of birds and water rippling underneath the bridge — you can barely hear any traffic at all.</p>
+          <p>When I go there, I usually bring my camera along and take a slow walk along the lake. I’m not really chasing rare birds or anything; I just enjoy capturing the reflections on the water or taking close-up shots of plants. Sometimes I just find an empty bench and sit there for half an hour doing absolutely nothing.</p>
+          <p>I love this place so much because it’s a real escape from my busy study schedule and screens. Being surrounded by trees and open water helps me clear my head. Every time I leave the park in the evening, I feel completely refreshed and ready to focus on my work again.</p>
+          <div class="speak-note">亮点表达：unwind（放松）、wooden boardwalks（木栈道——描写公园/湖边极生动）、reeds（芦苇，不会说可换 tall grass）、water rippling（水波荡漾）、a real escape from（远离……的避风港）、clear my head（清空脑袋）。注意写景多用感官细节（you can hear / see），时间立刻充实。</div>
+        </div>
+      </div>
+      <!-- Event -->
+      <div class="type-card" id="p2-event">
+        <div class="type-head">
+          <h3 class="type-title">2.5 事件经历类 <span class="en-sub">Describe an experience（难忘经历/惊喜/挑战/帮助人）</span></h3>
+          <div class="type-meta"><span class="badge red">注意：全程过去时态！</span><button class="btn copy-btn" data-copy-mono="mono-3">复制独白</button></div>
+        </div>
+        <div class="type-body">
+          <div class="cue-card">
+            <div class="cue-tag">IELTS Speaking · Part 2 Candidate Task Card</div>
+            <div class="cue-main">Describe an unforgettable experience you had with other people.</div>
+            <div class="cue-list-label">You should say:</div>
+            <ul class="cue-list"><li>when and where it happened</li><li>who you were with</li><li>what happened during the experience</li><li>and explain why it was unforgettable for you.</li></ul>
+          </div>
+          <div class="tbl-wrap">
+            <table class="tbl">
+              <thead><tr><th style="width:90px;">段落</th><th>事件类骨架（讲故事 STAR：背景→波折→行动→结果感受）</th></tr></thead>
+              <tbody>
+                <tr><td><strong>时间背景</strong></td><td><div class="skeleton-en">I’d like to share an unforgettable experience I had about <span class="slot">[时间：two years ago / last autumn]</span> when I <span class="slot">[去做了什么，用过去式]</span>.</div></td></tr>
+                <tr><td><strong>人物计划</strong></td><td><div class="skeleton-en">It was with <span class="slot">[和谁]</span> at <span class="slot">[在哪里]</span>. Our original plan was to <span class="slot">[原计划做什么]</span>.</div></td></tr>
+                <tr><td><strong>波折与经过</strong></td><td><div class="skeleton-en">However, things didn’t go exactly as planned. At first, <span class="slot">[遇到的小困难或波折]</span>. I felt quite <span class="slot">[当时心情]</span>, so we decided to <span class="slot">[应对行动]</span>.</div></td></tr>
+                <tr><td><strong>结果与为何难忘</strong></td><td><div class="skeleton-en">In the end, <span class="slot">[最后结果/最震撼的瞬间]</span>. I was really <span class="slot">[激动/惊喜/自豪的情绪词]</span>. I’ll never forget it because <span class="slot">[这次经历教会你的事或特殊意义]</span>.</div></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="trap-box"><strong>讲故事第一杀手：时态串了</strong>！讲半年前发生过的事，动词一定记得变过去式（go → went, see → saw, take → took, feel → felt, is → was）。开头说一句 <span class="en">It happened last autumn</span> 等于提醒自己的大脑「接下来全程切过去时频道」。</div>
+        </div>
+      </div>
+
+      <div class="speak-block" id="mono-3">
+        <div class="speak-head">
+          <span class="speak-title">事件类示范独白：凌晨爬山拍日出的经历（留意过去时态与故事波折）</span>
+          <div class="speak-actions">
+            <div class="wpm-group" data-mono="mono-3">语速
+              <button class="wpm-btn" data-wpm="115">115</button><button class="wpm-btn active" data-wpm="125">125</button><button class="wpm-btn" data-wpm="135">135</button>
+              <span class="dur-badge" data-dur-for="mono-3">计算中</span>
+            </div>
+            <button class="audio-pill speak-mono" data-target="mono-3">▶ 听示范</button>
+            <button class="btn copy-btn copy-mono" style="font-size:12px;">复制独白</button>
+          </div>
+        </div>
+        <div class="speak-body mono-text" id="mono-3-text">
+          <p>An unforgettable experience I had was a sunrise hiking trip with three photography club friends last autumn. We chose a mountain about an hour’s drive from our city because the weather forecast promised clear skies.</p>
+          <p>We set off really early — we took a taxi at around half past four in the morning so that we could start hiking up the trail while it was still dark. We brought headlamps and cameras, and at the beginning everyone was excited and chatting loudly. However, about halfway up, the path got quite steep and muddy, and it was much colder than we expected. I was out of breath and my legs felt really heavy, and for a moment I honestly thought about turning back.</p>
+          <p>Fortunately, my friends kept encouraging me. One of them joked that we couldn’t give up after waking up at four o’clock, which made us all laugh. We slowed down and helped each other up the last rocky section, reaching the top just ten minutes before sunrise.</p>
+          <p>The moment I saw the first golden light coming through the sea of clouds, I completely forgot how tired I was. I quickly took out my camera and took dozens of photos, but honestly, even without the camera, that view just took my breath away.</p>
+          <p>I’ll never forget that morning because it taught me that the best views usually come after a bit of effort, and sharing that moment with friends made it twice as special.</p>
+          <div class="speak-note">亮点表达：the weather forecast（天气预报）、set off（出发）、headlamps（头灯——不会说就说 flashlights 手电筒）、out of breath（上气不接下气）、a sea of clouds（云海）、took my breath away（美得令人窒息——惊艳风景万能习语，自然不俗！）。</div>
+        </div>
+      </div>
+
+      <!-- Object -->
+      <div class="type-card" id="p2-object">
+        <div class="type-head">
+          <h3 class="type-title">2.6 物品类 <span class="en-sub">Describe an object（礼物/常用物/老物件/特别的东西）</span></h3>
+          <div class="type-meta"><span class="badge">关键词：外观材质、来历、情感价值</span><button class="btn copy-btn" data-copy-mono="mono-4">复制独白</button></div>
+        </div>
+        <div class="type-body">
+          <div class="cue-card">
+            <div class="cue-tag">IELTS Speaking · Part 2 Candidate Task Card</div>
+            <div class="cue-main">Describe an object you own that is very special or important to you.</div>
+            <div class="cue-list-label">You should say:</div>
+            <ul class="cue-list"><li>what the object is</li><li>when and how you got it</li><li>how often you use it and how</li><li>and explain why it is important to you.</li></ul>
+          </div>
+          <div class="tbl-wrap">
+            <table class="tbl">
+              <thead><tr><th style="width:90px;">段落</th><th>物品类骨架（外观说 3 个具体细节，情感说 1 段故事）</th></tr></thead>
+              <tbody>
+                <tr><td><strong>是什么+来历</strong></td><td><div class="skeleton-en">Something I own that means a lot to me is <span class="slot">[物品名称]</span>. I got it <span class="slot">[时间]</span> as a gift from <span class="slot">[谁送的]</span> / I bought it with <span class="slot">[怎么来的]</span>.</div></td></tr>
+                <tr><td><strong>外观细节</strong></td><td><div class="skeleton-en">It’s a small / compact <span class="slot">[颜色]</span> object made of <span class="slot">[材质：metal / leather / plastic]</span>. It looks <span class="slot">[外观形容词]</span>, and although it has a few scratches on the surface, I think it looks even better with age.</div></td></tr>
+                <tr><td><strong>怎么用</strong></td><td><div class="skeleton-en">I use it almost <span class="slot">[频率]</span>, mainly for <span class="slot">[用途细节]</span>. One thing I really like about using it is <span class="slot">[使用时的独特感受/细节]</span>.</div></td></tr>
+                <tr><td><strong>情感意义</strong></td><td><div class="skeleton-en">Its sentimental value is far more important than its price. It reminds me of <span class="slot">[回忆/重要时刻]</span>, and I would never want to throw it away.</div></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="speak-block" id="mono-4">
+        <div class="speak-head">
+          <span class="speak-title">物品类示范独白：我那台二手微单相机（与人物/地点/事件/爱好共享背景）</span>
+          <div class="speak-actions">
+            <div class="wpm-group" data-mono="mono-4">语速
+              <button class="wpm-btn" data-wpm="115">115</button><button class="wpm-btn active" data-wpm="125">125</button><button class="wpm-btn" data-wpm="135">135</button>
+              <span class="dur-badge" data-dur-for="mono-4">计算中</span>
+            </div>
+            <button class="audio-pill speak-mono" data-target="mono-4">▶ 听示范</button>
+            <button class="btn copy-btn copy-mono" style="font-size:12px;">复制独白</button>
+          </div>
+        </div>
+        <div class="speak-body mono-text" id="mono-4-text">
+          <p>The object I’d like to describe is my mirrorless digital camera, which is probably the thing I treasure most among my personal belongings. I bought it second-hand about a year and a half ago with pocket money I had saved up for months.</p>
+          <p>It’s a compact silver-and-black camera with a small lens attached to it, so it fits easily into my backpack. Because it was second-hand when I bought it, the body already has a couple of tiny scratches on the metal corners, and the grip has slightly worn edges. To be honest, those marks don’t bother me at all — they actually make it feel like it has a bit of history.</p>
+          <p>I carry it with me almost every weekend, and sometimes on school trips as well. Instead of just relying on auto mode, I love adjusting the dials on top to change the exposure and shutter speed myself. Using a real camera makes taking photos feel much more intentional than just quickly tapping a phone screen.</p>
+          <p>The main reason it’s so special to me is its sentimental value. Over the past year, it has recorded hundreds of moments I care about — from school club activities to sunsets by the river. Whenever I look at the photos I took on it, I can remember exactly how I felt that day. It’s more than just a piece of electronics to me; it’s like a little diary of my life.</p>
+          <div class="speak-note">亮点表达：treasure（珍视，作动词很高级）、personal belongings（个人物品）、pocket money（零花钱）、worn edges（磨旧的边角）、intentional（有意图的/用心的，形容认真拍照的对比手机随手拍）、sentimental value（情感价值，物品题必背高分搭配！）。</div>
+        </div>
+      </div>
+
+      <!-- Activity / Hobby / Media -->
+      <div class="type-card" id="p2-activity">
+        <div class="type-head">
+          <h3 class="type-title">2.7 活动、爱好与媒体作品类 <span class="en-sub">Activity / Hobby / Book / Movie / Website</span></h3>
+          <div class="type-meta"><span class="badge">覆盖：爱好、运动、书/电影/节目/网站</span><button class="btn copy-btn" data-copy-mono="mono-5">复制独白</button></div>
+        </div>
+        <div class="type-body">
+          <div class="cue-card">
+            <div class="cue-tag">IELTS Speaking · Part 2 Candidate Task Card</div>
+            <div class="cue-main">Describe an activity you enjoy doing in your free time.</div>
+            <div class="cue-list-label">You should say:</div>
+            <ul class="cue-list"><li>what the activity is</li><li>when and how often you do it</li><li>where and who you usually do it with</li><li>and explain why you enjoy doing it.</li></ul>
+          </div>
+          <div class="tbl-wrap">
+            <table class="tbl">
+              <thead><tr><th style="width:90px;">段落</th><th>活动/爱好骨架（书/电影媒体题替换句见下方提示）</th></tr></thead>
+              <tbody>
+                <tr><td><strong>是什么+怎么开始</strong></td><td><div class="skeleton-en">An activity I really enjoy in my spare time is <span class="slot">[活动名]</span>. I got into it about <span class="slot">[多久前]</span> when <span class="slot">[接触契机]</span>.</div></td></tr>
+                <tr><td><strong>频率与场景</strong></td><td><div class="skeleton-en">I usually do it <span class="slot">[频率，如 once or twice a week]</span>, mostly on <span class="slot">[时间]</span>. Sometimes I go alone, and other times I go with <span class="slot">[伙伴]</span>.</div></td></tr>
+                <tr><td><strong>具体过程细节</strong></td><td><div class="skeleton-en">What I actually do is <span class="slot">[具体做什么，讲一点画面和流程]</span>. It takes a bit of practice at first, but once you get the hang of it, it’s really enjoyable.</div></td></tr>
+                <tr><td><strong>为什么喜欢</strong></td><td><div class="skeleton-en">The best thing about it is that it’s a great way to unwind and take my mind off schoolwork. It makes me feel <span class="slot">[放松/成就感]</span>, and I always feel better afterwards.</div></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small"><strong>如果抽到书 / 电影 / 节目 / 网站题怎么换？</strong>把 ③ 过程段换成：<span class="en">It’s mainly about [一句话剧情或内容梗概，别剧透太多], and the part that impressed me most was [最打动你的一个情节/功能].</span> ④ 喜欢原因写：<span class="en">I would definitely recommend it to people who are interested in [某类话题] because it’s both entertaining and thought-provoking.</span></p>
+        </div>
+      </div>
+
+      <div class="speak-block" id="mono-5">
+        <div class="speak-head">
+          <span class="speak-title">活动类示范独白：业余爱好街头摄影（串题第五篇）</span>
+          <div class="speak-actions">
+            <div class="wpm-group" data-mono="mono-5">语速
+              <button class="wpm-btn" data-wpm="115">115</button><button class="wpm-btn active" data-wpm="125">125</button><button class="wpm-btn" data-wpm="135">135</button>
+              <span class="dur-badge" data-dur-for="mono-5">计算中</span>
+            </div>
+            <button class="audio-pill speak-mono" data-target="mono-5">▶ 听示范</button>
+            <button class="btn copy-btn copy-mono" style="font-size:12px;">复制独白</button>
+          </div>
+        </div>
+        <div class="speak-body mono-text" id="mono-5-text">
+          <p>An activity I really enjoy doing in my free time is street photography. I got into it about two years ago after joining my school’s photography club, and it has become one of my favourite ways to spend a weekend.</p>
+          <p>I try to go out and take photos once or twice a week, usually on Saturday mornings when the streets are waking up and the light is soft. Sometimes I go with a friend who is also into photography, walking around old neighbourhoods with narrow streets and local markets, then comparing our photos over a coffee.</p>
+          <p>What I love about street photography is that there’s no strict plan. I just walk around with my small camera, looking out for interesting shadows on the walls, reflections in shop windows, or a candid moment of someone chatting on the street. Instead of asking people to pose, I try to catch the scene naturally as it happens. Of course, most shots don’t turn out well — maybe twenty out of thirty are blurry — but that one great shot makes it all worth it.</p>
+          <p>The reason I love it is that it forces me to step away from my phone and really look at the world around me. Even a street I’ve walked down a hundred times can look completely different when you pay attention to the light and small details. It relaxes me and gives me a real sense of achievement.</p>
+          <div class="speak-note">亮点表达：narrow streets / local markets（窄街/本地集市，画面感）、candid moment（自然抓拍的瞬间——专业又自然）、ask people to pose（让人摆姿势）、turn out well（结果拍得好不好：The photos didn’t turn out well 照片拍砸了）、a sense of achievement（成就感，超级百搭）。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03 -->
+    <section class="chapter" id="sec-3">
+      <div class="ch-head">
+        <span class="ch-num">03</span>
+        <h2 class="ch-title">万能串题法与 1 分钟笔记法</h2>
+        <span class="ch-sub">50 道 Cue Card 不用写 50 篇稿 · 准备 6 组故事素材就够</span>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">3.1</span>串题黄金纪律：70% 故事保留，30% 换扣题角度</h3>
+      <p class="muted">「串题」是考前最省力的准备方法，但很多人串错了——把同一个故事一字不改地塞给所有题目，结果考官一听「我让你讲一个安静的地方，你怎么讲了 1 分 40 秒你的相机像素？」直接 TR/FC 扣分。</p>
+      <div class="grid-3">
+        <div class="panel" style="padding:14px 16px;">
+          <h4 style="margin-top:0;color:var(--green);">① 第一句点题换说法</h4>
+          <p style="font-size:14px;">第一句必须明确回应题目要求描述的对象（问「人」第一句就点人名，问「地方」第一句就点地名，问「物品」第一句就点物品），不要让考官猜你要讲哪个。</p>
+        </div>
+        <div class="panel" style="padding:14px 16px;">
+          <h4 style="margin-top:0;color:var(--green);">② 篇幅向「题眼」倾斜</h4>
+          <p style="font-size:14px;">题目关心什么（为什么安静？/ 你学到了什么？/ 这件礼物为什么特别？）就把<strong>最多的细节和时间</strong>放在那个 bullet 上，与题眼无关的背景一笔带过。</p>
+        </div>
+        <div class="panel" style="padding:14px 16px;">
+          <h4 style="margin-top:0;color:var(--green);">③ 最后 why 必须正面回答</h4>
+          <p style="font-size:14px;">最后一条 bullet 几乎都是 <span class="en">and explain why...</span>。结尾 3 句要直接解释「为什么安静 / 为什么难忘 / 为什么重要」，不能只用一句万能套话草草带过。</p>
+        </div>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">3.2</span>6 组万能素材块 → 串起所有 Cue Card 题本方向</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th style="width:150px;">核心素材块</th><th>固定不变的故事内核（把它练熟）</th><th>可以串的 Cue Card 题型方向（括号里写重点该强调什么）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>① 一位引路人（老师/长辈/朋友）</strong></td><td>谁、怎么认识的、TA 的耐心或热情、TA 教我/陪我做过的一件事</td><td>人物：敬佩的人、教过你东西的人（讲品质和故事）｜物品：TA 送你的礼物/推荐给你的东西（讲来历）｜经历：和 TA 一起做过的难忘事（讲互动）</td></tr>
+            <tr><td><strong>② 一件陪伴多年的物品（相机/吉他/旧手机/书）</strong></td><td>外观材质、怎么得到的、用了多久、上面留下的痕迹</td><td>物品：特别的礼物、重要物品、常用的东西（全篇重心讲它）｜人物：送你它的人（背景）｜技能：学它的过程中练出的本事（讲学习过程）</td></tr>
+            <tr><td><strong>③ 一次难忘的户外出行（爬山/海边/露营/小镇）</strong></td><td>和谁、什么时候去、路上的一点波折、最美的那个瞬间、心情</td><td>事件：难忘经历、惊喜、挑战（完整讲波折与高潮）｜地点：喜欢去的地方（多写环境景色少写波折）｜照片：一张印象深刻的照片（讲照片里那一瞬间）</td></tr>
+            <tr><td><strong>④ 一项热爱并坚持的爱好（摄影/编程/打球/烹饪）</strong></td><td>怎么入坑的、多久做一次、具体怎么做、从中获得的技能</td><td>活动：业余爱好（全篇讲爱好本身）｜技能：你掌握的一项实用技能（讲从不会到会）｜计划：未来想花更多时间做的事（讲现在的基础+未来目标）</td></tr>
+            <tr><td><strong>⑤ 一个日常放松的城市角落（公园/咖啡馆/图书馆/家的一角）</strong></td><td>位置交通、环境声音气味、常在那里做的事、放松感</td><td>地点：安静的地方、放松处、常去的店（环境+感受）｜人物：和你一起去的人（讲和 TA 在那里的相处）｜习惯：如何解压（讲在这里做什么让你减压）</td></tr>
+            <tr><td><strong>⑥ 一次克服困难/自学的挑战（做项目/考比赛/学编程修 bug）</strong></td><td>遇到什么难题、怎么尝试失败、最后怎么解决的、成就感</td><td>挑战/困难经历（全程讲问题与解决过程）｜成就感事件（侧重成功那刻）｜教你耐心/坚持的人（讲谁在你身边帮你渡过难关）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">提醒：如果你抽到的当季 Cue Card 话题距离你素材太远（比如「描述一条法律」或「描述一种未来的科技发明」），<strong>不要硬套生活小故事</strong>，直接按该题的 4 个 bullet 用常识合理编一个简短真实的设定来回答（Part 2 允许描述想象或合理的虚构内容，考官考的是英语表达，不会核实故事真伪，但<strong>内容要扣题合理</strong>）。</p>
+
+      <h3 class="sec-title"><span class="tag-mark">3.3</span>1 分钟准备笔记怎么写？（只写关键词，不写句子！）</h3>
+      <p class="muted">发下纸笔后，60 秒非常短。很多人忙着在纸上写完整英文句子，结果 1 分钟到了才写了两行半，而且只顾低头写忘了看考官。正确做法是<strong>按 4 个 bullet 分区，每区写 3–5 个英文关键词或词组</strong>，用自己看得懂的缩写和符号：</p>
+      <div class="notes-paper">
+        [开场词] I'd like to talk about...
+        ① <u>wetland park</u> — east, near lake | 20 min metro + walk
+        ② <u>Sat pm</u>, 1–2x/month | wooden boardwalks, reeds + willow trees
+        ③ hear: birds + water (no cars!) / see: reflections on lake
+        &nbsp;&nbsp;&nbsp;&nbsp;do: take photos (camera) → OR sit on bench, relax
+        ④ <u>WHY</u>: escape study + screens → <u>clear head</u> → refreshed &amp; focused!
+      </div>
+      <p class="small">技巧：① 写完每组词时<strong>用手指点着笔记上的关键词慢慢说</strong>，眼睛说完一个词再抬头看考官，<strong>千万别一直低头念笔记</strong>（念笔记语调平、语速快，容易被判背诵！）；② 在 <strong>WHY</strong> 下面画一道粗线提醒自己最后一定要讲为什么；③ 卡壳时低头看一眼纸上的关键词停顿一下自然接上，考官完全允许你边看笔记边讲。</p>
+    </section>
+    <!-- Section 04 -->
+    <section class="chapter" id="sec-4">
+      <div class="ch-head">
+        <span class="ch-num">04</span>
+        <h2 class="ch-title">Part 3 双向讨论 · 六大问法全覆盖</h2>
+        <span class="ch-sub">4–5 分钟 · 考官提社会抽象问题 · 每题答 30–45 秒（4–6 句）</span>
+      </div>
+
+      <div class="callout red">
+        <span class="callout-title">Part 3 最重要的思维切换：把主语从「我（I）」换成「人们 / 社会（people / society）」</span>
+        Part 1 问你的生活，你回答 <span class="en">I like... Because I...</span> 完全正确；但到了 Part 3，考官问的是整个社会现象。比如考官问 <em>Why do people like taking photos?</em> 你不能一直在说「因为我去年爬山拍照……」，而要说 <strong>People nowadays tend to take photos because...</strong> 讨论普遍原因，把自己的经历最多压缩成 1 句小例子（<em>Take myself as an example...</em>）放在最后点缀。<br>
+        <strong>另外，允许诚实承认不了解某个社会问题！</strong>考官问「中国农村老年人的社交习惯」如果你完全不知道，千万别沉默 10 秒，用救场句：<span class="en">To be honest, I don’t have much first-hand experience with that, but based on what I’ve read, I’d guess that...</span>（坦白说我没有一手经验，但据我所读我猜……）考官完全可以接受！
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">4.1</span>观点态度类 <span class="en-sub">Do you think...? / What’s your opinion on...?</span></h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th style="width:90px;">步骤</th><th>口语骨架（直接说出观点，不用写「引言段」！）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>直接表态</strong></td><td><div class="skeleton-en">Well, personally, I think <span class="slot">[明确你的看法]</span>.</div></td></tr>
+            <tr><td><strong>解释原因</strong></td><td><div class="skeleton-en">The main reason is that <span class="slot">[核心原因]</span>, which means <span class="slot">[进一步影响]</span>.</div></td></tr>
+            <tr><td><strong>社会例证</strong></td><td><div class="skeleton-en">We can see this quite clearly in <span class="slot">[现实例子/某类人]</span>, where <span class="slot">[具体表现]</span>.</div></td></tr>
+            <tr><td><strong>补充收束</strong></td><td><div class="skeleton-en">Having said that, <span class="slot">[一个小限定：当然也不能太极端]</span>, so overall I’d say <span class="slot">[总结观点]</span>.</div></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="speak-block">
+        <div class="speak-head"><span class="speak-title">示范 · Do you think people take too many photos these days?</span><div class="speak-actions"><button class="audio-pill say" data-say="Well, in a way, yes, I think people take far more photos than they actually need. The main reason is that smartphones make taking a photo so effortless that we just snap everything without really thinking about it. As a result, most of those pictures just sit in our phones and we rarely look at them again. For example, my phone gallery is full of random screenshots and blurry shots that I probably took in a second and then forgot. Having said that, taking photos is also a nice way to capture memories quickly, so I don’t think it’s necessarily bad — it’s just that we should be a bit more selective.">▶ 听示范回答</button><button class="btn copy-btn copy-speak" style="font-size:12px;">复制</button></div></div>
+        <div class="speak-body"><p class="answer-p">Well, in a way, yes, I think people take far more photos than they actually need. The main reason is that smartphones make taking a photo so effortless that we just snap everything without really thinking about it. As a result, most of those pictures just sit in our phones and we rarely look at them again. For example, my phone gallery is full of random screenshots and blurry shots that I probably took in a second and then forgot. Having said that, taking photos is also a nice way to capture memories quickly, so I don’t think it’s necessarily bad — it’s just that we should be a bit more selective.</p><div class="speak-note">结构：直接表态（In a way, yes 带一点辩证）→ 原因机制（smartphones make it effortless → snap everything）→ 具体画面例子（screenshots and blurry shots）→ Having said that 小让步（不过度极端）→ 落回观点（be more selective）。这就是 30–40 秒漂亮回答的模板！</div></div>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">4.2</span>原因分析类 <span class="en-sub">Why do...? / What causes...?</span></h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th style="width:90px;">步骤</th><th>口语骨架</th></tr></thead>
+          <tbody>
+            <tr><td><strong>概括主因</strong></td><td><div class="skeleton-en">I suppose there are two main reasons behind this. The first is <span class="slot">[原因一]</span>.</div></td></tr>
+            <tr><td><strong>展开因果</strong></td><td><div class="skeleton-en">Because <span class="slot">[具体机制]</span>, people tend to <span class="slot">[因此的行为]</span>.</div></td></tr>
+            <tr><td><strong>第二个原因</strong></td><td><div class="skeleton-en">Another factor is that <span class="slot">[原因二]</span>. For instance, <span class="slot">[社会现象例子]</span>.</div></td></tr>
+            <tr><td><strong>一句话总结</strong></td><td><div class="skeleton-en">So basically, it’s a combination of <span class="slot">[因素A]</span> and <span class="slot">[因素B]</span>.</div></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="speak-block">
+        <div class="speak-head"><span class="speak-title">示范 · Why do so many people choose to live in big cities these days?</span><div class="speak-actions"><button class="audio-pill say" data-say="I suppose there are two main reasons behind this. The first is job and education opportunities. Big cities usually have more companies, better universities and higher salaries, so young people move there hoping to build a better future. Because life in a big city offers more variety and convenience, people also find it easier to enjoy entertainment, good healthcare and different kinds of food. Another factor is that cities have better public transport networks, which makes getting around much faster than in rural areas. So basically, it’s a combination of better career prospects and a more convenient lifestyle.">▶ 听示范回答</button><button class="btn copy-btn copy-speak" style="font-size:12px;">复制</button></div></div>
+        <div class="speak-body"><p class="answer-p">I suppose there are two main reasons behind this. The first is job and education opportunities. Big cities usually have more companies, better universities and higher salaries, so young people move there hoping to build a better future. Because life in a big city offers more variety and convenience, people also find it easier to enjoy entertainment, good healthcare and different kinds of food. Another factor is that cities have better public transport networks, which makes getting around much faster than in rural areas. So basically, it’s a combination of better career prospects and a more convenient lifestyle.</p><div class="speak-note">好句带走：I suppose...（口语里「我想/我觉得」自然变体）、career prospects（职业前景，比 job opportunities 更进阶一点点）、a combination of A and B（A 与 B 的综合作用，原因题收尾万能）。</div></div>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">4.3</span>利弊影响类 <span class="en-sub">Advantages and disadvantages / How does A affect B?</span></h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th style="width:90px;">步骤</th><th>口语骨架</th></tr></thead>
+          <tbody>
+            <tr><td><strong>好处面</strong></td><td><div class="skeleton-en">On the positive side, one big advantage is that <span class="slot">[好处一]</span>. This makes it easier for people to <span class="slot">[便利结果]</span>.</div></td></tr>
+            <tr><td><strong>坏处面</strong></td><td><div class="skeleton-en">On the downside, however, <span class="slot">[坏处一]</span> can be a real problem, especially if <span class="slot">[出问题条件]</span>.</div></td></tr>
+            <tr><td><strong>平衡收尾</strong></td><td><div class="skeleton-en">So I think whether it’s good or bad largely depends on <span class="slot">[取决于什么，如 how we use it / who uses it]</span>.</div></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="speak-block">
+        <div class="speak-head"><span class="speak-title">示范 · What are the advantages and disadvantages of children using smartphones?</span><div class="speak-actions"><button class="audio-pill say" data-say="On the positive side, smartphones can be really helpful for children’s learning because they can look up information quickly and use educational apps. In an emergency, they can also easily contact their parents. On the downside, however, spending too much time on screens can be bad for their eyesight and concentration. Children get distracted easily, especially when games or short videos are designed to keep them hooked for hours. So I think whether smartphones are good or bad for children largely depends on how parents manage screen time and what content children actually consume.">▶ 听示范回答</button><button class="btn copy-btn copy-speak" style="font-size:12px;">复制</button></div></div>
+        <div class="speak-body"><p class="answer-p">On the positive side, smartphones can be really helpful for children’s learning because they can look up information quickly and use educational apps. In an emergency, they can also easily contact their parents. On the downside, however, spending too much time on screens can be bad for their eyesight and concentration. Children get distracted easily, especially when games or short videos are designed to keep them hooked for hours. So I think whether smartphones are good or bad for children largely depends on how parents manage screen time and what content children actually consume.</p><div class="speak-note">好句带走：concentration（注意力，注意拼写）、be designed to keep them hooked（被设计得让人上瘾——解释短视频/游戏机制超级地道！）、depends on how... 平衡收尾（考官喜欢听有思辨的判断，而不是两头空泛）。</div></div>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">4.4</span>比较差异类 <span class="en-sub">What’s the difference between A and B?（男女/老少/城乡/过去现在）</span></h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th style="width:90px;">步骤</th><th>口语骨架</th></tr></thead>
+          <tbody>
+            <tr><td><strong>总述差异</strong></td><td><div class="skeleton-en">Generally speaking, <span class="slot">[群体A]</span> tend to <span class="slot">[特点A]</span>, whereas <span class="slot">[群体B]</span> are more likely to <span class="slot">[特点B]</span>.</div></td></tr>
+            <tr><td><strong>解释原因</strong></td><td><div class="skeleton-en">One reason for this difference is that <span class="slot">[年龄/责任/生活方式差异原因]</span>.</div></td></tr>
+            <tr><td><strong>具体对比</strong></td><td><div class="skeleton-en">For example, while <span class="slot">[A 的典型场景]</span>, you’ll often find <span class="slot">[B 的典型场景]</span>.</div></td></tr>
+            <tr><td><strong>留有余地</strong></td><td><div class="skeleton-en">Of course, that’s just a general trend, and there are always exceptions.</div></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="speak-block">
+        <div class="speak-head"><span class="speak-title">示范 · How do young people and elderly people differ in their free-time activities?</span><div class="speak-actions"><button class="audio-pill say" data-say="Generally speaking, younger people tend to prefer more active or digital activities, like playing video games, scrolling through social media or hanging out at shopping malls with friends. Older people, on the other hand, often enjoy slower and quieter pastimes such as gardening, walking in the park or playing chess. One reason for this difference is energy and lifestyle. Young people still have lots of energy and enjoy trying new trends, while retired people may have more free time and prefer relaxing activities with less physical strain. Of course, that’s just a general trend, and there are always exceptions — I know plenty of older people who love hiking and travelling.">▶ 听示范回答</button><button class="btn copy-btn copy-speak" style="font-size:12px;">复制</button></div></div>
+        <div class="speak-body"><p class="answer-p">Generally speaking, younger people tend to prefer more active or digital activities, like playing video games, scrolling through social media or hanging out at shopping malls with friends. Older people, on the other hand, often enjoy slower and quieter pastimes such as gardening, walking in the park or playing chess. One reason for this difference is energy and lifestyle. Young people still have lots of energy and enjoy trying new trends, while retired people may have more free time and prefer relaxing activities with less physical strain. Of course, that’s just a general trend, and there are always exceptions — I know plenty of older people who love hiking and travelling.</p><div class="speak-note">结构亮点：Generally speaking 和 Of course... exceptions 首尾呼应，体现你在谈<strong>一般性社会规律</strong>而不是刻板绝对化（考官特别喜欢这种客观语气！）；pastimes 是 pastime（消遣活动）复数，替换 activities 避免重复。</div></div>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">4.5</span>未来趋势预测类 <span class="en-sub">How will ... change in the future? / Will ... disappear?</span></h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th style="width:90px;">步骤</th><th>口语骨架（用推测词，别只会 I think it will）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>推测方向</strong></td><td><div class="skeleton-en">It’s hard to predict for sure, but I think in the next <span class="slot">[10 / 20]</span> years, <span class="slot">[总变化趋势]</span> is likely to happen.</div></td></tr>
+            <tr><td><strong>合理推演</strong></td><td><div class="skeleton-en">Given how fast <span class="slot">[科技/社会因素]</span> is developing right now, <span class="slot">[未来具体变化场景]</span>.</div></td></tr>
+            <tr><td><strong>保留另一面</strong></td><td><div class="skeleton-en">That said, I don’t think <span class="slot">[旧事物]</span> will completely disappear, because <span class="slot">[人们仍保留它的原因]</span>.</div></td></tr>
+            <tr><td><strong>总结展望</strong></td><td><div class="skeleton-en">So in the future, we’ll probably see a mix of both — <span class="slot">[新事物] alongside [旧事物]</span>.</div></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="speak-block">
+        <div class="speak-head"><span class="speak-title">示范 · Do you think paper books will disappear in the future?</span><div class="speak-actions"><button class="audio-pill say" data-say="It’s hard to predict for sure, but I don’t think paper books will completely disappear. Given how fast e-readers and audiobooks are developing right now, more people — especially students and commuters — will probably read digitally because it’s cheaper, lighter and saves space. However, paper books still offer a special physical feeling that screens can’t really replace, and many people find it easier to focus on a printed page without pop-up notifications distracting them. So in the future, I think we’ll see a mix of both: e-books for convenience during daily commutes, and paper books for people who truly love collecting and reading slowly at home.">▶ 听示范回答</button><button class="btn copy-btn copy-speak" style="font-size:12px;">复制</button></div></div>
+        <div class="speak-body"><p class="answer-p">It’s hard to predict for sure, but I don’t think paper books will completely disappear. Given how fast e-readers and audiobooks are developing right now, more people — especially students and commuters — will probably read digitally because it’s cheaper, lighter and saves space. However, paper books still offer a special physical feeling that screens can’t really replace, and many people find it easier to focus on a printed page without pop-up notifications distracting them. So in the future, I think we’ll see a mix of both: e-books for convenience during daily commutes, and paper books for people who truly love collecting and reading slowly at home.</p><div class="speak-note">未来题口语标配句：<span class="en">It’s hard to predict for sure, but...</span> 开场（自然且有分寸）；推测语气用 <span class="en">will probably / might / is likely to</span>；「未来是新旧并存」<span class="en">a mix of both</span> 结尾既聪明又好说。</div></div>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">4.6</span>对策建议类 <span class="en-sub">What can governments / schools / individuals do to...?</span></h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th style="width:90px;">步骤</th><th>口语骨架</th></tr></thead>
+          <tbody>
+            <tr><td><strong>政府/机构招</strong></td><td><div class="skeleton-en">One effective step the government could take is to <span class="slot">[政策/投资措施]</span>. If they do this, <span class="slot">[带来的直接改善]</span>.</div></td></tr>
+            <tr><td><strong>个人层面招</strong></td><td><div class="skeleton-en">On an individual level, ordinary people can help by <span class="slot">[个人具体行动：动词 -ing]</span>, such as <span class="slot">[小例子]</span>.</div></td></tr>
+            <tr><td><strong>现实收尾</strong></td><td><div class="skeleton-en">It might take some time to see big results, but if both sides work together, things will definitely improve.</div></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="speak-block">
+        <div class="speak-head"><span class="speak-title">示范 · What can governments do to reduce traffic congestion in big cities?</span><div class="speak-actions"><button class="audio-pill say" data-say="One effective step the government could take is to invest much more in fast and reliable public transport, like subway lines and dedicated bus lanes. If public transport is cheaper and more convenient than driving, people will naturally leave their cars at home. Another thing they could do is charge drivers a fee to enter the busiest parts of the city during rush hour. On an individual level, citizens can help by carpooling with colleagues or cycling for short trips instead of taking a taxi. It might take some time to see big changes, but if the government provides good alternatives and citizens change their habits, congestion can really be reduced.">▶ 听示范回答</button><button class="btn copy-btn copy-speak" style="font-size:12px;">复制</button></div></div>
+        <div class="speak-body"><p class="answer-p">One effective step the government could take is to invest much more in fast and reliable public transport, like subway lines and dedicated bus lanes. If public transport is cheaper and more convenient than driving, people will naturally leave their cars at home. Another thing they could do is charge drivers a fee to enter the busiest parts of the city during rush hour. On an individual level, citizens can help by carpooling with colleagues or cycling for short trips instead of taking a taxi. It might take some time to see big changes, but if the government provides good alternatives and citizens change their habits, congestion can really be reduced.</p><div class="speak-note">亮点表达：reliable（准点可靠的）、dedicated bus lanes（公交专用道）、rush hour（上下班高峰期）、carpooling（拼车）、alternatives（替代方案）。对策题只要做到<strong>措施具体 + 讲清效果（If they do this, ...）</strong>，就比空喊「加强宣传提高意识」强太多！</div></div>
+      </div>
+    </section>
+    <!-- Section 05 -->
+    <section class="chapter" id="sec-5">
+      <div class="ch-head">
+        <span class="ch-num">05</span>
+        <h2 class="ch-title">口语语料库（发音）与发音急救</h2>
+        <span class="ch-sub">全部配 🔊 朗读 · 自然口语搭配，别和书面作文语体混用</span>
+      </div>
+
+      <div class="callout gold">
+        <span class="callout-title">⚠ 刚背完写作词汇的人最容易犯的口语错：「作文腔」</span>
+        你刚复习了写作模板，极容易在口语里冒出 <span class="en">In conclusion, the majority of individuals... Therefore, it is of vital importance</span> —— 这在作文里是好词，<strong>在口语里听起来像在背论文，考官直接判背诵腔压 FC/LR</strong>！口语里人们怎么说话，你就怎么说人话：
+      </div>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th style="color:var(--red);">❌ 书面作文腔（别搬进口语）</th><th style="color:var(--green);">✅ 自然口语表达（大胆用）</th><th style="width:60px;">听口语版</th></tr></thead>
+          <tbody>
+            <tr><td class="en">In conclusion, ...</td><td class="en"><strong>So overall, ... / Basically, ...</strong></td><td><button class="audio-pill say" data-say="So overall, I’d say it’s really worth it.">▶ 听</button></td></tr>
+            <tr><td class="en">Moreover, ... / Furthermore, ...</td><td class="en"><strong>Also, ... / On top of that, ...</strong></td><td><button class="audio-pill say" data-say="On top of that, it’s really convenient.">▶ 听</button></td></tr>
+            <tr><td class="en">Therefore, ... / Consequently, ...</td><td class="en"><strong>So, ... / That’s why ...</strong></td><td><button class="audio-pill say" data-say="That’s why I really enjoy going there.">▶ 听</button></td></tr>
+            <tr><td class="en">The majority of individuals...</td><td class="en"><strong>Most people ...</strong>（口语里 people 完全没问题！）</td><td><button class="audio-pill say" data-say="Most people prefer relaxing at home on weekends.">▶ 听</button></td></tr>
+            <tr><td class="en">Due to the fact that ...</td><td class="en"><strong>Because ...</strong>（自然简短最好）</td><td><button class="audio-pill say" data-say="I prefer taking the metro because it’s much faster.">▶ 听</button></td></tr>
+            <tr><td class="en">I am extremely fond of ...</td><td class="en"><strong>I’m really into ... / I’m a big fan of ...</strong></td><td><button class="audio-pill say" data-say="I’m really into photography and editing photos on my laptop.">▶ 听</button></td></tr>
+            <tr><td class="en">It is widely believed that...</td><td class="en"><strong>A lot of people think that...</strong></td><td><button class="audio-pill say" data-say="A lot of people think that living in cities is stressful.">▶ 听</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="toolbar" id="vocab-toolbar">
+        <div class="tb-row">
+          <div class="tabs" id="vocab-lib-tabs">
+            <button class="tab-btn active" data-lib="desc">人物·地点·物品·经历描述词组 <small></small></button>
+            <button class="tab-btn" data-lib="feel">爱好感受·减压成就感词组 <small></small></button>
+            <button class="tab-btn" data-lib="p3">Part 3 社会讨论词组 <small></small></button>
+            <button class="tab-btn" data-lib="idiom">高分习语包 &amp; 救场过渡句 <small></small></button>
+          </div>
+        </div>
+        <div class="tb-row">
+          <div class="tabs" id="vocab-mode-tabs">
+            <button class="tab-btn active" data-vmode="learn">学习模式</button>
+            <button class="tab-btn" data-vmode="en2zh">看英想中（开口说意思）</button>
+            <button class="tab-btn" data-vmode="zh2en">看中想英（开口练搭配）</button>
+          </div>
+          <label class="tb-label"><input type="checkbox" id="vocab-unmastered-only"> 只看未掌握</label>
+          <div class="stat-line" id="vocab-stats"></div>
+        </div>
+        <div class="tb-row">
+          <input type="text" class="search-input" id="vocab-search" placeholder="搜索英文搭配、中文释义或场景标签…（输入关键词自动跨全部词库搜索）">
+        </div>
+        <div class="tb-row" id="vocab-cat-chips" style="gap:5px;"></div>
+      </div>
+      <div class="vocab-grid" id="vocab-grid"></div>
+
+      <h3 class="sec-title"><span class="tag-mark">5.2</span>发音急救 1：重音与「哑巴字母」（点单词听正确读法）</h3>
+      <p class="small">单词重音放错，是考官听不懂的最大元凶之一。下面这些词在口语题里出场率极高，发音细节一定要对（点击单词旁的 ▶ 试听，右上角可调慢速跟读）：</p>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>单词</th><th>正确重音与发音拆读（大写为重读）</th><th>常见错法（别这么读）</th><th style="width:70px;">试听</th></tr></thead>
+          <tbody>
+            <tr><td class="en"><strong>develop</strong>（发展）</td><td><span class="en">de-VE-lop</span>（重音在中间 VE，v 要咬唇轻触）</td><td class="en">读成 DE-velop</td><td><button class="audio-pill say" data-say="develop. develop.">▶ 听</button></td></tr>
+            <tr><td class="en"><strong>comfortable</strong>（舒服）</td><td><span class="en">COMF-ta-ble</span>（重音最前，实际口语缩成 3 音节读「康夫-tə-bel」）</td><td class="en">逐字读 come-for-table</td><td><button class="audio-pill say" data-say="comfortable. comfortable.">▶ 听</button></td></tr>
+            <tr><td class="en"><strong>interesting</strong>（有趣）</td><td><span class="en">IN-tres-ting</span>（重音最前，中间 e 弱读可省）</td><td class="en">重音放到第三音节</td><td><button class="audio-pill say" data-say="interesting. interesting.">▶ 听</button></td></tr>
+            <tr><td class="en"><strong>photograph</strong> / <strong>photographer</strong></td><td>照片：<span class="en">PHO-to-graph</span>｜摄影师：<span class="en">pho-TO-gra-pher</span>（重音移到 TO！）</td><td class="en">两个词放同一个重音</td><td><button class="audio-pill say" data-say="photograph, photographer.">▶ 听对比</button></td></tr>
+            <tr><td class="en"><strong>government</strong>（政府）</td><td><span class="en">GOV-ern-ment</span>（重音第一音节，末尾 -ment 轻收）</td><td class="en">GO-vern-MENT</td><td><button class="audio-pill say" data-say="government. government.">▶ 听</button></td></tr>
+            <tr><td class="en"><strong>vegetable</strong>（蔬菜）</td><td><span class="en">VEG-ta-ble</span>（重音最前，口语里中间音节很轻）</td><td class="en">拆成四音节 veg-e-ta-ble 重读</td><td><button class="audio-pill say" data-say="vegetable. vegetables.">▶ 听</button></td></tr>
+            <tr><td class="en"><strong>receipt</strong>（收据）</td><td><span class="en">re-CEIPT</span>（重音第二音节，<strong>p 不发音</strong>！）</td><td class="en">把 p 读出来</td><td><button class="audio-pill say" data-say="receipt.">▶ 听</button></td></tr>
+            <tr><td class="en"><strong>Wednesday</strong>（周三）</td><td><span class="en">WENS-day</span>（第一个 d 不发音，读作「Wens」）</td><td class="en">把 wed-nes 分开硬读</td><td><button class="audio-pill say" data-say="Wednesday.">▶ 听</button></td></tr>
+            <tr><td class="en"><strong>debt</strong>（债务）/ <strong>island</strong>（岛）</td><td><span class="en">debt</span> 的 b 不发音（读 det）｜<span class="en">island</span> 的 s 不发音（读 eye-land）</td><td class="en">把 b 和 s 读出来</td><td><button class="audio-pill say" data-say="debt. island.">▶ 听</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">5.3</span>发音急救 2：易混音与「意群停顿」（练出自然英语节奏）</h3>
+      <div class="grid-2">
+        <div class="panel prose" style="padding:14px 18px;">
+          <h4 style="margin-top:0;color:var(--green);">三组高频易混音对比</h4>
+          <ul style="font-size:14px;padding-left:18px;">
+            <li><strong>/θ/ 咬舌 vs /s/</strong>：think（舌尖轻触上下齿间吹气）≠ sink ▶ 点右边听对比 <button class="audio-pill say" data-say="think, sink. three, tree.">▶ 听</button></li>
+            <li><strong>/v/ 咬唇振动 vs /w/ 圆唇</strong>：very（上齿轻咬下唇发声）≠ very 读成 wery（wary/wear）▶ <button class="audio-pill say" data-say="very, very nice, we.">▶ 听</button></li>
+            <li><strong>词尾 -s 和 -ed 别乱加「呃」音</strong>：liked 读成一拍 /laɪkt/（不是「来可-的」两拍）；helps 词尾清辅音连读干净。注意过去式 -ed 在 /t/ /d/ 后才读 /ɪd/（如 wanted），其余大部分情况只收一个轻 /t/ 或 /d/！▶ <button class="audio-pill say" data-say="I liked it. We walked home. It was really wanted.">▶ 听</button></li>
+            <li><strong>beach 长元音提醒</strong>：沙滩 <span class="en">beach</span> 元音一定拉长读 /iː/（类似「biː-ch」），读成短元音 /ɪ/ 会变成另一个粗俗英文词！▶ <button class="audio-pill say" data-say="beach, sheep, ship.">▶ 听 beach / sheep</button></li>
+          </ul>
+        </div>
+        <div class="panel prose" style="padding:14px 18px;">
+          <h4 style="margin-top:0;color:var(--green);">意群停顿（Chunking）：告别「一个字一个字蹦」</h4>
+          <p style="font-size:13.5px;">按<strong>意思小块</strong>说话，小块内连着读，块与块之间轻微换气停顿（0.2 秒左右），语调有起有伏：</p>
+          <p class="en" style="font-size:15.5px;background:var(--bg);padding:8px 10px;border-radius:3px;">I first got to know him / last year / when I signed up / for an after-school workshop. / And I’ve looked up to him / ever since.</p>
+          <p style="margin-bottom:4px;"><button class="audio-pill say" data-say="I first got to know him, last year, when I signed up, for an after-school workshop. And I’ve looked up to him, ever since.">▶ 听带意群停顿的示范</button></p>
+          <p style="font-size:13px;margin-top:6px;">练法：打开右上角「0.85x 慢速」点 ▶ 听上面这段，跟着它的停顿位置<strong>大声模仿两遍</strong>，然后切回 1.0x 常速再来一遍——你会发现听起来像换了个人在说话！</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 06 -->
+    <section class="chapter" id="sec-6">
+      <div class="ch-head">
+        <span class="ch-num">06</span>
+        <h2 class="ch-title">易错点提示与考场救命互动句</h2>
+        <span class="ch-sub">考官也是人，礼貌沟通和清楚表达最重要</span>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">6.1</span>考场救命互动句（遇到这些情况直接照说，绝不尴尬）</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th style="width:170px;">遇到的情况</th><th>直接说出口的礼貌英文（点 ▶ 听语气）</th><th style="width:70px;">试听</th></tr></thead>
+          <tbody>
+            <tr><td><strong>没听清考官刚才问了什么</strong></td><td class="en">Sorry, could you please repeat the question?（视频考：Sorry, the audio cut out for a second — could you repeat that?）</td><td><button class="audio-pill say" data-say="Sorry, could you please repeat the question?">▶ 听</button></td></tr>
+            <tr><td><strong>听清了但不确定意思理解对不对</strong></td><td class="en">Sorry, do you mean why people enjoy it, or how they get started with it?（用选择题方式跟考官确认！）</td><td><button class="audio-pill say" data-say="Sorry, do you mean why people enjoy it, or how they get started with it?">▶ 听</button></td></tr>
+            <tr><td><strong>问题里某个单词听不懂</strong></td><td class="en">Sorry, what does [那个单词] mean? 或 Could you explain what you mean by [单词]?（Part 1/3 都可以礼貌问，考官会换简单词解释！）</td><td><button class="audio-pill say" data-say="Sorry, could you explain what you mean by that word?">▶ 听</button></td></tr>
+            <tr><td><strong>需要 2 秒组织思路（防冷场）</strong></td><td class="en">That’s a good question — let me think for a second. / How can I put it...</td><td><button class="audio-pill say" data-say="That’s a good question, let me think for a second.">▶ 听</button></td></tr>
+            <tr><td><strong>对这个社会话题真的一窍不通</strong></td><td class="en">To be honest, I haven’t thought much about that before, but if I had to guess, I’d say...</td><td><button class="audio-pill say" data-say="To be honest, I haven’t thought much about that before, but if I had to guess, I’d say it’s mostly about convenience.">▶ 听</button></td></tr>
+            <tr><td><strong>嘴瓢说错了想改回来</strong></td><td class="en">Sorry, I mean...（或 Or rather... 接着说正确版本，别停下来道歉 5 秒钟！）</td><td><button class="audio-pill say" data-say="Sorry, I mean, it was last year, not two years ago.">▶ 听</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">最重要的心态：<strong>请求考官重复问题完全不扣分！</strong>官方口语考官培训里明确允许考官重复问题或简化解释问题。怕的是你没听清就瞎猜乱答一通，答得再流利却答非所问。自信说 Sorry, could you repeat that? 比瞎编强一百倍。</p>
+
+      <div class="callout" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:22px;">
+        <div>把下面你最容易犯的毛病挑出来打勾确认：</div>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <strong id="check-progress-text" style="color:var(--green);">0 / 0 已排查</strong>
+          <div class="mini-bar"><i id="check-progress-bar" style="width:0%"></i></div>
+          <button class="btn no-print" id="reset-checks" style="font-size:12px;padding:3px 8px;">重置勾选</button>
+        </div>
+      </div>
+      <div id="checklist-container"></div>
+    </section>
+
+    <!-- Section 07 -->
+    <section class="chapter" id="sec-7">
+      <div class="ch-head">
+        <span class="ch-num">07</span>
+        <h2 class="ch-title">口语冲刺计划与模拟计时器</h2>
+        <span class="ch-sub">按你的口语考试时间对号入座：48 小时内急救 / 笔试后突击</span>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">7.1</span>口语全真模拟计时器（Part 2 准备→独白自动连转！）</h3>
+      <div class="timer-panel">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">
+          <button class="chip active" data-s-timer="p2">Part 2 完整流程：1'00" 准备 → 2'00" 独白</button>
+          <button class="chip" data-s-timer="p1">Part 1 单题：25 秒黄金长度</button>
+          <button class="chip" data-s-timer="p3">Part 3 单题：45 秒展开长度</button>
+          <label class="tb-label" style="margin-left:auto;"><input type="checkbox" id="s-timer-sound" checked> 提示音</label>
+        </div>
+        <div style="display:flex;gap:22px;align-items:center;flex-wrap:wrap;">
+          <div class="timer-digits" id="s-timer-display">01:00</div>
+          <div style="flex:1;min-width:220px;">
+            <div class="timer-phase" id="s-timer-phase">按「开始计时」进入 1 分钟准备（拿张纸和笔放旁边！）</div>
+            <div class="small" id="s-timer-sub">流程：先响铃进入 2 分钟独白倒计时；剩余 1:00 时提示安全线，剩余 20 秒（已说 1分40秒）时提示可收尾。</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;">
+          <button class="btn btn-primary" id="s-timer-start">▶ 开始模拟</button>
+          <button class="btn" id="s-timer-pause">⏸ 暂停</button>
+          <button class="btn" id="s-timer-reset">↺ 重置</button>
+        </div>
+      </div>
+
+      <h3 class="sec-title"><span class="tag-mark">7.2</span>自录自评：口语提分最快的 10 分钟练习法</h3>
+      <div class="callout">
+        <span class="callout-title">光看不练口语一定哑火——必须用嘴说、用手机录下来听回放</span>
+        口语不像阅读写作能靠眼睛看出来。每次练 Part 2 和 Part 3 时，打开你手机的<strong>「语音备忘录」</strong>放在桌上（看不到屏幕波形最好，免得只顾看波形不看题），严格按上面计时器说一遍，录完戴耳机听回放，只给自己挑下面 4 个毛病：
+        <ol style="margin:8px 0 0;padding-left:20px;font-size:14.5px;">
+          <li><strong>时长与填充词</strong>：Part 2 有没有说满 1 分 30 秒以上？一分钟内说了多少次「um... ah... 那个...」？如果超过 8–10 次，用本页的「思考缓冲句」（<span class="en">Well, ... / Actually, ...</span>）代替「呃」。</li>
+          <li><strong>重复词检查</strong>：有没有连续 5 句都在用 <span class="en">good / very / people / so</span>？挑出来换成词库里刚学过的搭配（relaxing / convenient / enjoyable / such as）。</li>
+          <li><strong>时态与人称</strong>：讲过去的事动词有没有变成 -ed？主语是 he/she 谓语有没有忘加 s？</li>
+          <li><strong>声音响亮度与语调</strong>：是不是越说越小声、像蚊子哼？语速是不是快得像赶火车（背诵腔的典型标志）？——<strong>语速放慢 15%，把重点词加重音念响</strong>，立刻显得自信又自然。</li>
+        </ol>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-block">
+          <div class="tl-time">场景 A：如果你的口语考试在 48 小时内（明天 12.26 或后天 12.27）｜约 3 小时核心复习量</div>
+          <div class="tl-title">48 小时口语急救版：只抓必考题 + 串 6 个素材 + 模拟两轮</div>
+          <ul>
+            <li><strong>笔试前（如果口语在笔试后一两天）/ 今天剩余碎片时间（40 分钟）</strong>：把 Part 1 三大必考题（1.3 的 Study / Home / Hometown）用你自己的真实情况改顺嘴，大声念 3 遍并各录一遍音，听到不再像念稿子。再扫一遍 1.4 高频话题速答句。</li>
+            <li><strong>核心 70 分钟 · 准备你的 5 个万能故事</strong>：参照 3.2 表格，在纸上写出<strong>你自己的</strong> 6 个素材块（引路人、旧物品、难忘出行、爱好、放松角落、克服困难经历），每个素材块写 15 个英文关键词（用 3.3 笔记格式）。拿本页计时器的 <strong>Part 2 模式</strong>，从人物、地点、事件、物品、爱好里挑 5 道真题，套你的素材块实战说 5 遍（每次 1 分钟准备 + 2 分钟独白，卡壳就看笔记接着说，不许按暂停重说！）。</li>
+            <li><strong>40 分钟 · Part 3 思维训练</strong>：看第 04 节 6 大问法的<strong>骨架</strong>和示范回答，把 6 个问法对应的逻辑开头背顺（观点用 Well, I think...；原因用 There are two main reasons...；利弊用 On the positive side / On the downside...；对比用 Generally speaking... whereas...；预测用 It’s hard to predict for sure, but...；对策用 One effective step is...）。随机抽 4 道 Part 3 题用计时器 45 秒模式开口练。</li>
+            <li><strong>20 分钟 · 发音热身 + 睡前过一遍</strong>：把 5.2 的重音词表点 ▶ 跟读一遍，练两遍意群停顿长句。睡前把速览弹窗看一眼就睡，不要熬到半夜嗓子哑了。</li>
+          </ul>
+        </div>
+
+        <div class="tl-block">
+          <div class="tl-time">场景 B：如果你的口语安排在笔试（12.26）之后几天（12.27 – 12.31 之间）｜从容突击节奏</div>
+          <div class="tl-title">笔试后口语突击版：笔试一结束就进入口语准备模式</div>
+          <ul>
+            <li><strong>笔试当天（12.26）下午</strong>：彻底放松半天！晚上花 30 分钟翻翻本页的 02 串题素材与 04 Part 3 六大问法，让口语思路在脑子里热热身即可，别为了口语牺牲休息。</li>
+            <li><strong>口语考前倒数第 2 天（约 2.5–3 小时）</strong>：上午主攻 <strong>Part 1</strong>（把 1.2 七种问法和 1.3 三大必考按你的真实经历各练一遍，再用 1.4 的高频话题抽查自己，做到每个小问题 15–20 秒内自然答出 3 句）；下午主攻 <strong>Part 2</strong>（用场景 A 的方法把 6 个素材块关键词写完，拿计时器把人物、地点、事件、物品、爱好五类各完整说一遍，并录其中 2 篇听回放纠错）。</li>
+            <li><strong>口语考前倒数第 1 天（约 2.5 小时）</strong>：上午专攻 <strong>Part 3 六大问法</strong>（拿第 04 节的 6 道示范题脱稿说，不看答案按骨架自己组织语言，每题控制在 40 秒左右；再用 05 节 Part 3 社会讨论词组给答案添彩）。下午做 <strong>2 次完整的 Part 1 + Part 2 + Part 3 全套串联模拟</strong>（可请家人或同学当考官拿题卡随机抽题念给你听，体验被人提问、被突然打断的节奏！找家人当考官哪怕家人听不懂英文只负责念英文题目和按停计时器，都极其有用！）。</li>
+          </ul>
+        </div>
+
+        <div class="tl-block exam-day">
+          <div class="tl-time">口语考试当天（按准考证时段，提前 30–40 分钟到场签到）</div>
+          <div class="tl-title">进候考室与开考后：把嗓子「预热」起来</div>
+          <ul>
+            <li><strong>到场前 20 分钟（路上/场外）</strong>：戴耳机听 2 分钟你自己录的最好的那篇 Part 2 示范（听自己的声音建立自信），小声跟着哼读，让嘴巴提前进入说英语的状态——很多人前 3 个问题紧张，就是因为嘴巴还没「热」起来！</li>
+            <li><strong>候考室里</strong>：不再背新题。喝几口温水润嗓子（少喝冰水），在心里默念：<strong>「跟考官聊天，看考官眼睛（视频考看摄像头），答错改口没事，被打断是好事说明说够了。」</strong></li>
+            <li><strong>Part 1 开场</strong>：考官自我介绍并问身份证信息（Study/Work 或 Hometown 之前一般有一句 <em>Can I see your identification please?</em> 拿出身份证礼貌递过去，微笑说声 <em>Here you go, thank you</em> 即可，自然开始）。</li>
+            <li><strong>Part 2 准备时</strong>：拿到题卡先看大标题圈主语是「人/地/物/事」，四个 bullet 各写 3 个英文关键词（用 3.3 笔记法），开场第一句照着 <em>I’d like to talk about...</em> 说出来。</li>
+            <li><strong>离场时</strong>：考官说 <em>Thank you, that’s the end of the speaking test</em> 时，微笑说一声 <em>Thank you! Have a nice day!</em> 起身离开，出门后绝不和同学讨论刚考了哪题对后面考生答题影响——考完就是满分结束！</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="check-group">
+        <h4 style="margin:0 0 6px;color:var(--green);">考前最后一次自测确认清单</h4>
+        <ul class="check-list" id="final-exam-check"></ul>
+      </div>
+    </section>
+
+    <footer>
+      <div>IELTS Speaking Field Manual · 覆盖 Part 1 / Part 2 / Part 3 全部题型与问法 · 数据仅保存在本机浏览器</div>
+      <div>发音示例由浏览器 Web Speech API 朗读（在线语音效果最佳） · 与笔试三件套配套使用</div>
+    </footer>
+  </main>
+</div>
+
+<dialog id="cheat-dialog">
+  <div class="cheat-head">
+    <h3>⚡ 口语考场速览卡（进候考室只看这一屏）</h3>
+    <button class="btn" id="close-cheat" style="background:transparent;color:inherit;border-color:rgba(255,255,255,.4);">关闭 ESC</button>
+  </div>
+  <div class="cheat-body">
+    <div class="grid-2">
+      <div>
+        <h4>① 三部分长度与黄金口诀</h4>
+        <ul>
+          <li><strong>Part 1</strong>：每题 15–25 秒，<strong>答-因-例 3 句</strong>（Yes, I’m really into... because... For example...）。问 prefer 直接选一个！</li>
+          <li><strong>Part 2</strong>：1 分钟写<strong>关键词</strong>（别写句子）；按卡上 4 个 bullet 顺序说；独白目标 <strong>1分40秒–2分钟</strong>；被打断是考官控时不是嫌弃！</li>
+          <li><strong>Part 3</strong>：每题 30–45 秒（4–6 句），主语换成 <strong>People / Society</strong> 少讲「我」；观点 → 原因 → 例子/平衡收尾。</li>
+          <li><strong>必考题热身</strong>：Study / Work、Home、Hometown 开场几乎必问，声音大一点、微笑、看考官！</li>
+        </ul>
+        <h4>② Part 3 六问法第一句怎么开</h4>
+        <ul>
+          <li><strong>观点</strong> Well, personally, I think...</li>
+          <li><strong>原因</strong> I suppose there are two main reasons...</li>
+          <li><strong>利弊</strong> On the positive side... On the downside...</li>
+          <li><strong>比较</strong> Generally speaking, A tends to..., whereas B...</li>
+          <li><strong>预测</strong> It’s hard to predict for sure, but...</li>
+          <li><strong>对策</strong> One effective step the government could take is to...</li>
+        </ul>
+      </div>
+      <div>
+        <h4>③ 救命互动句（背熟这 4 句不慌场）</h4>
+        <ul>
+          <li><strong>没听清</strong>：Sorry, could you please repeat the question?</li>
+          <li><strong>确认意思</strong>：Sorry, do you mean...?</li>
+          <li><strong>没听懂单词</strong>：Could you explain what you mean by [word]?</li>
+          <li><strong>争取 2 秒思考</strong>：That’s a good question — let me think for a second.</li>
+          <li><strong>不知道答案</strong>：To be honest, I haven’t thought about that before, but if I had to guess, I’d say...</li>
+          <li><strong>说错了改口</strong>：Sorry, I mean...（直接接着讲下一句，别道歉半天）</li>
+        </ul>
+        <h4>④ 发音与流利度自检</h4>
+        <ul>
+          <li>单词重音别放错（de-VE-lop, COMF-ta-ble, IN-tres-ting, pho-TO-gra-pher）</li>
+          <li>过去式讲过去故事时态要一致（was, went, took, saw, felt）</li>
+          <li><strong>不要背作文腔</strong>：别说 In conclusion / Moreover / Due to the fact that，说 So overall / Also / Because！</li>
+          <li>语速放慢一点点，把重读词念响，有自然停顿（意群停顿）！</li>
+          <li><strong>证件与到场</strong>：带身份证/护照，提前 <strong>30–40 分钟</strong>到场签到拍照！</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout" style="margin-bottom:0;"><strong>考场定心丸</strong>：考官不是来挑你毛病的敌人，而是一个想听你说话的正常人。流利自然有交流感 &gt; 背出一堆你不懂的大词。祝开口自信，口语稳稳上分！</div>
+  </div>
+</dialog>
+
+<script>
+// 口语词库：格式 [英文搭配/句子, 类型标签, 中文意思, 英文例句（点例句按钮朗读）, 使用提示]
+const DESC_CATS = [
+  { id: 'd-people', name: '① 描述人物性格与关系（人物题 & Part 1 朋友家人）', words: [
+    ['look up to sb.', '动词短语', '敬佩、仰慕某人', 'I really look up to my English teacher because she’s so inspiring.', 'look up to = 尊敬敬佩（比 respect 更口语自然）'],
+    ['easy-going', '形容词', '随和的；好相处的', 'My best friend is super easy-going, so it’s never awkward hanging out with her.', '口语常读 /ˈiːzi ˈɡəʊɪŋ/，重音在 easy'],
+    ['down-to-earth', '形容词', '踏实接地气、不装的人', 'Even though he’s really successful, he’s actually very down-to-earth.', '夸人谦虚真实的黄金词'],
+    ['a great sense of humour', '名词短语', '很有幽默感', 'She has a great sense of humour and always makes people laugh.', '口语说 have a good / great sense of humour'],
+    ['patient and supportive', '形容词组', '有耐心又给予支持的（老师/家长）', 'My parents are really patient and supportive whenever I face difficulties.', 'supportive 表示「给予支持的」，形容家人老师很贴切'],
+    ['open-minded', '形容词', '思想开明、愿意接受新事物的', 'People in big cities tend to be more open-minded towards new ideas.', '反义 narrow-minded 思想狭隘'],
+    ['hard-working and dedicated', '形容词组', '勤奋又敬业的', 'He is hard-working and dedicated to his students.', 'be dedicated to 致力于……'],
+    ['get along well with sb.', '动词短语', '与某人相处得很好', 'I get along really well with my classmates and roommates.', '美式也作 get on well with（英式常用 get on）'],
+    ['keep in touch with sb.', '动词短语', '与某人保持联系', 'Even after graduation, we still keep in touch with each other online.', '保持联系经典短语，友情题必用'],
+    ['have a lot in common', '动词短语', '有很多共同点', 'We became close friends because we have a lot in common, especially our love of music.', 'have sth. in common 有共同点'],
+    ['a role model for sb.', '名词短语', '某人的榜样', 'My grandfather has always been a role model for me.', '榜样 role model'],
+    ['bring out the best in me', '动词短语', '激发出我最好的一面', 'Being around positive friends brings out the best in me.', '非常加分且有深度的地道搭配'],
+    ['warm-hearted and generous', '形容词组', '热心肠又大方的', 'Our neighbour is a warm-hearted and generous person who often helps us.', '形容友好邻居/长辈很贴'],
+    ['acquaintance vs close friend', '对比词组', '点头之交 vs 亲密好友', 'He’s more of an acquaintance than a close friend, to be honest.', 'acquaintance /əˈkweɪntəns/ 熟人（重音 quain）']
+  ]},
+  { id: 'd-place', name: '② 描述地点环境与氛围（地点题 & 地图题场景）', words: [
+    ['breathtaking scenery', '名词短语', '令人叹为观止的美景', 'The mountain offered breathtaking scenery that I’ll never forget.', 'breathtaking = 美得惊人的'],
+    ['within walking distance', '介词短语', '步行即可到达的距离内', 'It’s a lovely café within walking distance of my home.', '超高频地点实用短语'],
+    ['a peaceful and quiet atmosphere', '名词短语', '宁静祥和的氛围', 'The library has a peaceful and quiet atmosphere where I can really focus.', 'atmosphere 拼写 at-mos-phere（ph 读 /f/）'],
+    ['bustling and vibrant', '形容词组', '熙熙攘攘、充满活力的（城市/街区）', 'I love the bustling and vibrant atmosphere of the city centre.', 'bustling 热闹的；bustling streets 闹市街道'],
+    ['get away from the hustle and bustle', '动词短语', '逃离城市的喧嚣繁忙', 'Sometimes I just want to get away from the hustle and bustle of city life.', 'the hustle and bustle 喧嚣忙碌（地道固定搭配）'],
+    ['surrounded by nature', '过去分词短语', '被大自然环绕', 'It’s a small wooden cabin surrounded by trees and mountains.', 'be surrounded by 被……包围'],
+    ['a hidden gem', '名词短语', '鲜为人知的好去处/宝藏地（小众宝藏）', 'That little coffee shop is a real hidden gem in our neighbourhood.', '隐藏宝石 = 宝藏小店，口语考官听到会眼前一亮！'],
+    ['off the beaten track', '介词短语', '偏离常规旅游路线的、冷门的', 'We found a quiet little beach that was a bit off the beaten track.', 'beaten track 常走的路；小众不挤地点高分习语'],
+    ['well-preserved old buildings', '名词短语', '保存完好的老建筑', 'The old town is famous for its well-preserved old buildings.', 'preserve 保护保存，加 -ed 作形容词'],
+    ['modern facilities', '名词短语', '现代化的设施', 'The gym has modern facilities and clean changing rooms.', 'facility 常用复数 facilities'],
+    ['scenic views', '名词短语', '优美的风景视野', 'The top floor restaurant has amazing scenic views of the river.', 'scenic 风景优美的'],
+    ['convenient public transport', '名词短语', '便利的公共交通', 'It’s easy to get around because the area has convenient public transport.', 'convenient 拼写 con-ve-ni-ent（n 后面是 ient）'],
+    ['plenty of greenery', '名词短语', '郁郁葱葱的大量绿植', 'The neighbourhood has plenty of greenery and open space.', 'greenery（绿色植物景观，不可数）'],
+    ['a relaxing spot to hang out', '名词短语', '一个适合放松闲逛的地方', 'It’s a nice spot to hang out with friends and chat over coffee.', 'hang out 闲逛聚会，口语最爱']
+  ]},
+  { id: 'd-thing', name: '③ 描述物品外观、实用与意义（物品题/礼物题）', words: [
+    ['compact and lightweight', '形容词组', '小巧轻便的', 'This laptop is compact and lightweight, so I can carry it everywhere.', '描述电子产品、背包、相机神器'],
+    ['made of durable material', '动词短语', '由耐用的材质制成', 'The backpack is made of durable material so it can last for years.', 'durable 耐用持久的'],
+    ['easy to carry around', '形容词短语', '便于随身携带', 'It’s really light and easy to carry around on trips.', 'carry around 随身带着'],
+    ['a bit worn out / a few scratches', '形容词组', '有点旧了/磨损了 / 几道小划痕', 'It’s a bit worn out and has a few scratches on the corners, but it still works perfectly.', '划痕 scratches；旧物感细节让故事更真实'],
+    ['second-hand but in good condition', '形容词组', '二手但成色很好', 'I bought it second-hand, but it’s still in really good condition.', 'in good condition 状态良好（固定搭配）'],
+    ['user-friendly design', '名词短语', '对用户友好的设计（好用易上手）', 'What attracts me most is its user-friendly design and simple interface.', 'user-friendly 好用的/界面友好的'],
+    ['sentimental value', '名词短语', '情感价值（无法用金钱衡量）', 'It’s not expensive, but it has huge sentimental value to me.', '物品题灵魂词组！sentimental 感性的/怀旧的'],
+    ['hold special memories', '动词短语', '承载着特殊的回忆', 'This old scarf holds special memories of my trip with my family.', 'hold memories 承载回忆'],
+    ['remind sb. of sth.', '动词短语', '让某人想起某事/某物', 'Looking at this photo reminds me of the summer holidays we spent together.', 'remind me of... 提醒我想起（超百搭）'],
+    ['come in handy', '动词短语', '派得上用场；很实用', 'A good power bank always comes in handy when you’re travelling.', 'come in handy 英语口语高频地道短语'],
+    ['serve its purpose well', '动词短语', '很好达到它的用途', 'Although it’s simple, it serves its purpose really well.', '达到目的用途'],
+    ['practical and handy', '形容词组', '实用又顺手', 'I prefer practical and handy gifts over decorative ones.', '实用主义讲礼物好写'],
+    ['last for years', '动词短语', '能用很多年', 'This leather wallet is really well made and can last for years.', '耐用持久说法'],
+    ['replaceable vs irreplaceable', '对比词组', '可替代的 vs 不可替代的', 'Money can buy a new phone, but the memories in it are irreplaceable.', 'irreplaceable 不可替代的（情感升华句可用）']
+  ]},
+  { id: 'd-event', name: '④ 描述事件波折、转折与结果（经历题/挑战题）', words: [
+    ['an unforgettable experience', '名词短语', '一次难忘的经历', 'Winning the competition was an unforgettable experience for me.', 'unforgettable 拼写 un-for-get-table（双 t！forget 加 able 双写 t）'],
+    ['it left a deep impression on me', '句型短语', '它给我留下了深刻的印象', 'The kindness of those strangers left a deep impression on me.', 'leave an impression on sb. 给某人留下印象'],
+    ['things didn’t go as planned', '句型', '事情并没有按计划进行（讲波折必用）', 'Halfway through the trip, things didn’t go as planned because of heavy rain.', '开头讲意外转折的万能句'],
+    ['run into unexpected trouble', '动词短语', '遇到意想不到的麻烦', 'We ran into some unexpected trouble on our way to the airport.', 'run into = 遭遇/偶然遇到（过去式 ran into）'],
+    ['to my surprise / to my delight', '介词短语', '令我惊讶的是 / 令我开心的是', 'To my surprise, everyone clapped and cheered for me.', '句首加逗号：To my surprise, ...'],
+    ['encourage each other to keep going', '动词短语', '互相鼓励坚持下去', 'We encouraged each other to keep going even though we were exhausted.', 'exhausted 精疲力尽的'],
+    ['give up halfway', '动词短语', '半途而废', 'I really wanted to give up halfway, but my friends talked me out of it.', 'talk sb. out of doing 劝某人别做'],
+    ['overcome difficulties together', '动词短语', '一起克服困难', 'We worked as a team to overcome difficulties together.', '克服 overcome 过去式 overcame'],
+    ['it turned out to be a blessing in disguise', '句型', '结果证明是因祸得福', 'Missing that bus turned out to be a blessing in disguise.', '塞翁失马焉知非福的地道说法（用在意外好事结尾超妙）'],
+    ['in the end / eventually', '副词短语', '最终；最后（收束故事）', 'In the end, everything worked out fine.', '故事段收尾衔接词'],
+    ['a sense of relief', '名词短语', '松了一口气的感觉', 'When I finished my speech, I felt a huge sense of relief.', '松一口气 relief（注意不是 believe 的拼写）'],
+    ['it was worth all the effort', '句型', '所有的努力都值了', 'Seeing the smile on her face made me feel it was worth all the effort.', '值得 all the effort'],
+    ['break the ice', '动词短语', '打破尴尬气氛、破冰', 'A simple joke helped break the ice between us at the party.', '破冰固定短语'],
+    ['look back on sth.', '动词短语', '回顾往事', 'Now when I look back on that experience, I’m really grateful for it.', 'look back on 回忆过往']
+  ]}
+];
+
+const FEEL_CATS = [
+  { id: 'f-relax', name: '① 放松减压与心流状态（爱好/休息/假期通用）', words: [
+    ['unwind after a long day', '动词短语', '漫长一天后彻底放松', 'Reading a good book is my favourite way to unwind after a long day.', 'unwind 放松解压，比 relax 更地道书面一点但仍自然'],
+    ['recharge my batteries', '习语', '给自己充电、恢复精力', 'Weekend trips help me recharge my batteries for the new week ahead.', '电池充电比喻恢复精力，考官听了舒服'],
+    ['clear my mind', '动词短语', '清空大脑杂念', 'Going for a walk in the park helps me clear my mind.', '清空杂念冥想散步必用'],
+    ['take my mind off things', '动词短语', '让我暂时忘掉烦恼/功课', 'Music is a great way to take my mind off school stress.', '把心思从某事上挪开'],
+    ['escape from daily routine', '动词短语', '逃离一成不变的日常生活', 'Travelling allows me to escape from my daily routine and see new things.', '单调日常 daily routine'],
+    ['relieve stress and tension', '动词短语', '缓解压力与紧张', 'Regular exercise is a proven way to relieve stress and tension.', 'relieve 缓解（拼写 r-e-l-i-e-v-e）'],
+    ['switch off and relax', '动词短语', '放空大脑彻底放松', 'At weekends, I like to switch off completely and not think about homework.', 'switch off 像关电器一样关掉大脑，口语超生动'],
+    ['find inner peace', '动词短语', '找到内心的平静', 'Sitting quietly by the lake helps me find a sense of inner peace.', 'inner peace 内心平静'],
+    ['get into the zone', '习语', '进入全神贯注的心流状态', 'When I start editing photos, I often get into the zone and forget the time.', '进入状态/心流专用口语说法'],
+    ['lose track of time', '动词短语', '忘记时间流逝', 'When I’m reading a great book, I often lose track of time.', '投入做某事的黄金表达'],
+    ['kill time', '动词短语', '消磨打发时间', 'I usually listen to podcasts or music to kill time on the metro.', 'kill time 打发无聊时间（不贬义）'],
+    ['have a breather', '名词短语', '稍作休息喘口气', 'Let’s take a break and have a breather before we continue.', 'breather 喘息休息'],
+    ['let my hair down', '习语', '彻底放松玩乐一下', 'After the exams finish, I’m looking forward to letting my hair down.', '男女都能用，表示尽情放松享受'],
+    ['a stress reliever', '名词短语', '减压神器/解压方式', 'For me, gardening is a great stress reliever.', 'reliever 缓解剂']
+  ]},
+  { id: 'f-passion', name: '② 兴趣、尝试与成长收获', words: [
+    ['be really into sth.', '动词短语', '非常喜欢某事物', 'Lately I’ve been really into urban photography.', '口语表示喜欢最自然表达（替换 like）'],
+    ['have a real passion for...', '动词短语', '对……怀有真正的热情', 'She has a real passion for music and practises piano every day.', '热情 passion for'],
+    ['pick up a new hobby', '动词短语', '开始培养一个新爱好', 'During the summer holiday, I picked up a new hobby of painting.', 'pick up a hobby 开始业余爱好（固定搭配）'],
+    ['try my hand at sth.', '习语短语', '尝试做某事（尤指新技能）', 'Last year I decided to try my hand at baking bread.', 'try one’s hand at 尝试练手'],
+    ['get hooked on sth.', '习语', '对某事上瘾着迷', 'Once I started playing badminton, I got hooked on it.', '对…上瘾 hooked on（口语地道）'],
+    ['get the hang of it', '习语', '掌握窍门、上手了', 'Driving a manual car is hard at first, but you’ll soon get the hang of it.', '掌握技巧 get the hang of'],
+    ['stick with it', '动词短语', '坚持下去不放弃', 'Learning a language is tough, but if you stick with it, you’ll see progress.', '坚持 stick with sth.'],
+    ['step out of my comfort zone', '动词短语', '走出自己的舒适区', 'Giving a presentation in English forced me to step out of my comfort zone.', 'comfort zone 舒适区（写作口语都好用）'],
+    ['broaden my horizons', '动词短语', '开阔我的眼界', 'Travelling abroad really helped broaden my horizons.', '开阔眼界 broaden horizons'],
+    ['gain a sense of achievement', '动词短语', '获得成就感', 'Finishing a difficult project gives me a strong sense of achievement.', '成就感 sense of achievement'],
+    ['boost my confidence', '动词短语', '增强我的自信心', 'Doing well in the contest really boosted my confidence.', '增强自信 boost confidence'],
+    ['push myself to improve', '动词短语', '逼自己不断进步', 'Competing with others pushes me to improve my skills.', '自我突破 push oneself'],
+    ['open up new opportunities', '动词短语', '打开新的机会大门', 'Learning coding has opened up many new opportunities for me.', '开辟机会'],
+    ['teach me valuable life lessons', '动词短语', '教会我宝贵的人生道理', 'Team sports teach me valuable life lessons about cooperation.', '人生道理 life lessons']
+  ]},
+  { id: 'f-emotion', name: '③ 正面情绪、惊喜与开心表达', words: [
+    ['be over the moon', '习语', '开心得不得了；欣喜若狂', 'I was over the moon when I heard I had won the first prize.', '比 very happy 出彩的开心词，别每篇都用'],
+    ['feel thrilled (about...)', '形容词', '感到无比激动兴奋的', 'We were thrilled to hear that we had made it to the final.', 'thrilled 比 happy 情绪强度高得多'],
+    ['be on top of the world', '习语', '感觉世界尽在脚下、开心至极', 'Reaching the summit made me feel like I was on top of the world.', '登顶或成功时刻用很贴切'],
+    ['be blown away by...', '习语', '被……深深震撼惊艳到', 'I was completely blown away by the special effects of the movie.', 'impressed 升级版：惊艳震撼'],
+    ['a pleasant surprise', '名词短语', '一个惊喜', 'It was such a pleasant surprise to run into an old friend there.', '意外惊喜 run into 偶遇'],
+    ['cheer me up', '动词短语', '让我振作开心起来', 'Whenever I feel down, talking to my best friend cheers me up.', '情绪低落 feel down；让振作 cheer up'],
+    ['brighten my day', '动词短语', '点亮我的一天、让我心情大好', 'A small compliment from a friend can really brighten my day.', '日常小确幸表达'],
+    ['be proud of myself', '形容词短语', '为自己感到骄傲', 'I felt really proud of myself for finishing the marathon.', '自豪 proud of'],
+    ['have a blast', '习语', '玩得特别开心痛快', 'We had a blast at the music festival last weekend.', '比 have a good time 更地道的「玩嗨了」'],
+    ['enjoy every minute of it', '动词短语', '享受其中的每一分钟', 'Although the journey was tiring, I enjoyed every minute of it.', 'enjoy every minute 满分享受'],
+    ['burst into laughter', '动词短语', '突然大笑起来', 'We all burst into laughter when he told that funny story.', '捧腹大笑画面感强'],
+    ['feel grateful for...', '形容词短语', '对……心怀感激', 'I feel really grateful for all the support my friends gave me.', '感恩感激 grateful（grate-ful 只有一个 t）'],
+    ['feel content and satisfied', '形容词组', '感到满足与知足', 'Doing something I love makes me feel content and satisfied.', '知足 content /kənˈtent/（重音第二音节！）'],
+    ['put a smile on my face', '动词短语', '让我露出笑容', 'Just thinking about that trip puts a smile on my face.', '画面温暖自然']
+  ]}
+];
+
+const P3_CATS = [
+  { id: 'p3-trend', name: '① 社会生活方式与人口趋势', words: [
+    ['an ageing population', '名词短语', '人口老龄化', 'Many countries have to deal with the challenges of an ageing population.', '养老话题核心短语'],
+    ['a fast-paced lifestyle', '名词短语', '快节奏的生活方式', 'A fast-paced lifestyle often leaves people with little time to rest.', '快节奏 fast-paced（连字符）'],
+    ['maintain a work-life balance', '动词短语', '保持工作与生活的平衡', 'It is getting harder for young workers to maintain a healthy work-life balance.', '工作与生活平衡'],
+    ['keep up with the pace of modern life', '动词短语', '跟上现代生活的节奏', 'Some elderly people find it hard to keep up with the pace of modern life.', '跟上节奏 keep up with'],
+    ['rising cost of living', '名词短语', '不断上涨的生活成本', 'The rising cost of living forces many young people to move back in with their parents.', '生活成本 living costs / cost of living'],
+    ['social pressure and competition', '名词短语', '社会压力与竞争', 'Young people today face huge social pressure and competition in the job market.', '内卷竞争 pressure 与 competition'],
+    ['bridge the generation gap', '动词短语', '弥合代沟', 'Spending more quality time together can bridge the generation gap.', '代沟 generation gap'],
+    ['change people’s habits and routines', '动词短语', '改变人们的习惯与日常作息', 'Technology has completely changed people’s daily routines over the past decade.', '日常习惯 routines'],
+    ['quality of life', '名词短语', '生活质量（区别于 quantity 数量）', 'Green parks and clean air greatly improve residents’ quality of life.', '质量 quality 拼写 q-u-a-l-i-t-y'],
+    ['material wealth vs happiness', '对比短语', '物质财富与幸福感', 'Many people realise that material wealth does not necessarily bring happiness.', '物质 wealth 富裕'],
+    ['a shift in public attitudes', '名词短语', '公众观念态度的转变', 'There has been a clear shift in public attitudes towards online shopping.', 'shift 转变（名词）'],
+    ['short-term convenience vs long-term harm', '对比短语', '短期便利与长期伤害', 'Using disposable plastic brings short-term convenience but causes long-term harm to the environment.', '一次性用品 disposable（可用一次就扔的）'],
+    ['social interaction in real life', '名词短语', '现实中的真实社交互动', 'People need face-to-face social interaction in real life to feel connected.', 'face-to-face 面对面的'],
+    ['create a sense of community', '动词短语', '营造社区归属感/凝聚力', 'Community events help create a strong sense of community among neighbours.', '社区归属感'],
+    ['peer pressure among teenagers', '名词短语', '同龄人给青少年的压力', 'Peer pressure can influence teenagers to follow fashion trends.', '同伴压力 peer pressure']
+  ]},
+  { id: 'p3-tech-gov', name: '② 科技、政府政策与社会公平', words: [
+    ['rely heavily on technology', '动词短语', '严重依赖科技', 'Modern society has become increasingly reliant on digital technology.', '形容词 reliant on 依赖的'],
+    ['the digital divide', '名词短语', '数字鸿沟（懂科技的人与不懂的人差距）', 'Governments should help narrow the digital divide between urban and rural areas.', '数字鸿沟 digital divide'],
+    ['replace manual labour with machines', '动词短语', '用机器取代体力人工', 'Automation can replace manual labour with machines in factories.', '人工 manual labour'],
+    ['pose a threat to traditional jobs', '动词短语', '对传统岗位构成威胁', 'Artificial intelligence poses a threat to certain repetitive jobs.', '威胁 pose a threat to'],
+    ['allocate public resources fairly', '动词短语', '公平分配公共资源', 'It is essential for governments to allocate public resources fairly.', '分配 allocate'],
+    ['introduce stricter regulations', '动词短语', '出台更严格的监管规定', 'Governments should introduce stricter regulations on online privacy.', '监管规定 regulations'],
+    ['raise public awareness of...', '动词短语', '提高公众对……的意识', 'Campaigns help raise public awareness of healthy eating.', '意识 awareness of'],
+    ['provide equal access to education', '动词短语', '提供平等的受教育机会', 'Online learning can help provide equal access to education for poor students.', '受教育权 access to education'],
+    ['bridge the gap between the rich and the poor', '动词短语', '缩小贫富差距', 'Progressive taxes can bridge the gap between the rich and the poor.', '贫富差距'],
+    ['put a strain on public services', '动词短语', '给公共服务带来压力负担', 'Population growth puts a huge strain on public transport and hospitals.', '负担 strain（压力负荷）'],
+    ['protect consumer rights', '动词短语', '保护消费者权益', 'Laws are needed to protect consumer rights against false advertising.', '消费者权益 consumer rights'],
+    ['promote social mobility', '名词动词短语', '促进社会阶层流动', 'Quality education is key to promoting social mobility for disadvantaged groups.', '社会阶层流动 social mobility（高级社会话题词）'],
+    ['encourage corporate social responsibility', '名词短语', '鼓励企业社会责任（CSR）', 'Consumers prefer brands that take corporate social responsibility seriously.', '企业社会责任（聊大公司广告/污染可用）'],
+    ['strike a balance between freedom and regulation', '动词短语', '在自由与监管之间取得平衡', 'Social media platforms should strike a balance between freedom and regulation.', '自由与监管平衡'],
+    ['sustainable development in the long term', '名词短语', '长远的可持续发展', 'We need policies that focus on sustainable development in the long term.', '可持续 sustainable（拼写 sus-tain-able）']
+  ]},
+  { id: 'p3-logic', name: '③ Part 3 辩证思考与逻辑表达（考官喜欢听的思辨语气）', words: [
+    ['a double-edged sword', '比喻名词', '一把双刃剑（有利也有弊）', 'Social media is definitely a double-edged sword for teenagers.', '利弊题万能好比喻（自然，用一次就好）'],
+    ['the pros and cons', '名词短语', '利与弊', 'We should weigh the pros and cons before making a decision.', '权衡 weigh the pros and cons'],
+    ['largely depends on...', '动词短语', '很大程度上取决于……', 'Whether online study works well largely depends on students’ self-discipline.', '条件收尾万金油'],
+    ['there is a trade-off between A and B', '句型', 'A 和 B 之间存在取舍权衡', 'There is often a trade-off between convenience and privacy.', 'trade-off 权衡取舍（高级且自然的口语词）'],
+    ['to a certain extent', '介词短语', '在某种程度上', 'I agree with this view to a certain extent, though I have some doubts.', '表部分同意'],
+    ['strike a balance between A and B', '动词短语', '在 A 和 B 之间找到平衡点', 'We need to strike a balance between economic growth and environmental protection.', '平衡两者经典句'],
+    ['on the whole', '介词短语', '总体而言', 'On the whole, I think moving to the city is a positive change for most people.', '比 overall 口语一点'],
+    ['cater to different needs and tastes', '动词短语', '满足不同人群的需求与喜好', 'A good public service should cater to different needs and tastes.', '满足不同需求 cater to'],
+    ['weigh the benefits against the costs', '动词短语', '把收益与成本放在一起权衡', 'Before starting a project, companies must weigh the benefits against the costs.', '成本收益权衡'],
+    ['play a key role in shaping...', '动词短语', '在塑造……方面发挥关键作用', 'Family environment plays a key role in shaping a child’s character.', '塑造性格 shaping one’s character'],
+    ['widen the gap between...', '动词短语', '扩大……之间的差距', 'New technology might widen the gap between rich and poor regions.', '反义 narrow/bridge the gap'],
+    ['have mixed feelings about...', '动词短语', '对……心情复杂（又爱又担忧）', 'I have mixed feelings about the rapid rise of artificial intelligence.', '情绪复杂辩证表达（比 yes/no 有深度）'],
+    ['a matter of personal preference', '名词短语', '纯属个人喜好问题', 'Choosing a career path is largely a matter of personal preference.', '个人偏好偏好问题'],
+    ['see things from another perspective', '动词短语', '从另一个角度看待问题', 'It helps to see things from another perspective before judging others.', '换个角度看问题'],
+    ['the long-term payoff is huge', '名词短语', '长远回报非常大', 'Investing in education is costly now, but the long-term payoff is huge.', '回报 payoff 口语可用']
+  ]}
+];
+
+const IDIOM_CATS = [
+  { id: 'idiom-pack', name: '① 地道高分口语习语包（24 个精选 · 一篇最多用 1–2 个！）', words: [
+    ['once in a blue moon', '习语', '极其偶尔；千载难逢一次', 'I eat fast food once in a blue moon because I try to eat healthily.', '替换 hardly ever 超地道！'],
+    ['a piece of cake', '习语', '小菜一碟；非常简单的事', 'At first coding seemed scary, but once I got the basics, it was a piece of cake.', '描述简单轻松的题可用'],
+    ['cost an arm and a leg', '习语', '花一大笔钱；贵得离谱', 'The new smartphone model costs an arm and a leg, so I can’t afford it.', '抱怨贵神器（口语生动）'],
+    ['feel under the weather', '习语', '身体有点不舒服', 'I was feeling a bit under the weather last weekend, so I stayed at home.', '生病不舒服礼貌口语'],
+    ['a breath of fresh air', '习语', '一股清流；令人耳目一新的变化', 'Going to the countryside for a weekend was a breath of fresh air after weeks of city noise.', '用在「新鲜体验/新环境/安静小镇」题超贴'],
+    ['kill two birds with one stone', '习语', '一举两得；一石二鸟', 'By walking to school, I kill two birds with one stone: I save money and get exercise.', '优点叠加句经典比喻'],
+    ['hit the books', '习语', '开始用功读书学习', 'With exams coming up, I really need to hit the books tonight.', 'Part 1 Study 话题加分习语'],
+    ['burn the midnight oil', '习语', '熬夜赶工/学习', 'During the final week of term, many students burn the midnight oil to finish projects.', '讲压力大熬夜时用一个就够'],
+    ['out of the blue', '习语', '突如其来地；毫无预兆地', 'An old friend called me out of the blue yesterday, which made my day.', '惊喜事件经历题必备！'],
+    ['the best of both worlds', '习语', '两全其美；两边的好处都占到', 'Living in the suburbs gives me the best of both worlds: a quiet home and easy access to the city.', '折中选择优势总结神器'],
+    ['give it a shot', '习语', '试一试；尝试一把', 'I’d never tried rock climbing before, but I decided to give it a shot.', '勇气挑战经历题好用'],
+    ['learn the ropes', '习语', '入门摸熟门道；学会基本诀窍', 'It took me a few weeks to learn the ropes when I started my photography club.', '讲刚入门学习新技能'],
+    ['sleep on it', '习语', '先睡一觉考虑一晚再做决定', 'It’s a big decision, so I think I should sleep on it before saying yes.', 'Part 3 消费/选择/决策话题自然好用'],
+    ['in the same boat', '习语', '处境相同（大家都在同一条船上）', 'During exam week, all my classmates are in the same boat and feeling stressed.', '讲共同处境很自然'],
+    ['go the extra mile', '习语', '付出额外努力（超越基本要求）', 'A good teacher always goes the extra mile to help students understand.', '夸人努力/服务质量好用'],
+    ['have a lot on my plate', '习语', '手头事情特别多、忙不开', 'Right now I have a lot on my plate with schoolwork and my IGCSE preparation.', '形容忙碌状态超口语地道！'],
+    ['play it by ear', '习语', '见机行事；不作死板计划随机应变', 'We didn’t book a hotel in advance; we just decided to play it by ear.', '讲旅行/周末安排可用'],
+    ['call it a day', '习语', '今天到此为止；收工', 'After studying for five hours straight, I decided to call it a day and go to sleep.', '讲学习结束或活动结束自然词'],
+    ['a change of pace', '名词短语', '换个节奏（让日常不那么单调）', 'Going hiking at weekends is a nice change of pace from sitting in classrooms.', '描述假期休闲/爱好益处'],
+    ['ring a bell', '习语', '听起来耳熟（有印象但想不起具体）', 'That name rings a bell, but I can’t quite remember where I heard it.', 'Part 3 或 Part 1 被问到半熟话题时救场超真实'],
+    ['on the fence', '习语', '犹豫不决；拿不定主意', 'I’m still on the fence about whether to take a gap year before university.', '表达不确定的态度'],
+    ['a tough nut to crack', '习语', '棘手难解决的问题', 'Traffic congestion in big cities is really a tough nut to crack.', 'Part 3 讨论社会难题加分比喻'],
+    ['win-win situation', '名词短语', '双赢的局面', 'Public cycling schemes are a win-win situation for both commuters and the environment.', '讲对各方都有利的方案'],
+    ['make a real difference to...', '动词短语', '给……带来真正的改变影响', 'Small daily habits can make a real difference to the environment.', 'Part 3 收尾总结非常自然有力']
+  ]},
+  { id: 'filler-flow', name: '② 卡壳救场与自然组织语（消除尴尬的「呃」）', words: [
+    ['Well, how can I put it...', '思考缓冲句', '嗯，我该怎么说呢……', 'Well, how can I put it — it’s not that I dislike it, it’s just that I rarely have time for it.', '想不起词时先用这句争取 2 秒，语气自然'],
+    ['Actually, come to think of it...', '思考推进句', '其实仔细一想……', 'Actually, come to think of it, I did something quite similar last summer.', '给自己想出例子时的自然过渡'],
+    ['What I mean is...', '解释补充句', '我的意思是……（把刚才的话换简单说法）', 'What I mean is that convenience sometimes makes us lazy.', '说了抽象的话怕考官没懂，立刻用这句解释'],
+    ['To put it simply...', '解释简化句', '简单来说……', 'To put it simply, it just makes my daily life much easier.', '复杂话题说得简单点比硬撑术语强'],
+    ['If my memory serves me right...', '回忆缓冲句', '如果我没记错的话……', 'If my memory serves me right, it happened about two years ago.', '记不清具体日期年龄时用，极其自然'],
+    ['Moving on to the next point...', 'Part 2 推进句', '接着说下一个方面……', 'Moving on to the next point, I should mention what happened during the trip.', 'Part 2 从背景过渡到下一个 bullet 时防忘词'],
+    ['As for why I like it so much...', 'Part 2 点题句', '至于我为什么这么喜欢它……', 'As for why I like it so much, I think the main reason is its relaxing atmosphere.', '专门用来开启 Cue Card 最后一个 why bullet！'],
+    ['Just to give you an idea...', '举例引导句', '给你举个例子你就明白了……', 'Just to give you an idea, a cup of coffee there costs less than twenty yuan.', '描述价格/规模/环境时举例子超自然'],
+    ['Speaking of which...', '联想衔接句', '说到这个……（顺话题延伸）', 'Speaking of which, I also remember a funny thing that happened on the way.', 'Part 2 补充关联细节时用上很顺'],
+    ['That’s pretty much it.', '自然收尾句', '差不多就是这样了（自然结束回答）', 'And that’s pretty much it — that’s why it’s still my favourite place.', 'Part 1 说完结尾自信一停，比硬憋一句总结自然得多'],
+    ['So yeah, that’s basically why...', '口语总结句', '所以基本来说这就是……的原因', 'So yeah, that’s basically why I’ve kept it for so long.', '口语结尾用 so yeah 非常像母语者聊天'],
+    ['Having said that, ...', '转折平衡句', '话虽这么说，但是……', 'Having said that, I do think there are times when rules are necessary.', 'Part 3 辩证小转折高级又口语'],
+    ['Let me give you an example.', '举例开头句', '让我给你举个例子。', 'Let me give you an example from my own neighbourhood.', '例子引导句清晰明了'],
+    ['I’m not 100% sure, but I guess...', '不确定缓冲句', '我不太百分百确定，但我猜……', 'I’m not 100% sure about the exact figures, but I guess more than half of people prefer it.', '记不准数字时不瞎编精确数，用这句极自然'],
+    ['In terms of [方面], ...', '分面讨论句', '就……方面来说，……', 'In terms of convenience, online shopping wins hands down.', '对比两个事物时按方面拆开比较'],
+    ['That’s a tricky question!', '友好暖场句', '这问题挺有意思的/有点难答呢！', 'That’s a tricky question! I suppose it depends on which aspect we’re looking at.', 'Part 3 遇到抽象难题笑着来一句，缓解气氛'],
+    ['To be honest with you...', '坦诚表态句', '坦白跟你说……', 'To be honest with you, I’m not a big fan of crowds.', '不喜欢某事或要反直觉表态时用，真实亲切'],
+    ['By and large, ...', '总体概括句', '大体上来说……', 'By and large, I think young people today are quite open-minded.', '替换 overall 的新选择'],
+    ['For the most part, ...', '大体如此句', '绝大部分情况下……', 'For the most part, my experience with online shopping has been positive.', '后面常加 except when...（除了…时候）显得辩证'],
+    ['What I’m trying to say is...', '重申意图句', '我想表达的是……', 'What I’m trying to say is that technology itself isn’t bad — it’s how we use it.', '说了半截发现绕弯时拉回来核心观点']
+  ]}
+];
+
+
+const TRAP_GROUPS = [
+  { title: 'A. 流利度与「背诵腔」（FC 5.5 与 6.5 的最大分界）', items: [
+    ['语速像机关枪一样匀速飞快、毫无情绪', '背出来的答案特征是「语速均匀偏快 + 语调平 + 眼神飘忽翻白眼背稿」。母语聊天是有快有慢、重点词会重读的！练习时刻意把语速放慢 15%，重读关键名词形容词。'],
+    ['把书面作文套话搬进口语', '张嘴就是 In conclusion / Moreover / Due to the fact that —— 考官一听就知道在背作文模板。用 So overall / Also / Because 替代。'],
+    ['用「嗯... 那个... uh... er...」长时间卡住', '英文思考时用英文小连接词填补（Well... / Actually... / Let me think...），比中文「呃」或死寂停顿听起来流利得多。'],
+    ['动不动就一整句重复前面说过的话', '口语里的重复/自我纠正（Sorry, I mean...）是正常且允许的，但如果每句话都把半句重复两三遍就会拉低流利度。一句说完就往前走，不要原地打转。'],
+    ['逐字蹦单词没有意群停顿', '像读电报一样一个单词一个单词往外蹦会显得发音生硬。按意思小块说（I first got to know him / last year...），小块内连贯，块间轻轻换气。'],
+    ['过度背诵习语堆叠显摆', '一段话里硬塞 3 个成语谚语（once in a blue moon... it’s raining cats and dogs...）听起来像卖弄且容易用错语境。一篇 Part 2 自然用上 1–2 个地道习语就完美加分。'],
+    ['背诵与题目无关的整篇「万能答案」', '题目问你喜欢什么颜色，你背了一篇「现代社会科技发展...」——答非所问考官立刻察觉跑题背诵。所有素材都要改第一二句扣住当前问题！']
+  ]},
+  { title: 'B. 各 Part 任务完成度（不懂规则白白丢分）', items: [
+    ['Part 1 只回答 Yes / No 一句话就停住', '让考官不停抛 Why 追问会把你问崩。默认用「答-因-例 3 句法」主动给到 15–25 秒的内容量。'],
+    ['Part 1 一道题讲 1 分钟还不停', 'Part 1 是快问快答节奏，考官要在一共 4–5 分钟里问完 3 个大话题（约 12 个小问题）。每题啰嗦超长会被频繁打断。'],
+    ['Part 2 独白不足 1 分钟（甚至只有 30 秒）', 'Part 2 明确要求说 1–2 分钟。严重不足会扣流利度与任务分。平时练习就要用计时器逼自己讲到 1 分 40 秒以上。'],
+    ['Part 2 笔记写满全句结果没写完提纲', '60 秒写 4 行英文长句根本不够写！只写名词、动词、形容词关键词和符号箭头（3.3 笔记法）。'],
+    ['Part 2 全程低头念纸、从不抬头看考官', '看笔记找关键词可以，但眼睛要自然轮流看向考官，保持正常的交流感。一直盯着纸念稿极易被扣背诵分。'],
+    ['漏答 Cue Card 上 4 个 bullet 中的某一两个', '尤其容易漏最后的 explain why！说话途中看一眼笔记上的 WHY 标记，确保 why 解释讲清楚了。'],
+    ['把 Part 2 的 Round-off 短追问又答成 2 分钟', 'Part 2 独白结束后考官会问 1–2 个简单的收尾小问题（如 Do your friends like it too?），用 1–2 句话（5–10 秒）轻松回答即可！'],
+    ['Part 3 通篇还在说「我」的个人小事', 'Part 3 是社会话题讨论！主语多换成 People in general / Young people / Governments / Society，讲普遍规律和原因。'],
+    ['Part 3 只给 Yes/No 立场不给原因就停住', '考官问完 Part 3 问题如果你只说 Yes, I think so，他会立刻追问 Why? 主动把「观点+原因+例子/对比」在 30–45 秒内说完。']
+  ]},
+  { title: 'C. 发音、语法与考场沟通细节', items: [
+    ['以为考官打断就是答得差、自己先慌了', 'Part 1 和 Part 3 考官打断你进入下一个问题是因为他要按考试大纲在规定时间内覆盖足够多的题目！这是标准流程，微笑听下一题就行。'],
+    ['单词重音放错（如 de-VELOP / COM-for-table）', '重音错位比口音土更影响理解。把 5.2 的重音表多听几遍，录音时特别注意多音节词的重音。'],
+    ['关键尾音吞掉改变时态与单复数', '过去式结尾 -d/-t 和名词复数 -s 很轻但不能完全没有。比如 work 和 worked、plan 和 planned 意思完全不同（talk about worked? 直接时态错！）。'],
+    ['讲过去的事时态突然滑回现在时', 'Part 2 讲去年旅行一开始用 went / saw，讲到一半变成 I go there and I feel happy——时态统一很重要！开头定好时态基调，结尾感受可以切回现在时（Now I feel...）反而自然。'],
+    ['he 和 she 全程混用、第三人称单数忘 s', '偶尔一次口误考官能理解，但把爸爸和爷爷全程叫 she 或 he/she 乱跳会干扰理解。描述人时心里锁定性别；he likes / she goes 的 s 记得带。'],
+    ['没听清问题硬猜着答，结果答非所问', '没听清立刻说 Sorry, could you please repeat the question? 完全免费不扣分！瞎猜乱答 40 秒才是大亏。'],
+    ['遇到不会的抽象话题沉默发呆', '考官允许你思考，但不允许长时间冷场。用缓冲句 That’s a tricky question, let me think for a second... 或坦诚 To be honest, I haven’t thought about it before, but I’d guess... 把话接起来。'],
+    ['太谦虚自我贬低或者抱怨考官口音', '不要说 My English is terrible! / I’m so sorry I speak badly! 这种自我否定的话（不会扣分但显得很不自信）；也不要对考官说 Your accent is hard to understand——礼貌请对方 repeat 即可。']
+  ]}
+];
+
+const FINAL_CHECK_ITEMS = [
+  '我知道自己的口语考试日期与时段（已在本页顶部设置倒计时），并计划好提前 30–40 分钟到场',
+  '已带齐报名用的有效身份证件（身份证/护照，在有效期内）',
+  'Part 1 三大必考（Study/Home/Hometown）已按自己真实情况改过，能脱稿说顺',
+  '已准备好 4–6 组自己的核心故事素材，知道怎么换开头和 why 去串不同 Cue Card',
+  '用计时器实战练过：1 分钟准备 + 说满 1 分 40 秒以上独白',
+  '记住了三句救命互动句（Please repeat / Do you mean / Let me think for a second）'
+];
+
+
+(function () {
+  'use strict';
+
+  function loadRaw(fullKey, fallback) {
+    try { const v = localStorage.getItem(fullKey); return v === null ? fallback : JSON.parse(v); } catch (e) { return fallback; }
+  }
+  function saveRaw(fullKey, val) { try { localStorage.setItem(fullKey, JSON.stringify(val)); } catch (e) {} }
+  function load(k, fb) { return loadRaw('ieltsS_' + k, fb); }
+  function save(k, v) { saveRaw('ieltsS_' + k, v); }
+  function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+
+  // Toast
+  const toast = document.createElement('div');
+  toast.style.cssText = 'position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#1d2621;color:#fff;padding:10px 18px;border-radius:4px;font-size:13.5px;z-index:200;opacity:0;pointer-events:none;transition:opacity .2s;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:90vw;text-align:center;';
+  document.body.appendChild(toast);
+  let toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.style.opacity = '1';
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { toast.style.opacity = '0'; }, 2400);
+  }
+
+  // Clipboard (sync first inside user gesture)
+  function syncCopy(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed'; ta.style.top = '0'; ta.style.left = '0'; ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus(); ta.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function manualCopyDialog(text) {
+    let modal = document.getElementById('manual-copy-modal');
+    if (!modal) {
+      modal = document.createElement('div');
+      modal.id = 'manual-copy-modal';
+      modal.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:300;display:flex;align-items:center;justify-content:center;padding:20px;';
+      modal.innerHTML = '<div style="background:var(--bg-elev);color:var(--ink);max-width:620px;width:100%;border:1px solid var(--line-strong);border-radius:5px;padding:20px;box-shadow:0 20px 60px rgba(0,0,0,.3);">' +
+        '<h4 style="margin:0 0 8px;font-size:16px;">手动复制（文本已为你全选）</h4>' +
+        '<p style="font-size:13px;color:var(--ink-2);margin:0 0 10px;">浏览器限制了自动复制，请按 <strong>Ctrl+C</strong>（Mac 按 <strong>⌘C</strong>）复制下面已选中的文本：</p>' +
+        '<textarea id="manual-copy-ta" style="width:100%;height:220px;font-size:13.5px;padding:10px;border:1px solid var(--line-strong);background:var(--bg);color:var(--ink);border-radius:3px;font-family:Georgia,serif;"></textarea>' +
+        '<div style="text-align:right;margin-top:12px;"><button class="btn btn-primary" id="manual-copy-close">关闭</button></div></div>';
+      document.body.appendChild(modal);
+      modal.querySelector('#manual-copy-close').addEventListener('click', function () { modal.style.display = 'none'; });
+      modal.addEventListener('click', function (e) { if (e.target === modal) modal.style.display = 'none'; });
+    }
+    modal.style.display = 'flex';
+    const ta = modal.querySelector('#manual-copy-ta');
+    ta.value = text; ta.focus(); ta.select();
+  }
+  function copyText(text) {
+    if (!text) { showToast('没有可复制的内容'); return; }
+    if (syncCopy(text)) { showToast('已复制纯英文文本到剪贴板！'); return; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { showToast('已复制纯英文文本到剪贴板！'); }).catch(function () { manualCopyDialog(text); });
+    } else { manualCopyDialog(text); }
+  }
+
+  // Web Speech TTS
+  const synth = window.speechSynthesis || null;
+  let voices = [];
+  const rateSelect = document.getElementById('tts-rate');
+  const accentSelect = document.getElementById('tts-accent');
+  rateSelect.value = String(load('ttsRate', 1));
+  accentSelect.value = load('ttsAccent', 'en-GB');
+  function refreshVoices() { if (synth && typeof synth.getVoices === 'function') voices = synth.getVoices() || []; }
+  if (synth) {
+    refreshVoices();
+    if (typeof synth.addEventListener === 'function') synth.addEventListener('voiceschanged', refreshVoices);
+    else synth.onvoiceschanged = refreshVoices;
+  }
+  function pickVoice(lang) {
+    if (!voices.length) refreshVoices();
+    const norm = v => String(v.lang || '').replace('_', '-').toLowerCase();
+    const exact = voices.filter(v => norm(v) === lang.toLowerCase());
+    const pool = exact.length ? exact : voices.filter(v => norm(v).indexOf(lang.slice(0, 2).toLowerCase()) === 0);
+    if (!pool.length) return null;
+    const pref = lang === 'en-GB'
+      ? [/google uk english/i, /serena|kate|stephanie|daniel|arthur/i, /microsoft/i]
+      : [/google us english/i, /samantha|allison|ava|susan/i, /microsoft/i];
+    for (const re of pref) { const hit = pool.find(v => re.test(v.name)); if (hit) return hit; }
+    return pool.find(v => v.localService) || pool[0];
+  }
+  function speak(text, rateOverride) {
+    if (!synth || typeof SpeechSynthesisUtterance === 'undefined') {
+      showToast('当前浏览器不支持语音朗读，建议用 Chrome / Edge / Safari 打开');
+      return;
+    }
+    try {
+      synth.cancel();
+      const lang = accentSelect.value || 'en-GB';
+      const clean = String(text).replace(/\s*\/\s*/g, ', ');
+      const u = new SpeechSynthesisUtterance(clean);
+      const v = pickVoice(lang);
+      if (v) u.voice = v;
+      u.lang = lang;
+      u.rate = rateOverride != null ? rateOverride : parseFloat(rateSelect.value || '1');
+      u.pitch = 1;
+      synth.speak(u);
+    } catch (e) {}
+  }
+  rateSelect.addEventListener('change', function () { save('ttsRate', parseFloat(rateSelect.value)); });
+  accentSelect.addEventListener('change', function () { save('ttsAccent', accentSelect.value); });
+
+  // Theme (shared with all manuals)
+  const themeBtn = document.getElementById('theme-toggle');
+  function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    themeBtn.textContent = t === 'night' ? '◑ 切换浅色' : '◐ 切换夜间';
+  }
+  applyTheme(loadRaw('ielts75_theme', 'paper'));
+  themeBtn.addEventListener('click', function () {
+    const next = document.documentElement.getAttribute('data-theme') === 'night' ? 'paper' : 'night';
+    applyTheme(next);
+    saveRaw('ielts75_theme', next);
+  });
+
+  // Progress & nav
+  const bar = document.getElementById('read-progress');
+  function updateProgress() {
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - window.innerHeight;
+    bar.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  updateProgress();
+  const navLinks = Array.from(document.querySelectorAll('#nav-list a'));
+  const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const obs = new IntersectionObserver(function (entries) {
+    entries.forEach(en => { if (en.isIntersecting) navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id)); });
+  }, { rootMargin: '-12% 0px -75% 0px', threshold: 0 });
+  sections.forEach(s => obs.observe(s));
+
+  // Speaking exam countdown (independent date)
+  const spInput = document.getElementById('speaking-date-input');
+  const cdDisplay = document.getElementById('cd-display');
+  const cdSub = document.getElementById('cd-sub');
+  const spCdLabel = document.getElementById('sp-cd-label');
+  spInput.value = load('examDate', '2026-12-26T14:00');
+  function fmtSpLabel(v) {
+    const d = new Date(v);
+    if (isNaN(d.getTime())) return '你的口语时间';
+    return (d.getMonth() + 1) + '月' + d.getDate() + '日 ' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+  }
+  function tickSpCountdown() {
+    const target = new Date(spInput.value).getTime();
+    if (isNaN(target)) return;
+    spCdLabel.textContent = 'SPEAKING COUNTDOWN · 距 ' + fmtSpLabel(spInput.value) + ' 口语开考';
+    const diff = target - Date.now();
+    if (diff <= 0) {
+      cdDisplay.innerHTML = 'GO!<small>自信开聊</small>';
+      cdSub.textContent = '口语开考时间已到或已过：微笑大声开口，和考官像朋友一样自然聊！';
+      return;
+    }
+    const days = Math.floor(diff / 86400000);
+    const hours = Math.floor((diff % 86400000) / 3600000);
+    const mins = Math.floor((diff % 3600000) / 60000);
+    const secs = Math.floor((diff % 60000) / 1000);
+    cdDisplay.innerHTML = days + '<small>天</small>' + hours + '<small>时</small>' + mins + '<small>分</small>';
+    cdSub.textContent = '零头 ' + secs + ' 秒 · 提醒：以准考证上口语时间为准，当天提前 30–40 分钟到场！';
+  }
+  spInput.addEventListener('change', function () { save('examDate', spInput.value); tickSpCountdown(); });
+  tickSpCountdown();
+  setInterval(tickSpCountdown, 1000);
+
+  // Cheat dialog
+  const dialog = document.getElementById('cheat-dialog');
+  document.getElementById('open-cheat').addEventListener('click', function () {
+    if (typeof dialog.showModal === 'function') dialog.showModal(); else dialog.setAttribute('open', '');
+  });
+  document.getElementById('close-cheat').addEventListener('click', function () { dialog.close ? dialog.close() : dialog.removeAttribute('open'); });
+  dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+
+  // Global handlers for static .say buttons, copy-mono, copy-speak
+  function paragraphsText(container, selector) {
+    return Array.from(container.querySelectorAll(selector)).map(p => p.innerText.trim()).filter(Boolean).join('\n\n');
+  }
+  document.addEventListener('click', function (e) {
+    const say = e.target.closest('.say');
+    if (say) {
+      e.stopPropagation();
+      speak(say.getAttribute('data-say') || '');
+      return;
+    }
+    const sm = e.target.closest('.speak-mono');
+    if (sm) {
+      e.stopPropagation();
+      const id = sm.getAttribute('data-target');
+      const body = document.getElementById(id + '-text');
+      if (body) speak(paragraphsText(body, 'p'));
+      return;
+    }
+    const cm = e.target.closest('.copy-mono, [data-copy-mono]');
+    if (cm) {
+      e.stopPropagation();
+      let box = null;
+      if (cm.hasAttribute('data-copy-mono')) {
+        const t = document.getElementById(cm.getAttribute('data-copy-mono') + '-text');
+        if (t) box = t;
+      } else {
+        box = cm.closest('.speak-block');
+      }
+      if (box) {
+        const textBox = box.classList.contains('mono-text') ? box : box.querySelector('.mono-text') || box;
+        copyText(paragraphsText(textBox, 'p'));
+      }
+      return;
+    }
+    const cs = e.target.closest('.copy-speak');
+    if (cs) {
+      e.stopPropagation();
+      const blk = cs.closest('.speak-block');
+      if (blk) copyText(paragraphsText(blk, '.answer-p'));
+    }
+  });
+
+  // Monologue duration estimator (real word count / selected wpm)
+  function countWordsText(str) {
+    const m = str.match(/[A-Za-zÀ-ÿ’'\-]+|\d+(?:\.\d+)?/g);
+    return m ? m.length : 0;
+  }
+  const monoCounts = {};
+  document.querySelectorAll('.mono-text').forEach(el => {
+    const id = el.id.replace('-text', '');
+    monoCounts[id] = countWordsText(paragraphsText(el, 'p'));
+  });
+  function updateDurations() {
+    document.querySelectorAll('.wpm-group').forEach(group => {
+      const id = group.getAttribute('data-mono');
+      const activeBtn = group.querySelector('.wpm-btn.active');
+      const wpm = activeBtn ? Number(activeBtn.getAttribute('data-wpm')) : 125;
+      const wc = monoCounts[id] || 0;
+      const secTotal = Math.round((wc / wpm) * 60);
+      const mm = Math.floor(secTotal / 60);
+      const ss = secTotal % 60;
+      const badge = document.querySelector('[data-dur-for="' + id + '"]');
+      if (badge) {
+        badge.textContent = wc + '词 · 约 ' + mm + '分' + String(ss).padStart(2, '0') + '秒';
+        badge.title = '按 ' + wpm + ' 词/分钟语速朗读正文大约需要的时间（理想目标约 1分40秒–2分00秒）';
+      }
+    });
+  }
+  document.querySelectorAll('.wpm-group').forEach(group => {
+    group.querySelectorAll('.wpm-btn').forEach(btn => {
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        group.querySelectorAll('.wpm-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        updateDurations();
+      });
+    });
+  });
+  updateDurations();
+
+  // =====================================================================
+  // SPEAKING PRACTICE TIMER (Part 2 prep -> monologue auto transition)
+  // =====================================================================
+  const sDisplay = document.getElementById('s-timer-display');
+  const sPhase = document.getElementById('s-timer-phase');
+  const sSub = document.getElementById('s-timer-sub');
+  const sStartBtn = document.getElementById('s-timer-start');
+  let sMode = 'p2';
+  let sStage = 'prep'; // 'prep' or 'mono'
+  let sRem = 60;
+  let sRunning = false;
+  let sEndAt = 0;
+  let sInt = null;
+  let m60Done = false;
+  let m20Done = false;
+  let sAudioCtx = null;
+
+  function sEnsureAudio() {
+    if (!document.getElementById('s-timer-sound').checked) return;
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      if (!sAudioCtx) sAudioCtx = new AC();
+      if (sAudioCtx.state === 'suspended') sAudioCtx.resume();
+    } catch (e) {}
+  }
+  function sBeep(n) {
+    if (!document.getElementById('s-timer-sound').checked || !sAudioCtx) return;
+    try {
+      for (let i = 0; i < (n || 1); i++) {
+        const t0 = sAudioCtx.currentTime + i * 0.32;
+        const osc = sAudioCtx.createOscillator();
+        const gain = sAudioCtx.createGain();
+        osc.type = 'sine'; osc.frequency.value = 980;
+        gain.gain.setValueAtTime(0.001, t0);
+        gain.gain.exponentialRampToValueAtTime(0.25, t0 + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.001, t0 + 0.2);
+        osc.connect(gain); gain.connect(sAudioCtx.destination);
+        osc.start(t0); osc.stop(t0 + 0.22);
+      }
+    } catch (e) {}
+  }
+  function renderSTimer(customMsg) {
+    const m = Math.floor(sRem / 60), s = sRem % 60;
+    sDisplay.textContent = String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+    sDisplay.classList.toggle('warn', sRem <= 20 && sRem > 0);
+    if (customMsg) { sPhase.textContent = customMsg; return; }
+    if (!sRunning) {
+      sPhase.textContent = (sRem === 60 && sMode === 'p2' && sStage === 'prep') ? '已就绪 · 按「开始模拟」进入 1 分钟准备（拿纸笔放旁边）' : '⏸ 已暂停（点「开始模拟」继续）';
+      return;
+    }
+    if (sMode === 'p2' && sStage === 'prep') {
+      sPhase.textContent = '▶ ① 准备阶段（1 分钟）：在纸上写英文关键词（每个 bullet 写 3–4 个词，不写句子！）';
+    } else if (sMode === 'p2') {
+      if (m60Done && !m20Done) sPhase.textContent = '▶ ② 独白中：已说满 1 分钟（安全线 ✓），继续往核心细节和例子讲……';
+      else if (m20Done) sPhase.textContent = '▶ ② 独白中：已讲约 1分40秒（黄金时长）！可以用 As for why... 或总结句自然收尾了！';
+      else sPhase.textContent = '▶ ② 独白时间（对着计时器大声讲）：开场点题 → 背景描述 → 具体细节 → why 原因';
+    } else if (sMode === 'p1') {
+      sPhase.textContent = sRem <= 10 ? '▶ Part 1 作答中：只剩最后 10 秒，准备自然收尾！' : '▶ Part 1 作答中（目标 15–25 秒）：直接回答 → 原因 → 小例子';
+    } else {
+      sPhase.textContent = sRem <= 15 ? '▶ Part 3 作答中：剩 15 秒，可以做一句平衡小总结收尾了' : '▶ Part 3 作答中（目标 30–45 秒）：观点 → 原因 → 社会例子/对比';
+    }
+  }
+  function resetSTimer() {
+    sRunning = false;
+    clearInterval(sInt);
+    sStage = 'prep';
+    m60Done = false; m20Done = false;
+    sRem = sMode === 'p2' ? 60 : (sMode === 'p1' ? 25 : 45);
+    sSub.textContent = sMode === 'p2'
+      ? '流程：先响铃进入 2 分钟独白倒计时；剩余 1:00 时提示安全线，剩余 20 秒（已说 1分40秒）时提示可收尾。'
+      : (sMode === 'p1' ? '规则：手机录音同步打开，25 秒内说完「答-因-例」，练简洁不说长。' : '规则：按「观点→原因→例子/平衡」说满 40 秒左右，别超 1 分钟。');
+    renderSTimer();
+  }
+  function tickSTimer() {
+    if (!sRunning) return;
+    sRem = Math.max(0, Math.round((sEndAt - Date.now()) / 1000));
+    if (sMode === 'p2' && sStage === 'prep') {
+      if (sRem <= 0) {
+        sStage = 'mono';
+        sRem = 120;
+        sEndAt = Date.now() + 120000;
+        sBeep(3);
+        renderSTimer('🔔 准备结束！马上开始你的 2 分钟独白：I’d like to talk about...');
+        setTimeout(() => { if (sRunning) renderSTimer(); }, 3500);
+      } else renderSTimer();
+      return;
+    }
+    if (sMode === 'p2') {
+      if (sRem <= 60 && !m60Done) { m60Done = true; sBeep(1); }
+      if (sRem <= 20 && !m20Done) { m20Done = true; sBeep(2); }
+    }
+    if (sRem === 0) {
+      sRunning = false;
+      clearInterval(sInt);
+      sBeep(3);
+      sDisplay.classList.add('warn');
+      if (sMode === 'p2') sPhase.textContent = '⏰ 2 分钟独白时间到！真实考场上考官此刻会叫停——你自然停下来微笑说 Thank you 即可。';
+      else if (sMode === 'p1') sPhase.textContent = '⏰ 25 秒到！回放听听：是不是刚好 3–4 句说完？啰嗦了就删一句解释。';
+      else sPhase.textContent = '⏰ 45 秒到！回放听听：观点清楚吗？原因和例子都讲全了吗？有没有扯成个人琐事？';
+      return;
+    }
+    renderSTimer();
+  }
+  document.querySelectorAll('[data-s-timer]').forEach(btn => {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('[data-s-timer]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      sMode = btn.getAttribute('data-s-timer');
+      resetSTimer();
+    });
+  });
+  sStartBtn.addEventListener('click', function () {
+    if (sRunning) return;
+    sEnsureAudio();
+    if (sRem <= 0) resetSTimer();
+    sRunning = true;
+    sEndAt = Date.now() + sRem * 1000;
+    clearInterval(sInt);
+    sInt = setInterval(tickSTimer, 250);
+    renderSTimer();
+  });
+  document.getElementById('s-timer-pause').addEventListener('click', function () {
+    if (sRunning) {
+      sRem = Math.max(0, Math.round((sEndAt - Date.now()) / 1000));
+      sRunning = false;
+      clearInterval(sInt);
+      renderSTimer();
+    }
+  });
+  document.getElementById('s-timer-reset').addEventListener('click', resetSTimer);
+  resetSTimer();
+
+  // =====================================================================
+  // VOCABULARY LIBRARIES (with TTS for phrase & example)
+  // =====================================================================
+  const LIBS = {
+    desc: { name: '描述词组', cats: DESC_CATS },
+    feel: { name: '爱好感受词组', cats: FEEL_CATS },
+    p3: { name: 'Part 3 社会词组', cats: P3_CATS },
+    idiom: { name: '习语与救场句', cats: IDIOM_CATS }
+  };
+  Object.keys(LIBS).forEach(lk => {
+    const items = [];
+    LIBS[lk].cats.forEach(cat => {
+      cat.words.forEach(w => {
+        items.push({ uid: lk + '|' + w[0].toLowerCase(), key: lk + ':' + w[0].toLowerCase(), en: w[0], pos: w[1], zh: w[2], example: w[3] || '', tag: w[4] || '', catId: cat.id, catName: cat.name, lib: lk });
+      });
+    });
+    LIBS[lk].items = items;
+  });
+  document.querySelectorAll('#vocab-lib-tabs .tab-btn').forEach(btn => {
+    const lk = btn.getAttribute('data-lib');
+    const sm = btn.querySelector('small');
+    if (sm && LIBS[lk]) sm.textContent = '(' + LIBS[lk].items.length + ')';
+  });
+
+  const vocabGrid = document.getElementById('vocab-grid');
+  const vocabSearch = document.getElementById('vocab-search');
+  const vocabStats = document.getElementById('vocab-stats');
+  const vocabChips = document.getElementById('vocab-cat-chips');
+  const unmasteredOnly = document.getElementById('vocab-unmastered-only');
+  let curLib = 'desc', curCat = 'all', vMode = 'learn';
+  let masteredSet = new Set(load('mastered', []));
+  let vRevealed = new Set();
+
+  function renderVocabChips() {
+    const lib = LIBS[curLib];
+    let html = '<button class="chip' + (curCat === 'all' ? ' active' : '') + '" data-cat="all">全部 (' + lib.items.length + ')</button>';
+    lib.cats.forEach(c => { html += '<button class="chip' + (curCat === c.id ? ' active' : '') + '" data-cat="' + c.id + '">' + esc(c.name) + ' (' + c.words.length + ')</button>'; });
+    vocabChips.innerHTML = html;
+  }
+
+  function renderVocab() {
+    const q = vocabSearch.value.trim().toLowerCase();
+    let pool = [];
+    const cross = !!q;
+    if (cross) {
+      Object.keys(LIBS).forEach(lk => {
+        LIBS[lk].items.forEach(it => {
+          const hay = (it.en + ' ' + it.pos + ' ' + it.zh + ' ' + it.example + ' ' + it.tag + ' ' + it.catName).toLowerCase();
+          if (hay.indexOf(q) !== -1) pool.push(it);
+        });
+      });
+      vocabChips.style.display = 'none';
+    } else {
+      vocabChips.style.display = '';
+      pool = LIBS[curLib].items.slice();
+      if (curCat !== 'all') pool = pool.filter(it => it.catId === curCat);
+    }
+    if (unmasteredOnly.checked) pool = pool.filter(it => !masteredSet.has(it.key));
+
+    const libMastered = LIBS[curLib].items.filter(it => masteredSet.has(it.key)).length;
+    const libTotal = LIBS[curLib].items.length;
+    const pct = libTotal ? Math.round(libMastered / libTotal * 100) : 0;
+    vocabStats.innerHTML = '<span>显示 <strong>' + pool.length + '</strong> 条</span><span>「' + LIBS[curLib].name + '」已掌握 ' + libMastered + '/' + libTotal + '</span><span class="mini-bar"><i style="width:' + pct + '%"></i></span>';
+
+    if (!pool.length) { vocabGrid.innerHTML = '<div class="empty-state">没有匹配的词条。若开了「只看未掌握」且为空——恭喜这一库全部拿下了！</div>'; return; }
+
+    let lastCat = null, html = '';
+    pool.forEach(it => {
+      if (!cross && curCat === 'all' && it.catId !== lastCat) {
+        lastCat = it.catId;
+        const co = LIBS[curLib].cats.find(c => c.id === it.catId);
+        html += '<div class="vocab-cat-head"><span>' + esc(it.catName) + '</span><span class="cnt">' + co.words.length + ' 条</span></div>';
+      }
+      const mastered = masteredSet.has(it.key);
+      const revealed = vMode === 'learn' || vRevealed.has(it.uid);
+      const starB = '<button class="mstar" data-star="' + esc(it.key) + '" title="' + (mastered ? '取消已掌握' : '标为已掌握') + '">✓</button>';
+
+      if (!revealed) {
+        // Hidden state for both en2zh and zh2en
+        let topHtml = '';
+        if (vMode === 'en2zh') {
+          topHtml = '<span class="vc-en" style="font-size:18.5px;">' + esc(it.en) + '</span><button class="audio-pill say" data-say="' + esc(it.en) + '" style="margin-left:8px;font-size:11px;padding:1px 7px;">▶ 听词</button>';
+        } else {
+          topHtml = '<span class="vc-zh" style="margin-top:0;font-size:15.5px;font-weight:600;">' + esc(it.zh) + '</span><div style="font-size:11.5px;color:var(--ink-3);margin-top:3px;">' + esc(it.pos) + ' · 试着先开口说出英文搭配</div>';
+        }
+        html += '<div class="vocab-card' + (mastered ? ' mastered' : '') + '" data-uid="' + esc(it.uid) + '" style="cursor:pointer;">' +
+          '<div class="vc-top"><div style="flex:1;">' + topHtml + '</div>' + starB + '</div>' +
+          '<div class="vc-zh" style="margin-top:10px;"><span class="masked-text">答案与例句已遮住 · 开口说一遍后点击卡片核对</span></div></div>';
+      } else {
+        html += '<div class="vocab-card' + (mastered ? ' mastered' : '') + '" data-uid="' + esc(it.uid) + '">' +
+          '<div class="vc-top"><div style="flex:1;"><span class="vc-en" style="font-size:19px;">' + esc(it.en) + '</span><span class="vc-pos" style="font-size:12px;">' + esc(it.pos) + '</span></div>' + starB + '</div>' +
+          '<div class="vc-zh">' + esc(it.zh) + (vMode !== 'learn' ? '<span class="reveal-hint">再点卡片收起</span>' : '') + '</div>' +
+          (it.example ? '<div class="vc-coll"><span class="lbl">例句</span><span class="en">' + esc(it.example) + '</span></div>' : '') +
+          (it.tag ? '<div class="vc-coll" style="border-top:none;padding-top:0;"><span class="lbl">提示</span><span>' + esc(it.tag) + '</span></div>' : '') +
+          '<div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;">' +
+            '<button class="audio-pill say" data-say="' + esc(it.en) + '" style="font-size:11.5px;">▶ 读词组</button>' +
+            (it.example ? '<button class="audio-pill say" data-say="' + esc(it.example) + '" style="font-size:11.5px;">▶ 读例句</button>' : '') +
+            '<button class="btn vcopy" data-copy="' + esc(it.en) + '" style="margin-left:auto;font-size:11px;padding:2px 8px;">复制</button>' +
+          '</div>' +
+          (cross ? '<div style="margin-top:5px;"><span class="badge outline">' + esc(LIBS[it.lib].name) + '</span></div>' : '') +
+          '</div>';
+      }
+    });
+    vocabGrid.innerHTML = html;
+  }
+
+  vocabGrid.addEventListener('click', function (e) {
+    if (e.target.closest('.say, .mstar, .vcopy')) {
+      const cp = e.target.closest('.vcopy');
+      if (cp) { e.stopPropagation(); copyText(cp.getAttribute('data-copy')); return; }
+      const star = e.target.closest('.mstar');
+      if (star) {
+        e.stopPropagation();
+        const k = star.getAttribute('data-star');
+        if (masteredSet.has(k)) masteredSet.delete(k); else masteredSet.add(k);
+        save('mastered', Array.from(masteredSet));
+        renderVocab();
+      }
+      return; // .say handled globally
+    }
+    const card = e.target.closest('.vocab-card');
+    if (!card || vMode === 'learn') return;
+    const uid = card.getAttribute('data-uid');
+    if (vRevealed.has(uid)) vRevealed.delete(uid); else vRevealed.add(uid);
+    renderVocab();
+  });
+
+  document.querySelectorAll('#vocab-lib-tabs .tab-btn').forEach(btn => {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('#vocab-lib-tabs .tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      curLib = btn.getAttribute('data-lib');
+      curCat = 'all';
+      vRevealed.clear();
+      renderVocabChips();
+      renderVocab();
+    });
+  });
+  document.querySelectorAll('#vocab-mode-tabs .tab-btn').forEach(btn => {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('#vocab-mode-tabs .tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      vMode = btn.getAttribute('data-vmode');
+      vRevealed.clear();
+      renderVocab();
+    });
+  });
+  vocabChips.addEventListener('click', function (e) {
+    const chip = e.target.closest('.chip');
+    if (!chip) return;
+    curCat = chip.getAttribute('data-cat');
+    vRevealed.clear();
+    renderVocabChips();
+    renderVocab();
+  });
+  vocabSearch.addEventListener('input', function () { vRevealed.clear(); renderVocab(); });
+  unmasteredOnly.addEventListener('change', renderVocab);
+  renderVocabChips();
+  renderVocab();
+
+  // Checklists
+  const checkContainer = document.getElementById('checklist-container');
+  const finalCheckList = document.getElementById('final-exam-check');
+  let checkedMap = load('checks', {});
+  let html = '';
+  TRAP_GROUPS.forEach((g, gi) => {
+    html += '<div class="check-group"><h4 style="margin:0 0 4px;">' + esc(g.title) + '</h4><ul class="check-list">';
+    g.items.forEach((it, ii) => {
+      const id = 'g' + gi + '_' + ii;
+      html += '<li><label class="check-item"><input type="checkbox" data-cid="' + id + '"' + (checkedMap[id] ? ' checked' : '') + '><span class="check-text"><strong>' + esc(it[0]) + '</strong>：' + esc(it[1]) + '</span></label></li>';
+    });
+    html += '</ul></div>';
+  });
+  checkContainer.innerHTML = html;
+  finalCheckList.innerHTML = FINAL_CHECK_ITEMS.map((t, i) => {
+    const id = 'f' + i;
+    return '<li><label class="check-item"><input type="checkbox" data-cid="' + id + '"' + (checkedMap[id] ? ' checked' : '') + '><span class="check-text">' + esc(t) + '</span></label></li>';
+  }).join('');
+
+  function refreshCheckProgress() {
+    const boxes = document.querySelectorAll('input[data-cid]');
+    let done = 0;
+    boxes.forEach(b => { if (b.checked) done++; });
+    document.getElementById('check-progress-text').textContent = done + ' / ' + boxes.length + ' 已排查';
+    document.getElementById('check-progress-bar').style.width = (boxes.length ? Math.round(done / boxes.length * 100) : 0) + '%';
+  }
+  function onCheckChange(e) {
+    const cb = e.target.closest('input[data-cid]');
+    if (!cb) return;
+    const id = cb.getAttribute('data-cid');
+    if (cb.checked) checkedMap[id] = true; else delete checkedMap[id];
+    save('checks', checkedMap);
+    refreshCheckProgress();
+  }
+  checkContainer.addEventListener('change', onCheckChange);
+  finalCheckList.addEventListener('change', onCheckChange);
+  document.getElementById('reset-checks').addEventListener('click', function () {
+    checkedMap = {}; save('checks', checkedMap);
+    document.querySelectorAll('input[data-cid]').forEach(b => { b.checked = false; });
+    refreshCheckProgress();
+  });
+  refreshCheckProgress();
+
+  // Print
+  let savedPrintMode = null;
+  window.addEventListener('beforeprint', function () {
+    if (savedPrintMode) return;
+    savedPrintMode = vMode; vMode = 'learn'; renderVocab();
+  });
+  window.addEventListener('afterprint', function () {
+    if (!savedPrintMode) return;
+    vMode = savedPrintMode; savedPrintMode = null; renderVocab();
+  });
+})();
+
+</script>
+</body>
+</html>
